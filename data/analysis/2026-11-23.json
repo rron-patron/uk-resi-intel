@@ -1,0 +1,580 @@
+{
+  "generated_at": "2026-11-23T19:38:38+00:00",
+  "date_label": "Monday 23 November 2026",
+  "executive_summary": "AI analysis did not run for this edition, so the briefing below is unanalysed. Reason: Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChLRdch2rZDuAG2vBMn3k'}\n\n29 items were collected and are listed under Top stories with their original headlines and links. Themes and companies are keyword counts, not analysis.",
+  "sentiment": {
+    "overall": "neutral",
+    "score": 0,
+    "rationale": "No sentiment reading — analysis unavailable.",
+    "positive_signals": [],
+    "neutral_signals": [],
+    "negative_signals": []
+  },
+  "themes": [
+    {
+      "name": "Residential investment",
+      "count": 5,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Housing supply",
+      "count": 3,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Regional development",
+      "count": 2,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Later living",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Housebuilders",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Planning policy",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    }
+  ],
+  "companies": [
+    {
+      "name": "Place North West",
+      "type": "Other",
+      "mentions": 4,
+      "context": ""
+    },
+    {
+      "name": "Charlie Lamdin",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Verona Frankish",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "BestAgent",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Yopa",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Estate",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Anchor",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Specialist",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Plan",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Greater Cambridge",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Deal",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Dubai-based",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "GLA’s",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "The Greater London Authority",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Silvertown Homes",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Sector",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "SAHP",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Catherine Ryder of PlaceShapers",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Widnes West Bank",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Halton Council",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    }
+  ],
+  "projects": [],
+  "policy": [],
+  "investor_view": {
+    "opportunities": [],
+    "risks": [],
+    "capital_flows": [],
+    "watch_next": []
+  },
+  "regions": [],
+  "articles": {
+    "a824608c84bb": {
+      "id": "a824608c84bb",
+      "importance": "Medium",
+      "summary": "Specialist landlord Anchor expects to have completed the sale of 14 care homes across four deals by February as it aims to make its services “sustainable”",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment",
+        "Later living"
+      ],
+      "companies": [
+        "Anchor",
+        "Specialist"
+      ],
+      "locations": []
+    },
+    "63a677ee5beb": {
+      "id": "63a677ee5beb",
+      "importance": "Medium",
+      "summary": "A government progress report on its 2024 commitment to address water shortages in the Greater Cambridge region shows it’s on track to unlock around 3,100 new homes",
+      "why_it_matters": "",
+      "themes": [
+        "Housing supply"
+      ],
+      "companies": [
+        "Plan",
+        "Greater Cambridge"
+      ],
+      "locations": []
+    },
+    "78cebf1535e3": {
+      "id": "78cebf1535e3",
+      "importance": "Medium",
+      "summary": "The Greater London Authority has entered into an agreement with Silvertown Homes, which is backed by a Dubai-based developer, to deliver a stalled 5,000-home scheme",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment",
+        "Regional development"
+      ],
+      "companies": [
+        "Deal",
+        "Dubai-based",
+        "GLA’s",
+        "The Greater London Authority"
+      ],
+      "locations": []
+    },
+    "5419bed9cf02": {
+      "id": "5419bed9cf02",
+      "importance": "Medium",
+      "summary": "Sector leaders have raised concerns about the lack of grant funding under continuous market engagement and the potential for smaller providers to be “crowded out”",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Sector",
+        "SAHP"
+      ],
+      "locations": []
+    },
+    "3daf583a7226": {
+      "id": "3daf583a7226",
+      "importance": "Medium",
+      "summary": "The homes we regenerate and build today will need to meet the needs of very different communities in the decades ahead, writes Catherine Ryder of PlaceShapers",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Catherine Ryder of PlaceShapers"
+      ],
+      "locations": []
+    },
+    "71e716dae4b8": {
+      "id": "71e716dae4b8",
+      "importance": "Medium",
+      "summary": "Halton Council is to enter into a collaboration agreement with Halton Housing and explore opportunities for investment and regeneration in the neighbourhood close to the Silver Jubilee Bridge. The post Widnes West Bank c",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment",
+        "Regional development"
+      ],
+      "companies": [
+        "Widnes West Bank",
+        "Halton Council",
+        "Halton Housing",
+        "Silver Jubilee Bridge. The"
+      ],
+      "locations": []
+    },
+    "19aebfd66473": {
+      "id": "19aebfd66473",
+      "importance": "Medium",
+      "summary": "Having closed down its debut facility at Renaker’s New Jackson skyscraper district, the operator’s return to Manchester will see it install five courts on a vacant site on the corner of Hoyle Street and Chapelfield Road.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Club de Padel",
+        "Mayfield",
+        "Having",
+        "Renaker’s New Jackson"
+      ],
+      "locations": []
+    },
+    "483551677704": {
+      "id": "483551677704",
+      "importance": "Medium",
+      "summary": "Wain Estates has exchanged contracts with the housebuilder for the sale of a site off Crewe Road earmarked for 230 homes. The post Barratt Redrow to acquire 44 acres in Sandbach appeared first on Place North West .",
+      "why_it_matters": "",
+      "themes": [
+        "Housebuilders"
+      ],
+      "companies": [
+        "Barratt Redrow",
+        "Sandbach. Wain Estates",
+        "Crewe Road",
+        "Sandbach"
+      ],
+      "locations": []
+    },
+    "84ab91feae99": {
+      "id": "84ab91feae99",
+      "importance": "Medium",
+      "summary": "With an appeal pending following February’s rejection of 77 Whalley homes, the developer returns to committee with approval recommended for a 38-home alternative. The post Pringle Homes hopeful after halving Ribble Valle",
+      "why_it_matters": "",
+      "themes": [
+        "Planning policy"
+      ],
+      "companies": [
+        "Pringle Homes",
+        "Ribble Valley",
+        "With",
+        "February’s"
+      ],
+      "locations": []
+    },
+    "bf0ee36ffd0f": {
+      "id": "bf0ee36ffd0f",
+      "importance": "Medium",
+      "summary": "BestAgent founder Charlie Lamdin launches a scathing attack on Yopa boss Verona Frankish following her resignation from the advisory board",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Charlie Lamdin",
+        "Verona Frankish",
+        "BestAgent",
+        "Yopa"
+      ],
+      "locations": []
+    },
+    "347797b49abe": {
+      "id": "347797b49abe",
+      "importance": "Medium",
+      "summary": "A really useful lesson for estate agents",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Cannibalise"
+      ],
+      "locations": []
+    },
+    "a44205dc8a57": {
+      "id": "a44205dc8a57",
+      "importance": "Medium",
+      "summary": "Independent agency strikes new deal",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Estate",
+        "Independent"
+      ],
+      "locations": []
+    },
+    "8357c1f5fc78": {
+      "id": "8357c1f5fc78",
+      "importance": "Medium",
+      "summary": "Landlord and tenant clash over garden maintenance costs",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Should",
+        "Landlord"
+      ],
+      "locations": []
+    },
+    "98c55cc38b58": {
+      "id": "98c55cc38b58",
+      "importance": "Medium",
+      "summary": "New agency pledges to tackle hidden fees",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [],
+      "locations": []
+    },
+    "cdddc02d52f7": {
+      "id": "cdddc02d52f7",
+      "importance": "Medium",
+      "summary": "One in eleven rent tribunal cases fails before valuation even begins",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Landlords"
+      ],
+      "locations": []
+    },
+    "8b2b91f8ac7b": {
+      "id": "8b2b91f8ac7b",
+      "importance": "Medium",
+      "summary": "Goodlord rolls out new tools as Renters’ Rights Act piles pressure on agents",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Goodlord",
+        "Renters’ Rights Act. Goodlord",
+        "Renters’ Rights Act"
+      ],
+      "locations": []
+    },
+    "c9ab61f76e50": {
+      "id": "c9ab61f76e50",
+      "importance": "Medium",
+      "summary": "Landlord taxes and shrinking rental supply drive increases",
+      "why_it_matters": "",
+      "themes": [
+        "Housing supply"
+      ],
+      "companies": [
+        "Rents",
+        "Hamptons. Landlord"
+      ],
+      "locations": []
+    },
+    "b6b6e4a472ae": {
+      "id": "b6b6e4a472ae",
+      "importance": "Medium",
+      "summary": "AI helps agents identify potential business",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Estate"
+      ],
+      "locations": []
+    },
+    "e59fe109d02a": {
+      "id": "e59fe109d02a",
+      "importance": "Medium",
+      "summary": "The government wants all privately rented homes to achieve an Energy Performance Certificate (EPC) rating of at least C by 2030",
+      "why_it_matters": "",
+      "themes": [
+        "Housing supply"
+      ],
+      "companies": [
+        "Government’s EPC",
+        "Energy Performance Certificate"
+      ],
+      "locations": []
+    },
+    "6eb50b100528": {
+      "id": "6eb50b100528",
+      "importance": "Medium",
+      "summary": "London super-prime property market suffers sharp fall in sales value",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "London’s",
+        "London"
+      ],
+      "locations": []
+    },
+    "72807ade5b0a": {
+      "id": "72807ade5b0a",
+      "importance": "Medium",
+      "summary": "The boss of controversial PropTech platform BestAgent has taken a swipe at an agency leader who resigned from its advisory panel. In the latest of a number of lengthy statements from the beleaguered platform, founder Cha",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "BestAgent",
+        "PropTech",
+        "Charlie Lamdin",
+        "Yopa"
+      ],
+      "locations": []
+    },
+    "9acb30e7595c": {
+      "id": "9acb30e7595c",
+      "importance": "Medium",
+      "summary": "Is the UK ready for Commonhold?",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Chaos",
+        "Lawyers",
+        "Commonhold"
+      ],
+      "locations": []
+    },
+    "9d518953c74e": {
+      "id": "9d518953c74e",
+      "importance": "Medium",
+      "summary": "The warning comes from Knight Frank",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Housing",
+        "Knight Frank"
+      ],
+      "locations": []
+    },
+    "2fb0affbf587": {
+      "id": "2fb0affbf587",
+      "importance": "Medium",
+      "summary": "The new recruit moves from one buying firm to another",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "High",
+        "Savills-owned"
+      ],
+      "locations": []
+    },
+    "2d613d79f302": {
+      "id": "2d613d79f302",
+      "importance": "Medium",
+      "summary": "Some searches are free - but not every council is yet on board",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Land Registry",
+        "Some"
+      ],
+      "locations": []
+    },
+    "5a9dd4ddb48d": {
+      "id": "5a9dd4ddb48d",
+      "importance": "Medium",
+      "summary": "Experimental UK linked employer-employee data (LEED) statistics and insights on hires, separations and job-to-job moves, with an interactive tool exploring workforce mobility.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK Linked Employer-Employee Data",
+        "LEED",
+        "Experimental UK"
+      ],
+      "locations": []
+    },
+    "b0848b31b63a": {
+      "id": "b0848b31b63a",
+      "importance": "Medium",
+      "summary": "What the inclusive income and wealth statistics cover, how we produce them, and their quality and comparability. Includes definitions and latest, past and upcoming changes.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Inclusive",
+        "What",
+        "Includes"
+      ],
+      "locations": []
+    },
+    "e76fd0a7019f": {
+      "id": "e76fd0a7019f",
+      "importance": "Medium",
+      "summary": "The UK government is committed to ensuring UK organisations and commercial operators have the regulatory clarity needed to play a key role, leveraging the UK’s existing strengths and heritage for use in the lunar environ",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Technical Framework",
+        "Lunar Operations. The UK",
+        "UK’s"
+      ],
+      "locations": []
+    },
+    "d96436df2214": {
+      "id": "d96436df2214",
+      "importance": "Medium",
+      "summary": "This publication marks the 20th anniversary of the 2006 UK Development White Paper, bringing together the views of researchers, practitioners and local people on the future of governance.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "People-centred",
+        "UK Development White Paper"
+      ],
+      "locations": []
+    }
+  },
+  "meta": {
+    "rated": 0,
+    "unrated": 29,
+    "degraded": true,
+    "degraded_reason": "Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChLRdch2rZDuAG2vBMn3k'}",
+    "model": null
+  }
+}
