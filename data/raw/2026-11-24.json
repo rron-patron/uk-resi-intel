@@ -1,0 +1,797 @@
+{
+  "collected_at": "2026-11-24T19:11:45+00:00",
+  "date_london": "2026-11-24",
+  "counts": {
+    "seen_in_feeds": 85,
+    "new": 43,
+    "sources_live": 6,
+    "sources_total": 9
+  },
+  "source_health": [
+    {
+      "source": "bisnow_uk",
+      "name": "Bisnow UK",
+      "route": "failed",
+      "url": "https://www.bisnow.com/london",
+      "found": 0,
+      "attempts": [
+        "feed https://www.bisnow.com/london/rss -> 0",
+        "feed https://www.bisnow.com/rss/london -> 0",
+        "feed https://www.bisnow.com/london/news/rss -> 0",
+        "feed https://www.bisnow.com/rss -> 0",
+        "scrape https://www.bisnow.com/london -> 0"
+      ]
+    },
+    {
+      "source": "inside_housing",
+      "name": "Inside Housing",
+      "route": "feed",
+      "url": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
+      "found": 15,
+      "attempts": [
+        "feed https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10 -> 15"
+      ]
+    },
+    {
+      "source": "property_week_resi",
+      "name": "Property Week — Residential",
+      "route": "failed",
+      "url": "https://www.propertyweek.com/residential",
+      "found": 0,
+      "attempts": [
+        "feed https://www.propertyweek.com/rss -> 0",
+        "feed https://www.propertyweek.com/residential/rss -> 0",
+        "feed https://www.propertyweek.com/feed -> 0",
+        "scrape https://www.propertyweek.com/residential -> 0"
+      ]
+    },
+    {
+      "source": "place_north_west",
+      "name": "Place North West",
+      "route": "feed",
+      "url": "https://www.placenorthwest.co.uk/feed/",
+      "found": 9,
+      "attempts": [
+        "feed https://www.placenorthwest.co.uk/feed/ -> 9"
+      ]
+    },
+    {
+      "source": "property_industry_eye",
+      "name": "Property Industry Eye",
+      "route": "feed",
+      "url": "https://propertyindustryeye.com/feed/",
+      "found": 20,
+      "attempts": [
+        "feed https://propertyindustryeye.com/feed/ -> 20"
+      ]
+    },
+    {
+      "source": "estate_agent_today",
+      "name": "Estate Agent Today",
+      "route": "feed",
+      "url": "https://www.estateagenttoday.co.uk/newsfeeds",
+      "found": 12,
+      "attempts": [
+        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 12"
+      ]
+    },
+    {
+      "source": "landlordzone",
+      "name": "LandlordZONE",
+      "route": "failed",
+      "url": "https://www.landlordzone.co.uk/news",
+      "found": 0,
+      "attempts": [
+        "feed https://www.landlordzone.co.uk/news/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/blog/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/rss.xml -> 0",
+        "scrape https://www.landlordzone.co.uk/news -> 0"
+      ]
+    },
+    {
+      "source": "hm_land_registry",
+      "name": "HM Land Registry — UK HPI",
+      "route": "feed",
+      "url": "https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest",
+      "found": 20,
+      "attempts": [
+        "feed https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest -> 20"
+      ]
+    },
+    {
+      "source": "ons_housing",
+      "name": "ONS — Housing & Prices",
+      "route": "scrape",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications",
+      "found": 10,
+      "attempts": [
+        "feed https://www.ons.gov.uk/peoplepopulationandcommunity/housing/rss -> 0",
+        "feed https://www.ons.gov.uk/economy/inflationandpriceindices/rss -> 0",
+        "scrape https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications -> 10"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Slowing rate of social housing retrofits due to ‘tough economic times’, minister says",
+      "url": "https://insidehousing.co.uk/home/slowing-rate-of-social-housing-retrofits-due-to-tough-economic-times-minister-says-99821",
+      "published": "2026-11-24T17:00:00+00:00",
+      "excerpt": "The slowing rate of social housing retrofits is due to “tough economic times” and easy projects already being completed, the minister for local energy and jobs has said",
+      "entities": [
+        "Slowing"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:11:54+00:00",
+      "id": "b27167ce5ba2"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Tom Copley – our response to frustrations about London SAHP funding allocations",
+      "url": "https://insidehousing.co.uk/home/tom-copley-our-response-to-frustrations-about-london-sahp-funding-allocations-99816",
+      "published": "2026-11-24T15:15:15+00:00",
+      "excerpt": "Tom Copley, deputy mayor of London for housing and residential development, says he looks forward to publicly announcing the full allocations shortly, but he knows some partners are disappointed that their offer did not match their ambition to deliver",
+      "entities": [
+        "Tom Copley",
+        "London SAHP",
+        "London"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:11:54+00:00",
+      "id": "e498fcaedd97"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Scottish Housing Regulator asks government to allow charging landlords for regulation",
+      "url": "https://insidehousing.co.uk/home/scottish-housing-regulator-asks-government-to-allow-charging-landlords-for-regulation-99812",
+      "published": "2026-11-24T14:00:00+00:00",
+      "excerpt": "Social landlords in Scotland could be charged for regulation for the first time, after the sector’s regulator asked the government to explore changing how it is funded",
+      "entities": [
+        "Scottish Housing Regulator",
+        "Social"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:11:54+00:00",
+      "id": "eb93c9c8a18c"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Developer and TFL’s property company reveal 2,000-home scheme in west London",
+      "url": "https://insidehousing.co.uk/home/developer-and-tfls-property-company-reveal-2000-home-scheme-in-west-london-99814",
+      "published": "2026-11-24T13:30:00+00:00",
+      "excerpt": "Transport for London’s property company and a house builder have revealed plans to build 2,000 homes at a site in Hillingdon, west London",
+      "entities": [
+        "Developer and TFL’s",
+        "London. Transport",
+        "London’s",
+        "Hillingdon",
+        "London"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:11:54+00:00",
+      "id": "b12ee9a4dc81"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "RSH Quarterly Survey: bulk asset sales continue to rise but cash balances hit lowest level in more than a decade",
+      "url": "https://insidehousing.co.uk/home/rsh-quarterly-survey-bulk-asset-sales-continue-to-rise-but-cash-balances-hit-lowest-level-in-more-than-a-decade-99811",
+      "published": "2026-11-24T13:08:36+00:00",
+      "excerpt": "The Regulator of Social Housing has revealed that cash balances are at their lowest levels reported in almost 14 years, as bulk asset sales continue to rise",
+      "entities": [
+        "RSH Quarterly Survey",
+        "The Regulator of Social Housing"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:11:54+00:00",
+      "id": "79d27d45feb9"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Home REIT investors urge prime minister to investigate use of public money",
+      "url": "https://insidehousing.co.uk/home/home-reit-investors-urge-prime-minister-to-investigate-use-of-public-money-99801",
+      "published": "2026-11-24T14:31:50+00:00",
+      "excerpt": "More than 100 current and former Home REIT shareholders have implored the prime minister to commission a full investigation into how public money was spent on accommodation linked to the troubled investment trust",
+      "entities": [
+        "Home REIT",
+        "More"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:11:54+00:00",
+      "id": "0f6dcf16a199"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "The Archway planning saga shows why social homes don’t get built",
+      "url": "https://insidehousing.co.uk/home/the-archway-planning-saga-shows-why-social-homes-dont-get-built-99774",
+      "published": "2026-11-24T15:50:39+00:00",
+      "excerpt": "A two-year planning battle for homes in my neighbourhood is a classic example of the issues with the system, says James Riding, editor of Inside Housing Living",
+      "entities": [
+        "The Archway",
+        "James Riding",
+        "Inside Housing Living"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:11:54+00:00",
+      "id": "1aa986748c3f"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Cabinet minister hints at temporary accommodation and land reforms in ‘coming weeks’",
+      "url": "https://insidehousing.co.uk/home/cabinet-minister-hints-at-temporary-accommodation-and-land-reforms-in-coming-weeks-99807",
+      "published": "2026-11-24T10:46:39+00:00",
+      "excerpt": "Cabinet minister Louise Haigh has hinted the government could introduce reforms to land and temporary accommodation as she promised measures to speed up housebuilding in the “coming weeks”",
+      "entities": [
+        "Cabinet",
+        "Louise Haigh"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:11:54+00:00",
+      "id": "b6b8a11ce7c0"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "London council calls for ‘emergency funding’ as housing company faces £68m debt write-off",
+      "url": "https://insidehousing.co.uk/home/london-council-calls-for-emergency-funding-as-housing-company-faces-68m-debt-write-off-99804",
+      "published": "2026-11-24T14:32:44+00:00",
+      "excerpt": "Lambeth Council has declared a “financial emergency” and called for central government support after alleging that “scandalous mismanagement” of its own housing development vehicle means it will have to write off up to £68m",
+      "entities": [
+        "London",
+        "Lambeth Council"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:11:54+00:00",
+      "id": "025e78a55aa8"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Lidl slims down Bolton vision to unlock foodstore",
+      "url": "https://placenorthwest.co.uk/lidl-slims-down-bolton-vision-to-unlock-foodstore",
+      "published": "2026-11-24T16:03:52+00:00",
+      "excerpt": "Having already secured consent for a supermarket, later living scheme, and football pitches at the former Hollands Nurseries site in Bromley Cross, the firm has now scrapped everything except the store from the plans citing viability constraints. The post Lidl slims down Bolton vision to unlock foodstore appeared first on Place North West .",
+      "entities": [
+        "Lidl",
+        "Bolton",
+        "Having",
+        "Hollands Nurseries",
+        "Bromley Cross",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:01+00:00",
+      "id": "696671637382"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Updated Liverpool Waters masterplan approved",
+      "url": "https://placenorthwest.co.uk/updated-liverpool-waters-masterplan-approved",
+      "published": "2026-11-24T12:52:31+00:00",
+      "excerpt": "Liverpool City Council has agreed to changes put forward by Peel Waters that reduce the maximum number of homes, parking provision, and amount of office space proposed for the 150 acres north of Pier Head. The post Updated Liverpool Waters masterplan approved appeared first on Place North West .",
+      "entities": [
+        "Updated Liverpool Waters",
+        "Liverpool City Council",
+        "Peel Waters",
+        "Pier Head. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:01+00:00",
+      "id": "af937a9f889f"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "McDermott acquires 21 acres in Clitheroe",
+      "url": "https://placenorthwest.co.uk/mcdermott-acquires-21-acres-in-clitheroe",
+      "published": "2026-11-24T11:23:27+00:00",
+      "excerpt": "Earmarked for 200 homes, the plot off Pendle Road on the outskirts of the Lancashire town was sold in a quickly completed transaction brokered by Savills on behalf of a private owner and land promoter Richborough. The post McDermott acquires 21 acres in Clitheroe appeared first on Place North West .",
+      "entities": [
+        "McDermott",
+        "Clitheroe. Earmarked",
+        "Pendle Road",
+        "Lancashire",
+        "Savills",
+        "Richborough. The",
+        "Clitheroe",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:01+00:00",
+      "id": "0eb10b405caf"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Taylor Wimpey pursues Shavington consent",
+      "url": "https://placenorthwest.co.uk/taylor-wimpey-pursues-shavington-consent",
+      "published": "2026-11-24T10:53:14+00:00",
+      "excerpt": "The volume housebuilder wants to deliver 200 homes on land east of Alfred Potts Way in the Crewe suburb. The post Taylor Wimpey pursues Shavington consent appeared first on Place North West .",
+      "entities": [
+        "Taylor Wimpey",
+        "Shavington",
+        "Alfred Potts Way",
+        "Crewe",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:01+00:00",
+      "id": "533f44e91527"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Bethell picked for £3.1m Oldfield Road contract",
+      "url": "https://placenorthwest.co.uk/bethell-picked-for-3-1m-oldfield-road-contract",
+      "published": "2026-11-24T10:03:24+00:00",
+      "excerpt": "Salford City Council’s procurement board has signed off the contractor’s appointment to deliver an active travel corridor between Chapel Street and Regent Road. The post Bethell picked for £3.1m Oldfield Road contract appeared first on Place North West .",
+      "entities": [
+        "Bethell",
+        "Oldfield Road",
+        "Salford City Council’s",
+        "Chapel Street and Regent Road",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:01+00:00",
+      "id": "2795ee2a6b87"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Rayner wants the interest earned from tenancy deposits",
+      "url": "https://propertyindustryeye.com/raynor-wants-the-interest-earned-from-tenancy-deposits",
+      "published": "2026-11-24T06:54:58+00:00",
+      "excerpt": "Raynor eyes tax grab",
+      "entities": [
+        "Rayner",
+        "Raynor"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:02+00:00",
+      "id": "1af99dca0bc4"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Free check gives agents a dated record of damp and mould",
+      "url": "https://propertyindustryeye.com/damp-and-mould-inspection-report",
+      "published": "2026-11-24T06:52:32+00:00",
+      "excerpt": "Damp and mould checks",
+      "entities": [
+        "Free",
+        "Damp"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:02+00:00",
+      "id": "b6a8feaeb72f"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Property sandbox hopes to transform the home buying market",
+      "url": "https://propertyindustryeye.com/property-sandbox-hopes-to-transform-the-home-buying-market",
+      "published": "2026-11-24T06:50:46+00:00",
+      "excerpt": "Organisations could share and reuse trusted data securely",
+      "entities": [
+        "Property",
+        "Organisations"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:02+00:00",
+      "id": "6e50e1dd1a5e"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "AI that takes the chasing out of selling property",
+      "url": "https://propertyindustryeye.com/ai-that-takes-the-chasing-out-of-selling-property",
+      "published": "2026-11-24T06:48:16+00:00",
+      "excerpt": "Most sales are lost due to a lack of follow-ups",
+      "entities": [
+        "Most"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:02+00:00",
+      "id": "b942db7bf9e3"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Land Registry plea to agents to sign up to new search service",
+      "url": "https://propertyindustryeye.com/land-registry-plea-to-agents-to-sign-up-to-new-search-service",
+      "published": "2026-11-24T06:46:25+00:00",
+      "excerpt": "Sign up to local land charges search service",
+      "entities": [
+        "Land Registry",
+        "Sign"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:02+00:00",
+      "id": "98d2b4c90ff6"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Don’t wait for the EPC deadline warns Beresfords Group",
+      "url": "https://propertyindustryeye.com/dont-wait-for-the-epc-deadline-warns-beresfords-group",
+      "published": "2026-11-24T06:44:40+00:00",
+      "excerpt": "Maximum penalty of £30,000 per property for non-compliance",
+      "entities": [
+        "Don’t",
+        "Beresfords Group. Maximum"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:02+00:00",
+      "id": "7f836dca0d1b"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Soaring rents make buying much cheaper according to Lloyds",
+      "url": "https://propertyindustryeye.com/soaring-rents-make-buying-much-cheaper-according-to-lloyds",
+      "published": "2026-11-24T06:42:20+00:00",
+      "excerpt": "Buying is cheaper than renting",
+      "entities": [
+        "Soaring",
+        "Lloyds. Buying"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:02+00:00",
+      "id": "8f86d262244d"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "London rental competition eases as demand falls 31%",
+      "url": "https://propertyindustryeye.com/london-rental-competition-eases-as-demand-falls-31",
+      "published": "2026-11-24T06:40:19+00:00",
+      "excerpt": "Rental demand down in London",
+      "entities": [
+        "London",
+        "Rental"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:02+00:00",
+      "id": "485f8f8e08e9"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Knight Frank cuts house price forecast to 1% for next year",
+      "url": "https://propertyindustryeye.com/knight-frank-cuts-house-price-forecast-to-1-for-next-year",
+      "published": "2026-11-24T06:38:45+00:00",
+      "excerpt": "Price forecasts reduced",
+      "entities": [
+        "Knight Frank",
+        "Price"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:02+00:00",
+      "id": "c6f41677ddd5"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Talks underway to buy nine agencies",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/talks-underway-to-buy-nine-agencies",
+      "published": "2026-11-24T00:06:00+00:00",
+      "excerpt": "In addition, one new acquisition has just been announced",
+      "entities": [
+        "Talks"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:03+00:00",
+      "id": "35b484fb65fd"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Property firm to pay thousands after 200 complaints, says BBC",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/property-firm-to-pay-277000-after-200-complaints-says-bbc",
+      "published": "2026-11-24T00:05:36+00:00",
+      "excerpt": "The BBC is reporting that a property sales firm must pay over £277,000 to customers as a result of findings by The Property Ombudsman (TP0). TPO found the firm had treated buyers unfairly by misrepresenting rental incomes. The firm – Let Property – was the subject of nearly 200 complaints to TPO. The BBC report […]",
+      "entities": [
+        "Property",
+        "BBC. The BBC",
+        "The Property Ombudsman",
+        "Let Property",
+        "TPO. The BBC"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:03+00:00",
+      "id": "6f35968ad3b1"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Bullish agency claims it’s far-outperformed market this year",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/bullish-agency-claims-its-far-outperformed-rivals-in-2026",
+      "published": "2026-11-24T00:04:00+00:00",
+      "excerpt": "It claims it's been highly successful according to a series of measures",
+      "entities": [
+        "Bullish"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:03+00:00",
+      "id": "6ed4d0557179"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Local property expert named as new Savills office sales head",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/local-property-doyen-named-as-new-savills-office-sales-head",
+      "published": "2026-11-24T00:02:00+00:00",
+      "excerpt": "Savills has appointed long-standing Sevenoaks agent, Verity Hedges, to head its residential sales team in the town. Having been with Savills Sevenoaks for a decade, she is described by the agency as having significant local knowledge and market expertise. “Raised in Sevenoaks, she has a deep understanding of both the town and outlying villages, with […]",
+      "entities": [
+        "Local",
+        "Savills",
+        "Sevenoaks",
+        "Verity Hedges",
+        "Having",
+        "Savills Sevenoaks",
+        "Raised"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:03+00:00",
+      "id": "3599340a0fc5"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Worries grow over buyers’ reliance on family and friends",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/worries-grow-over-buyers-reliance-on-family-and-friends",
+      "published": "2026-11-24T00:01:00+00:00",
+      "excerpt": "Will the government's Your First Home scheme reverse the trend?",
+      "entities": [
+        "Worries",
+        "Will",
+        "Your First Home"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:03+00:00",
+      "id": "514ee43bdb8e"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Fast-growing Lomond wins another workplace accolade",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/fast-growing-lomond-wins-another-workplace-accolade",
+      "published": "2026-11-24T00:00:00+00:00",
+      "excerpt": "It's the second 'Gold' for the successful Lomond agency group",
+      "entities": [
+        "Fast-growing Lomond",
+        "It's",
+        "Gold",
+        "Lomond"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-24T19:12:03+00:00",
+      "id": "23809ddd529b"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "MOD civilian personnel statistics: background quality reports",
+      "url": "https://gov.uk/government/statistics/mod-civilian-personnel-quarterly-report-background-quality-report",
+      "published": "2026-11-24T14:50:10+00:00",
+      "excerpt": "Statistics on the strength, intake and outflow of MOD civilian personnel, by grade equivalence, Top Level Budgetary area, and demographics.",
+      "entities": [
+        "Statistics",
+        "Top Level Budgetary"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-24T19:12:10+00:00",
+      "id": "078cc6d15040"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "The Timms Review survey findings: the Timms Review final report",
+      "url": "https://gov.uk/government/publications/the-timms-review-survey-findings-the-timms-review-final-report",
+      "published": "2026-11-24T13:30:03+00:00",
+      "excerpt": "The Timms Review survey is a report of research carried out by the National Centre for Social Research on behalf of the Department for Work and Pensions.",
+      "entities": [
+        "The Timms Review",
+        "Timms Review",
+        "National Centre",
+        "Social Research",
+        "Department",
+        "Work and Pensions"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-24T19:12:10+00:00",
+      "id": "639a44bed23e"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Areas of Extra Cost Survey of PIP Customers",
+      "url": "https://gov.uk/government/publications/areas-of-extra-cost-survey-of-pip-customers",
+      "published": "2026-11-24T13:30:00+00:00",
+      "excerpt": "This report explores disability-related needs among working-age PIP recipients and how these vary across the PIP caseload.",
+      "entities": [
+        "Areas of Extra Cost Survey",
+        "PIP Customers. This"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-24T19:12:10+00:00",
+      "id": "900cc783c270"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Windsor Framework Independent Monitoring Report - 1 July - 31 December 2025",
+      "url": "https://gov.uk/government/publications/windsor-framework-independent-monitoring-report-1-july-31-december-2025",
+      "published": "2026-11-24T09:35:52+00:00",
+      "excerpt": "Independent Monitoring Panel - Report on the second reporting period for the UK Internal Market Guarantee (1 July - 31 December 2025)",
+      "entities": [
+        "Windsor Framework Independent Monitoring",
+        "Report",
+        "Independent Monitoring Panel",
+        "UK Internal Market Guarantee"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-24T19:12:10+00:00",
+      "id": "f75be462b81e"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Buses: statistical tables index",
+      "url": "https://gov.uk/government/statistical-data-sets/buses-statistical-tables-index",
+      "published": "2026-11-24T09:30:09+00:00",
+      "excerpt": "An index sheet of all bus related statistical tables.",
+      "entities": [
+        "Buses"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-24T19:12:10+00:00",
+      "id": "3c49445124a3"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Quarterly Survey for Q2 (July to September 2026)",
+      "url": "https://gov.uk/government/publications/quarterly-survey-for-q2-july-to-september-2026",
+      "published": "2026-11-24T09:30:08+00:00",
+      "excerpt": "The quarterly survey looks at the financial health of landlords. This latest report covers 1 July to 30 September 2026.",
+      "entities": [
+        "Quarterly Survey"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-24T19:12:10+00:00",
+      "id": "db440621bbe7"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Concessionary travel statistics: year ending March 2026",
+      "url": "https://gov.uk/government/statistics/concessionary-travel-statistics-year-ending-march-2026",
+      "published": "2026-11-24T09:30:07+00:00",
+      "excerpt": "Concessionary bus travel statistics in England about the number of passes, bus journeys, reimbursement and expenditure.",
+      "entities": [
+        "Concessionary"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-24T19:12:10+00:00",
+      "id": "5878f6ce5be6"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Annual bus statistics: year ending March 2026",
+      "url": "https://gov.uk/government/statistics/annual-bus-statistics-year-ending-march-2026",
+      "published": "2026-11-24T09:30:07+00:00",
+      "excerpt": "Annual statistics on local buses in Great Britain for the year ending March 2026.",
+      "entities": [
+        "Annual",
+        "Great Britain"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-24T19:12:10+00:00",
+      "id": "156f117e93f3"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Bus statistics data tables",
+      "url": "https://gov.uk/government/statistical-data-sets/bus-statistics-data-tables",
+      "published": "2026-11-24T09:30:07+00:00",
+      "excerpt": "Data and statistics about the local bus sector in Great Britain.",
+      "entities": [
+        "Data",
+        "Great Britain"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-24T19:12:10+00:00",
+      "id": "4e11808ac702"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Regional and subregional labour productivity, UK: 2024",
+      "url": "https://gov.uk/government/statistics/regional-and-subregional-labour-productivity-uk-2024",
+      "published": "2026-11-24T09:30:06+00:00",
+      "excerpt": "Regional and subregional output per hour worked and output per job performance levels. These are official statistics in development.",
+      "entities": [
+        "Regional",
+        "These"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-24T19:12:10+00:00",
+      "id": "dfc29e1628a6"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "UK trade in services by industry, country and service type, 2016 to 2024",
+      "url": "https://gov.uk/government/statistics/uk-trade-in-services-by-industry-country-and-service-type-2016-to-2024",
+      "published": "2026-11-24T09:30:06+00:00",
+      "excerpt": "Breakdown of exports and imports of UK trade in services by industry, country and service type on a balance of payments basis. Data are subject to disclosure control.",
+      "entities": [
+        "Breakdown",
+        "Data"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-24T19:12:10+00:00",
+      "id": "ddb3ebe45eb9"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Household satellite account, UK: 2024 (and provisional 2025) estimates",
+      "url": "https://gov.uk/government/statistics/household-satellite-account-uk-2024-and-provisional-2025-estimates",
+      "published": "2026-11-24T09:30:06+00:00",
+      "excerpt": "Measures the value of unpaid adult and childcare, household housing services, nutrition, clothing and laundry, transport and volunteering.",
+      "entities": [
+        "Household",
+        "Measures"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-24T19:12:10+00:00",
+      "id": "b37abf8ae441"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Interim heat mortality monitoring reports, England: Summer 2026",
+      "url": "https://gov.uk/government/publications/interim-heat-mortality-monitoring-report-england-may-and-june-2026",
+      "published": "2026-11-24T09:30:06+00:00",
+      "excerpt": "Ad-hoc statistics reports on the surveillance of mortality during the summer 2026 heat episodes in England.",
+      "entities": [
+        "Interim",
+        "Summer",
+        "Ad-hoc"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-24T19:12:10+00:00",
+      "id": "c26bc8c060a0"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Bloodborne viruses (BBVs): opt-out testing in emergency departments (EDs)",
+      "url": "https://gov.uk/government/publications/bloodborne-viruses-opt-out-testing-in-emergency-departments",
+      "published": "2026-11-24T09:30:06+00:00",
+      "excerpt": "Public health evaluation of the opt-out BBV testing in EDs programme in England.",
+      "entities": [
+        "Bloodborne",
+        "BBVs",
+        "Public"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-24T19:12:10+00:00",
+      "id": "631f2de05460"
+    }
+  ]
+}

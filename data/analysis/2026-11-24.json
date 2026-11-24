@@ -1,0 +1,748 @@
+{
+  "generated_at": "2026-11-24T19:12:16+00:00",
+  "date_label": "Tuesday 24 November 2026",
+  "executive_summary": "AI analysis did not run for this edition, so the briefing below is unanalysed. Reason: Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChNHRt7UBxf8eonVRmv6G'}\n\n43 items were collected and are listed under Top stories with their original headlines and links. Themes and companies are keyword counts, not analysis.",
+  "sentiment": {
+    "overall": "neutral",
+    "score": 0,
+    "rationale": "No sentiment reading — analysis unavailable.",
+    "positive_signals": [],
+    "neutral_signals": [],
+    "negative_signals": []
+  },
+  "themes": [
+    {
+      "name": "Residential investment",
+      "count": 7,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Planning policy",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Later living",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Regional development",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Housebuilders",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    }
+  ],
+  "companies": [
+    {
+      "name": "Place North West",
+      "type": "Other",
+      "mentions": 5,
+      "context": ""
+    },
+    {
+      "name": "London",
+      "type": "Other",
+      "mentions": 4,
+      "context": ""
+    },
+    {
+      "name": "Having",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Savills",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Property",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Great Britain",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Data",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Slowing",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Tom Copley",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "London SAHP",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Scottish Housing Regulator",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Social",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Developer and TFL’s",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "London. Transport",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "London’s",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Hillingdon",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "RSH Quarterly Survey",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "The Regulator of Social Housing",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Home REIT",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "More",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    }
+  ],
+  "projects": [],
+  "policy": [],
+  "investor_view": {
+    "opportunities": [],
+    "risks": [],
+    "capital_flows": [],
+    "watch_next": []
+  },
+  "regions": [],
+  "articles": {
+    "b27167ce5ba2": {
+      "id": "b27167ce5ba2",
+      "importance": "Medium",
+      "summary": "The slowing rate of social housing retrofits is due to “tough economic times” and easy projects already being completed, the minister for local energy and jobs has said",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Slowing"
+      ],
+      "locations": []
+    },
+    "e498fcaedd97": {
+      "id": "e498fcaedd97",
+      "importance": "Medium",
+      "summary": "Tom Copley, deputy mayor of London for housing and residential development, says he looks forward to publicly announcing the full allocations shortly, but he knows some partners are disappointed that their offer did not ",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Tom Copley",
+        "London SAHP",
+        "London"
+      ],
+      "locations": []
+    },
+    "eb93c9c8a18c": {
+      "id": "eb93c9c8a18c",
+      "importance": "Medium",
+      "summary": "Social landlords in Scotland could be charged for regulation for the first time, after the sector’s regulator asked the government to explore changing how it is funded",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Scottish Housing Regulator",
+        "Social"
+      ],
+      "locations": []
+    },
+    "b12ee9a4dc81": {
+      "id": "b12ee9a4dc81",
+      "importance": "Medium",
+      "summary": "Transport for London’s property company and a house builder have revealed plans to build 2,000 homes at a site in Hillingdon, west London",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Developer and TFL’s",
+        "London. Transport",
+        "London’s",
+        "Hillingdon"
+      ],
+      "locations": []
+    },
+    "79d27d45feb9": {
+      "id": "79d27d45feb9",
+      "importance": "Medium",
+      "summary": "The Regulator of Social Housing has revealed that cash balances are at their lowest levels reported in almost 14 years, as bulk asset sales continue to rise",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "RSH Quarterly Survey",
+        "The Regulator of Social Housing"
+      ],
+      "locations": []
+    },
+    "0f6dcf16a199": {
+      "id": "0f6dcf16a199",
+      "importance": "Medium",
+      "summary": "More than 100 current and former Home REIT shareholders have implored the prime minister to commission a full investigation into how public money was spent on accommodation linked to the troubled investment trust",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Home REIT",
+        "More"
+      ],
+      "locations": []
+    },
+    "1aa986748c3f": {
+      "id": "1aa986748c3f",
+      "importance": "Medium",
+      "summary": "A two-year planning battle for homes in my neighbourhood is a classic example of the issues with the system, says James Riding, editor of Inside Housing Living",
+      "why_it_matters": "",
+      "themes": [
+        "Planning policy"
+      ],
+      "companies": [
+        "The Archway",
+        "James Riding",
+        "Inside Housing Living"
+      ],
+      "locations": []
+    },
+    "b6b8a11ce7c0": {
+      "id": "b6b8a11ce7c0",
+      "importance": "Medium",
+      "summary": "Cabinet minister Louise Haigh has hinted the government could introduce reforms to land and temporary accommodation as she promised measures to speed up housebuilding in the “coming weeks”",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Cabinet",
+        "Louise Haigh"
+      ],
+      "locations": []
+    },
+    "025e78a55aa8": {
+      "id": "025e78a55aa8",
+      "importance": "Medium",
+      "summary": "Lambeth Council has declared a “financial emergency” and called for central government support after alleging that “scandalous mismanagement” of its own housing development vehicle means it will have to write off up to £",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "London",
+        "Lambeth Council"
+      ],
+      "locations": []
+    },
+    "696671637382": {
+      "id": "696671637382",
+      "importance": "Medium",
+      "summary": "Having already secured consent for a supermarket, later living scheme, and football pitches at the former Hollands Nurseries site in Bromley Cross, the firm has now scrapped everything except the store from the plans cit",
+      "why_it_matters": "",
+      "themes": [
+        "Later living"
+      ],
+      "companies": [
+        "Lidl",
+        "Bolton",
+        "Having",
+        "Hollands Nurseries"
+      ],
+      "locations": []
+    },
+    "af937a9f889f": {
+      "id": "af937a9f889f",
+      "importance": "Medium",
+      "summary": "Liverpool City Council has agreed to changes put forward by Peel Waters that reduce the maximum number of homes, parking provision, and amount of office space proposed for the 150 acres north of Pier Head. The post Updat",
+      "why_it_matters": "",
+      "themes": [
+        "Regional development"
+      ],
+      "companies": [
+        "Updated Liverpool Waters",
+        "Liverpool City Council",
+        "Peel Waters",
+        "Pier Head. The"
+      ],
+      "locations": []
+    },
+    "0eb10b405caf": {
+      "id": "0eb10b405caf",
+      "importance": "Medium",
+      "summary": "Earmarked for 200 homes, the plot off Pendle Road on the outskirts of the Lancashire town was sold in a quickly completed transaction brokered by Savills on behalf of a private owner and land promoter Richborough. The po",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "McDermott",
+        "Clitheroe. Earmarked",
+        "Pendle Road",
+        "Lancashire"
+      ],
+      "locations": []
+    },
+    "533f44e91527": {
+      "id": "533f44e91527",
+      "importance": "Medium",
+      "summary": "The volume housebuilder wants to deliver 200 homes on land east of Alfred Potts Way in the Crewe suburb. The post Taylor Wimpey pursues Shavington consent appeared first on Place North West .",
+      "why_it_matters": "",
+      "themes": [
+        "Housebuilders"
+      ],
+      "companies": [
+        "Taylor Wimpey",
+        "Shavington",
+        "Alfred Potts Way",
+        "Crewe"
+      ],
+      "locations": []
+    },
+    "2795ee2a6b87": {
+      "id": "2795ee2a6b87",
+      "importance": "Medium",
+      "summary": "Salford City Council’s procurement board has signed off the contractor’s appointment to deliver an active travel corridor between Chapel Street and Regent Road. The post Bethell picked for £3.1m Oldfield Road contract ap",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Bethell",
+        "Oldfield Road",
+        "Salford City Council’s",
+        "Chapel Street and Regent Road"
+      ],
+      "locations": []
+    },
+    "1af99dca0bc4": {
+      "id": "1af99dca0bc4",
+      "importance": "Medium",
+      "summary": "Raynor eyes tax grab",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Rayner",
+        "Raynor"
+      ],
+      "locations": []
+    },
+    "b6a8feaeb72f": {
+      "id": "b6a8feaeb72f",
+      "importance": "Medium",
+      "summary": "Damp and mould checks",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Free",
+        "Damp"
+      ],
+      "locations": []
+    },
+    "6e50e1dd1a5e": {
+      "id": "6e50e1dd1a5e",
+      "importance": "Medium",
+      "summary": "Organisations could share and reuse trusted data securely",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Property",
+        "Organisations"
+      ],
+      "locations": []
+    },
+    "b942db7bf9e3": {
+      "id": "b942db7bf9e3",
+      "importance": "Medium",
+      "summary": "Most sales are lost due to a lack of follow-ups",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Most"
+      ],
+      "locations": []
+    },
+    "98d2b4c90ff6": {
+      "id": "98d2b4c90ff6",
+      "importance": "Medium",
+      "summary": "Sign up to local land charges search service",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Land Registry",
+        "Sign"
+      ],
+      "locations": []
+    },
+    "7f836dca0d1b": {
+      "id": "7f836dca0d1b",
+      "importance": "Medium",
+      "summary": "Maximum penalty of £30,000 per property for non-compliance",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Don’t",
+        "Beresfords Group. Maximum"
+      ],
+      "locations": []
+    },
+    "8f86d262244d": {
+      "id": "8f86d262244d",
+      "importance": "Medium",
+      "summary": "Buying is cheaper than renting",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Soaring",
+        "Lloyds. Buying"
+      ],
+      "locations": []
+    },
+    "485f8f8e08e9": {
+      "id": "485f8f8e08e9",
+      "importance": "Medium",
+      "summary": "Rental demand down in London",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "London",
+        "Rental"
+      ],
+      "locations": []
+    },
+    "c6f41677ddd5": {
+      "id": "c6f41677ddd5",
+      "importance": "Medium",
+      "summary": "Price forecasts reduced",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Knight Frank",
+        "Price"
+      ],
+      "locations": []
+    },
+    "35b484fb65fd": {
+      "id": "35b484fb65fd",
+      "importance": "Medium",
+      "summary": "In addition, one new acquisition has just been announced",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Talks"
+      ],
+      "locations": []
+    },
+    "6f35968ad3b1": {
+      "id": "6f35968ad3b1",
+      "importance": "Medium",
+      "summary": "The BBC is reporting that a property sales firm must pay over £277,000 to customers as a result of findings by The Property Ombudsman (TP0). TPO found the firm had treated buyers unfairly by misrepresenting rental income",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Property",
+        "BBC. The BBC",
+        "The Property Ombudsman",
+        "Let Property"
+      ],
+      "locations": []
+    },
+    "6ed4d0557179": {
+      "id": "6ed4d0557179",
+      "importance": "Medium",
+      "summary": "It claims it's been highly successful according to a series of measures",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Bullish"
+      ],
+      "locations": []
+    },
+    "3599340a0fc5": {
+      "id": "3599340a0fc5",
+      "importance": "Medium",
+      "summary": "Savills has appointed long-standing Sevenoaks agent, Verity Hedges, to head its residential sales team in the town. Having been with Savills Sevenoaks for a decade, she is described by the agency as having significant lo",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Local",
+        "Savills",
+        "Sevenoaks",
+        "Verity Hedges"
+      ],
+      "locations": []
+    },
+    "514ee43bdb8e": {
+      "id": "514ee43bdb8e",
+      "importance": "Medium",
+      "summary": "Will the government's Your First Home scheme reverse the trend?",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Worries",
+        "Will",
+        "Your First Home"
+      ],
+      "locations": []
+    },
+    "23809ddd529b": {
+      "id": "23809ddd529b",
+      "importance": "Medium",
+      "summary": "It's the second 'Gold' for the successful Lomond agency group",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Fast-growing Lomond",
+        "It's",
+        "Gold",
+        "Lomond"
+      ],
+      "locations": []
+    },
+    "078cc6d15040": {
+      "id": "078cc6d15040",
+      "importance": "Medium",
+      "summary": "Statistics on the strength, intake and outflow of MOD civilian personnel, by grade equivalence, Top Level Budgetary area, and demographics.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Statistics",
+        "Top Level Budgetary"
+      ],
+      "locations": []
+    },
+    "639a44bed23e": {
+      "id": "639a44bed23e",
+      "importance": "Medium",
+      "summary": "The Timms Review survey is a report of research carried out by the National Centre for Social Research on behalf of the Department for Work and Pensions.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "The Timms Review",
+        "Timms Review",
+        "National Centre",
+        "Social Research"
+      ],
+      "locations": []
+    },
+    "900cc783c270": {
+      "id": "900cc783c270",
+      "importance": "Medium",
+      "summary": "This report explores disability-related needs among working-age PIP recipients and how these vary across the PIP caseload.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Areas of Extra Cost Survey",
+        "PIP Customers. This"
+      ],
+      "locations": []
+    },
+    "f75be462b81e": {
+      "id": "f75be462b81e",
+      "importance": "Medium",
+      "summary": "Independent Monitoring Panel - Report on the second reporting period for the UK Internal Market Guarantee (1 July - 31 December 2025)",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Windsor Framework Independent Monitoring",
+        "Report",
+        "Independent Monitoring Panel",
+        "UK Internal Market Guarantee"
+      ],
+      "locations": []
+    },
+    "3c49445124a3": {
+      "id": "3c49445124a3",
+      "importance": "Medium",
+      "summary": "An index sheet of all bus related statistical tables.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Buses"
+      ],
+      "locations": []
+    },
+    "db440621bbe7": {
+      "id": "db440621bbe7",
+      "importance": "Medium",
+      "summary": "The quarterly survey looks at the financial health of landlords. This latest report covers 1 July to 30 September 2026.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Quarterly Survey"
+      ],
+      "locations": []
+    },
+    "5878f6ce5be6": {
+      "id": "5878f6ce5be6",
+      "importance": "Medium",
+      "summary": "Concessionary bus travel statistics in England about the number of passes, bus journeys, reimbursement and expenditure.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Concessionary"
+      ],
+      "locations": []
+    },
+    "156f117e93f3": {
+      "id": "156f117e93f3",
+      "importance": "Medium",
+      "summary": "Annual statistics on local buses in Great Britain for the year ending March 2026.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Annual",
+        "Great Britain"
+      ],
+      "locations": []
+    },
+    "4e11808ac702": {
+      "id": "4e11808ac702",
+      "importance": "Medium",
+      "summary": "Data and statistics about the local bus sector in Great Britain.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Data",
+        "Great Britain"
+      ],
+      "locations": []
+    },
+    "dfc29e1628a6": {
+      "id": "dfc29e1628a6",
+      "importance": "Medium",
+      "summary": "Regional and subregional output per hour worked and output per job performance levels. These are official statistics in development.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Regional",
+        "These"
+      ],
+      "locations": []
+    },
+    "ddb3ebe45eb9": {
+      "id": "ddb3ebe45eb9",
+      "importance": "Medium",
+      "summary": "Breakdown of exports and imports of UK trade in services by industry, country and service type on a balance of payments basis. Data are subject to disclosure control.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Breakdown",
+        "Data"
+      ],
+      "locations": []
+    },
+    "b37abf8ae441": {
+      "id": "b37abf8ae441",
+      "importance": "Medium",
+      "summary": "Measures the value of unpaid adult and childcare, household housing services, nutrition, clothing and laundry, transport and volunteering.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Household",
+        "Measures"
+      ],
+      "locations": []
+    },
+    "c26bc8c060a0": {
+      "id": "c26bc8c060a0",
+      "importance": "Medium",
+      "summary": "Ad-hoc statistics reports on the surveillance of mortality during the summer 2026 heat episodes in England.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Interim",
+        "Summer",
+        "Ad-hoc"
+      ],
+      "locations": []
+    },
+    "631f2de05460": {
+      "id": "631f2de05460",
+      "importance": "Medium",
+      "summary": "Public health evaluation of the opt-out BBV testing in EDs programme in England.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Bloodborne",
+        "BBVs",
+        "Public"
+      ],
+      "locations": []
+    }
+  },
+  "meta": {
+    "rated": 0,
+    "unrated": 43,
+    "degraded": true,
+    "degraded_reason": "Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChNHRt7UBxf8eonVRmv6G'}",
+    "model": null
+  }
+}
