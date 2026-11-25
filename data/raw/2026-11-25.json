@@ -1,0 +1,625 @@
+{
+  "collected_at": "2026-11-25T18:16:09+00:00",
+  "date_london": "2026-11-25",
+  "counts": {
+    "seen_in_feeds": 85,
+    "new": 33,
+    "sources_live": 6,
+    "sources_total": 9
+  },
+  "source_health": [
+    {
+      "source": "bisnow_uk",
+      "name": "Bisnow UK",
+      "route": "failed",
+      "url": "https://www.bisnow.com/london",
+      "found": 0,
+      "attempts": [
+        "feed https://www.bisnow.com/london/rss -> 0",
+        "feed https://www.bisnow.com/rss/london -> 0",
+        "feed https://www.bisnow.com/london/news/rss -> 0",
+        "feed https://www.bisnow.com/rss -> 0",
+        "scrape https://www.bisnow.com/london -> 0"
+      ]
+    },
+    {
+      "source": "inside_housing",
+      "name": "Inside Housing",
+      "route": "feed",
+      "url": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
+      "found": 15,
+      "attempts": [
+        "feed https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10 -> 15"
+      ]
+    },
+    {
+      "source": "property_week_resi",
+      "name": "Property Week — Residential",
+      "route": "failed",
+      "url": "https://www.propertyweek.com/residential",
+      "found": 0,
+      "attempts": [
+        "feed https://www.propertyweek.com/rss -> 0",
+        "feed https://www.propertyweek.com/residential/rss -> 0",
+        "feed https://www.propertyweek.com/feed -> 0",
+        "scrape https://www.propertyweek.com/residential -> 0"
+      ]
+    },
+    {
+      "source": "place_north_west",
+      "name": "Place North West",
+      "route": "feed",
+      "url": "https://www.placenorthwest.co.uk/feed/",
+      "found": 10,
+      "attempts": [
+        "feed https://www.placenorthwest.co.uk/feed/ -> 10"
+      ]
+    },
+    {
+      "source": "property_industry_eye",
+      "name": "Property Industry Eye",
+      "route": "feed",
+      "url": "https://propertyindustryeye.com/feed/",
+      "found": 18,
+      "attempts": [
+        "feed https://propertyindustryeye.com/feed/ -> 18"
+      ]
+    },
+    {
+      "source": "estate_agent_today",
+      "name": "Estate Agent Today",
+      "route": "feed",
+      "url": "https://www.estateagenttoday.co.uk/newsfeeds",
+      "found": 12,
+      "attempts": [
+        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 12"
+      ]
+    },
+    {
+      "source": "landlordzone",
+      "name": "LandlordZONE",
+      "route": "failed",
+      "url": "https://www.landlordzone.co.uk/news",
+      "found": 0,
+      "attempts": [
+        "feed https://www.landlordzone.co.uk/news/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/blog/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/rss.xml -> 0",
+        "scrape https://www.landlordzone.co.uk/news -> 0"
+      ]
+    },
+    {
+      "source": "hm_land_registry",
+      "name": "HM Land Registry — UK HPI",
+      "route": "feed",
+      "url": "https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest",
+      "found": 20,
+      "attempts": [
+        "feed https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest -> 20"
+      ]
+    },
+    {
+      "source": "ons_housing",
+      "name": "ONS — Housing & Prices",
+      "route": "scrape",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications",
+      "found": 10,
+      "attempts": [
+        "feed https://www.ons.gov.uk/peoplepopulationandcommunity/housing/rss -> 0",
+        "feed https://www.ons.gov.uk/economy/inflationandpriceindices/rss -> 0",
+        "scrape https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications -> 10"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "‘These things take time’: senior civil servant responds to concerns about SAHP delivery",
+      "url": "https://insidehousing.co.uk/home/these-things-take-time-senior-civil-servant-responds-to-concerns-about-sahp-delivery-99859",
+      "published": "2026-11-25T16:30:00+00:00",
+      "excerpt": "A multibillion-pound Social and Affordable Homes Programme “takes time” to deliver, a senior civil servant said in response to concerns about the pace of its progress",
+      "entities": [
+        "These",
+        "SAHP",
+        "Social and Affordable Homes Programme"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:18+00:00",
+      "id": "a2787a082c83"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Pennycook urged to scrap permitted development rights over fears conversions deliver ‘some poorest-quality housing’",
+      "url": "https://insidehousing.co.uk/home/pennycook-urged-to-scrap-permitted-development-rights-over-fears-conversions-deliver-some-poorest-quality-housing-99818",
+      "published": "2026-11-25T14:24:09+00:00",
+      "excerpt": "Housing minister Matthew Pennycook has been urged to scrap fast-track conversions of commercial buildings into homes in England by researchers who found families are spending years in cramped, overheated flats",
+      "entities": [
+        "Pennycook",
+        "Housing",
+        "Matthew Pennycook"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:18+00:00",
+      "id": "b51095ccd127"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Rayner orders official review of Galliard buildings and calls on firm to honour its promises on unsafe evacuated block ‘without delay’",
+      "url": "https://insidehousing.co.uk/home/rayner-orders-official-review-of-galliard-buildings-and-calls-on-firm-to-honour-its-promises-on-unsafe-evacuated-block-without-delay-99826",
+      "published": "2026-11-25T16:10:47+00:00",
+      "excerpt": "The housing secretary has called on Galliard to honour its promise to reimburse residents decanted from an unsafe block for their temporary accommodation costs",
+      "entities": [
+        "Rayner",
+        "Galliard"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:18+00:00",
+      "id": "589859dcd788"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Revealed: Inside Housing Development Awards 2026 winners",
+      "url": "https://insidehousing.co.uk/home/revealed-inside-housing-development-awards-2026-winners-99695",
+      "published": "2026-11-25T14:55:51+00:00",
+      "excerpt": "We reveal the winners of this year’s Inside Housing Development Awards, which celebrate the people and teams making an exceptional contribution to the UK’s housebuilding drive",
+      "entities": [
+        "Revealed",
+        "Inside Housing Development Awards",
+        "UK’s"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:18+00:00",
+      "id": "1bd84dd3dc6f"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Buyback offers for shared owners should remain exceptional, housing association CFO says",
+      "url": "https://insidehousing.co.uk/home/buyback-offers-for-shared-owners-should-remain-exceptional-housing-association-cfo-says-99819",
+      "published": "2026-11-25T12:25:56+00:00",
+      "excerpt": "Buyback offers for shared owners should be offered in exceptional cases rather than becoming common, the chief financial officer at Southern Housing told HOMES UK",
+      "entities": [
+        "Buyback",
+        "Southern Housing",
+        "HOMES UK"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:18+00:00",
+      "id": "30bd098dd276"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Councils can’t build on their own",
+      "url": "https://insidehousing.co.uk/home/councils-cant-build-on-their-own-99530",
+      "published": "2026-11-25T07:00:00+00:00",
+      "excerpt": "Expecting local authorities to become their own developers isn’t realistic. Collaboration will be key, says Danielle Keywood at the National House Building Council",
+      "entities": [
+        "Councils",
+        "Expecting",
+        "Collaboration",
+        "Danielle Keywood",
+        "National House Building Council"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:18+00:00",
+      "id": "5bf6690ca731"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Sign-off for movement-led Carlisle masterplan",
+      "url": "https://placenorthwest.co.uk/sign-off-for-movement-led-carlisle-masterplan",
+      "published": "2026-11-25T13:53:10+00:00",
+      "excerpt": "Cumberland Council’s executive has given its blessing for the document to become its strategic framework for coordinating regeneration, growth and investment in the city up to 2050. The post Sign-off for movement-led Carlisle masterplan appeared first on Place North West .",
+      "entities": [
+        "Sign-off",
+        "Carlisle",
+        "Cumberland Council’s",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:25+00:00",
+      "id": "9e3b14658bbe"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "DAVOS, Brickland unveil £250m Liverpool towers vision",
+      "url": "https://placenorthwest.co.uk/davos-brickland-unveil-250m-liverpool-towers-vision",
+      "published": "2026-11-25T11:50:50+00:00",
+      "excerpt": "Change looks to be on the horizon for the former Norton scrap metal site, with the plot’s new owners outlining ambitions for three residential blocks rising to 26 storeys and an eight-storey hotel. The post DAVOS, Brickland unveil £250m Liverpool towers vision appeared first on Place North West .",
+      "entities": [
+        "DAVOS",
+        "Brickland",
+        "Liverpool",
+        "Change",
+        "Norton",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:25+00:00",
+      "id": "e76e068e3343"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Salix presses ahead with latest phase of £55m Salford remediation",
+      "url": "https://placenorthwest.co.uk/salix-presses-ahead-with-latest-phase-of-55m-salford-remediation",
+      "published": "2026-11-25T11:11:07+00:00",
+      "excerpt": "Eight tower blocks across the city are to have their non-complaint external systems replaced as the housing provider seeks to bring its assets in line with the Building Safety Act. The post Salix presses ahead with latest phase of £55m Salford remediation appeared first on Place North West .",
+      "entities": [
+        "Salix",
+        "Salford",
+        "Eight",
+        "Building Safety Act. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:25+00:00",
+      "id": "9af0952e381f"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Fylde to invest in bolstering planning team",
+      "url": "https://placenorthwest.co.uk/fylde-to-invest-in-bolstering-planning-team",
+      "published": "2026-11-25T07:50:19+00:00",
+      "excerpt": "The council’s three-strong department is to double in size under proposals to invest the uplift in planning application fees on a trio of hires. The post Fylde to invest in bolstering planning team appeared first on Place North West .",
+      "entities": [
+        "Fylde",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:26+00:00",
+      "id": "0d43a39f7191"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Buyers to get legal “health check” before making an offer",
+      "url": "https://propertyindustryeye.com/buyers-to-get-legal-health-check-before-making-an-offer",
+      "published": "2026-11-25T06:54:02+00:00",
+      "excerpt": "Purchases complete almost five times faster than average",
+      "entities": [
+        "Buyers",
+        "Purchases"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:27+00:00",
+      "id": "c6585bf7d51b"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Double council tax removing second homes in some areas",
+      "url": "https://propertyindustryeye.com/double-council-tax-removing-second-homes-in-some-areas",
+      "published": "2026-11-25T06:52:04+00:00",
+      "excerpt": "Property prices back to 2021 levels in several holiday home destinations",
+      "entities": [
+        "Double",
+        "Property"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:27+00:00",
+      "id": "1c461f7d4308"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Landlords seek data protection clarity on rental register",
+      "url": "https://propertyindustryeye.com/landlords-seek-data-protection-clarity-on-rental-register",
+      "published": "2026-11-25T06:50:26+00:00",
+      "excerpt": "Who will be able to access a landlord's personal information?",
+      "entities": [
+        "Landlords"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:27+00:00",
+      "id": "0fc3f0d6f73d"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Independent agents squeezed on three fronts as 2027 approaches",
+      "url": "https://propertyindustryeye.com/independent-agents-squeezed-on-three-fronts-as-2027-approaches",
+      "published": "2026-11-25T06:48:06+00:00",
+      "excerpt": "Free one-day masterclass for independent agents",
+      "entities": [
+        "Independent",
+        "Free"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:27+00:00",
+      "id": "0bdabb728678"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Huge fine for property firm after hundreds of complaints",
+      "url": "https://propertyindustryeye.com/huge-fine-for-property-firm-after-hundreds-of-complaints",
+      "published": "2026-11-25T06:46:40+00:00",
+      "excerpt": "TPO said the firm’s failings were “systemic”",
+      "entities": [
+        "Huge"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:27+00:00",
+      "id": "eb216f73272a"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Limited companies outgrow individual BTL purchases for first time",
+      "url": "https://propertyindustryeye.com/limited-companies-outgrow-individual-btl-purchases-for-first-time",
+      "published": "2026-11-25T06:44:18+00:00",
+      "excerpt": "52% of mortgaged purchases were by company landlords",
+      "entities": [
+        "Limited"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:27+00:00",
+      "id": "58a351fd7f3c"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "eXp UK sales rise 18.8% despite wider market slowdown",
+      "url": "https://propertyindustryeye.com/exp-uk-sales-rise-18-8-despite-wider-market-slowdown",
+      "published": "2026-11-25T06:42:18+00:00",
+      "excerpt": "New instructions far outperformed the wider market",
+      "entities": [],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:27+00:00",
+      "id": "95de08e0bfcc"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Nova backs 28-day exchange target with membership",
+      "url": "https://propertyindustryeye.com/nova-backs-28-day-exchange-target-with-membership",
+      "published": "2026-11-25T06:40:34+00:00",
+      "excerpt": "Aiming to exchange contracts within 28 days",
+      "entities": [
+        "Nova",
+        "Aiming"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:27+00:00",
+      "id": "f2d2833b9a6c"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Less than one-in-four can afford to move home next year",
+      "url": "https://propertyindustryeye.com/less-than-one-in-four-can-afford-to-move-home-next-year",
+      "published": "2026-11-25T06:38:38+00:00",
+      "excerpt": "Almost half have dipped into savings to cover everyday outgoings",
+      "entities": [
+        "Less",
+        "Almost"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:27+00:00",
+      "id": "b1890d088552"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Call for consumer watchdogs to probe ‘fake’ agency reviews",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/call-for-consumer-watchdogs-to-probe-fake-agency-reviews",
+      "published": "2026-11-25T00:07:00+00:00",
+      "excerpt": "Reviews service allAgents has returned to its decade-long campaign claiming alleged fake reviews on some platforms. Back in 2017 it was a vocal critic of Trustpilot’s reviews of Purplebricks. Now allAgents has returned to the fray with a claim that inadequate moderation on some review websites could be misleading unsuspecting consumers. Joanna Irvine, Customer Experience […]",
+      "entities": [
+        "Call",
+        "Reviews",
+        "Back",
+        "Trustpilot’s",
+        "Purplebricks. Now",
+        "Joanna Irvine",
+        "Customer Experience"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:28+00:00",
+      "id": "5f913d756feb"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Major agency admits flat sales facing ‘headwinds’",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/major-agency-admits-flat-sales-facing-headwinds",
+      "published": "2026-11-25T00:05:00+00:00",
+      "excerpt": "Winkworth admits houses are easier to find buyers for",
+      "entities": [
+        "Major",
+        "Winkworth"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:28+00:00",
+      "id": "f5c1d672f8bd"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Spicerhaart signs three year deal to cut agent admin",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/spicerhaart-sign-three-year-deal-to-cut-agent-admin",
+      "published": "2026-11-25T00:04:00+00:00",
+      "excerpt": "The deal builds on a decade-long relationship between the two firms",
+      "entities": [
+        "Spicerhaart"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:28+00:00",
+      "id": "3ab33266e2f4"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "New FTB mortgage takes family-member income into account",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/new-ftb-mortgage-takes-family-member-income-into-account",
+      "published": "2026-11-25T00:03:00+00:00",
+      "excerpt": "HSBC is the latest lender to produce this kind of mortgage",
+      "entities": [
+        "New FTB",
+        "HSBC"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:28+00:00",
+      "id": "4620c1bce974"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Property Tax – bid to charge more for high-value homes",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/property-tax-bid-to-charge-more-for-high-value-homes",
+      "published": "2026-11-25T00:02:00+00:00",
+      "excerpt": "There are relatively few homes in Scotland priced above £1m",
+      "entities": [
+        "Property Tax"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:28+00:00",
+      "id": "8bdd34c3bc52"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Independent agents under attack on three fronts, claims industry body",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/independent-agents-under-attack-on-three-fronts-claims-industry-body",
+      "published": "2026-11-25T00:00:00+00:00",
+      "excerpt": "A free event for agents is planned for February",
+      "entities": [
+        "Independent"
+      ],
+      "kind": "news",
+      "collected_at": "2026-11-25T18:16:28+00:00",
+      "id": "7c6e51cc9d59"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Adult social care finance report, England: 2025 to 2026",
+      "url": "https://gov.uk/government/statistics/adult-social-care-finance-report-england-2025-to-2026",
+      "published": "2026-11-25T15:34:39+00:00",
+      "excerpt": "Official statistics on adult social care finance in councils with adult social services responsibilities.",
+      "entities": [
+        "Adult",
+        "Official"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-25T18:16:34+00:00",
+      "id": "a5871e8c0aae"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Public dialogue on the governance of engineering biology",
+      "url": "https://gov.uk/government/publications/public-dialogue-on-the-governance-of-engineering-biology",
+      "published": "2026-11-25T14:58:29+00:00",
+      "excerpt": "Findings from a public dialogue involving 56 participants from across the 4 UK nations on the governance of engineering biology.",
+      "entities": [
+        "Public",
+        "Findings"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-25T18:16:34+00:00",
+      "id": "430b51ed6687"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Seabird guano imports: hazard identification for risks to terrestrial animal health",
+      "url": "https://gov.uk/government/publications/seabird-guano-imports-hazard-identification-for-risks-to-terrestrial-animal-health",
+      "published": "2026-11-25T10:32:42+00:00",
+      "excerpt": "Hazard identification for the risks to animal health from the import of seabird guano into Great Britain in December 2024.",
+      "entities": [
+        "Seabird",
+        "Hazard",
+        "Great Britain"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-25T18:16:34+00:00",
+      "id": "0ede0a312783"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Cyber Essentials management information",
+      "url": "https://gov.uk/government/statistical-data-sets/cyber-essentials-management-information",
+      "published": "2026-11-25T10:00:03+00:00",
+      "excerpt": "Figures showing the number of Cyber Essentials certificates awarded, by quarter.",
+      "entities": [
+        "Cyber Essentials",
+        "Figures"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-25T18:16:34+00:00",
+      "id": "4c341f7d3ad8"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Tax-Free Childcare Statistics September 2026",
+      "url": "https://gov.uk/government/statistics/tax-free-childcare-statistics-september-2026",
+      "published": "2026-11-25T09:30:08+00:00",
+      "excerpt": "These statistics provide information about families using Tax-Free Childcare",
+      "entities": [
+        "Tax-Free Childcare Statistics September",
+        "These",
+        "Tax-Free Childcare"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-25T18:16:34+00:00",
+      "id": "2043dff711f7"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Fire workforce and pension statistics, year ending March 2026",
+      "url": "https://gov.uk/government/statistics/fire-workforce-and-pension-statistics-year-ending-march-2026",
+      "published": "2026-11-25T09:30:07+00:00",
+      "excerpt": "Information on total workforce and diversity, firefighter injuries, attacks on firefighters, firefighters’ pension income, expenditure and membership.",
+      "entities": [
+        "Fire",
+        "Information"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-25T18:16:34+00:00",
+      "id": "cbb5f7621167"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Electric vehicle charging infrastructure statistics: 1 October 2026",
+      "url": "https://gov.uk/government/statistics/electric-vehicle-charging-infrastructure-statistics-1-october-2026",
+      "published": "2026-11-25T09:30:05+00:00",
+      "excerpt": "Quarterly statistics on public electric vehicle chargers and grant scheme funding for electric vehicle charging in the United Kingdom.",
+      "entities": [
+        "Electric",
+        "Quarterly",
+        "United Kingdom"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-25T18:16:34+00:00",
+      "id": "725762c649dd"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Childcare providers and inspections as at 31 August 2026",
+      "url": "https://gov.uk/government/statistics/childcare-providers-and-inspections-as-at-31-august-2026",
+      "published": "2026-11-25T09:30:00+00:00",
+      "excerpt": "This release includes registered childcare providers and places, inspection outcomes, and joiners and leavers as at 31 August 2026.",
+      "entities": [
+        "Childcare"
+      ],
+      "kind": "data",
+      "collected_at": "2026-11-25T18:16:34+00:00",
+      "id": "f733939d41c0"
+    }
+  ]
+}
