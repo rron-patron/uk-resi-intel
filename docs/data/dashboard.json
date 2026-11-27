@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-11-26T17:58:10+00:00",
-  "generated_at_london": "2026-11-26T17:58+00:00",
-  "date_label": "26 November 2026",
-  "time_label": "17:58 GMT",
-  "executive_summary": "AI analysis did not run for this edition, so the briefing below is unanalysed. Reason: Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChRyPzV4DDuP9t1XpnoiL'}\n\n37 items were collected and are listed under Top stories with their original headlines and links. Themes and companies are keyword counts, not analysis.",
+  "generated_at_utc": "2026-11-27T17:43:31+00:00",
+  "generated_at_london": "2026-11-27T17:43+00:00",
+  "date_label": "27 November 2026",
+  "time_label": "17:43 GMT",
+  "executive_summary": "AI analysis did not run for this edition, so the briefing below is unanalysed. Reason: Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChTr67sFy5f8pdx5AXuRk'}\n\n37 items were collected and are listed under Top stories with their original headlines and links. Themes and companies are keyword counts, not analysis.",
   "sentiment": {
     "overall": "neutral",
     "score": 0,
@@ -16,13 +16,20 @@
   "themes": [
     {
       "name": "Residential investment",
-      "count": 8,
+      "count": 7,
       "direction": "steady",
       "summary": "",
       "article_ids": []
     },
     {
-      "name": "Interest rates & mortgages",
+      "name": "Housing supply",
+      "count": 4,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Planning policy",
       "count": 3,
       "direction": "steady",
       "summary": "",
@@ -30,21 +37,21 @@
     },
     {
       "name": "Affordable housing",
+      "count": 3,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Interest rates & mortgages",
       "count": 2,
       "direction": "steady",
       "summary": "",
       "article_ids": []
     },
     {
-      "name": "Planning policy",
-      "count": 2,
-      "direction": "steady",
-      "summary": "",
-      "article_ids": []
-    },
-    {
-      "name": "Housing supply",
-      "count": 2,
+      "name": "Student housing",
+      "count": 1,
       "direction": "steady",
       "summary": "",
       "article_ids": []
@@ -58,115 +65,115 @@
       "context": ""
     },
     {
-      "name": "Research",
-      "type": "Other",
-      "mentions": 3,
-      "context": ""
-    },
-    {
-      "name": "Wales and Northern Ireland",
-      "type": "Other",
-      "mentions": 3,
-      "context": ""
-    },
-    {
-      "name": "Junction",
+      "name": "Housing",
       "type": "Other",
       "mentions": 2,
       "context": ""
     },
     {
-      "name": "Nationwide",
+      "name": "England’s",
       "type": "Other",
       "mentions": 2,
       "context": ""
     },
     {
-      "name": "First-time",
+      "name": "Landlords",
       "type": "Other",
       "mentions": 2,
       "context": ""
     },
     {
-      "name": "Almost",
+      "name": "Management",
       "type": "Other",
       "mentions": 2,
       "context": ""
     },
     {
-      "name": "Report",
-      "type": "Other",
-      "mentions": 2,
-      "context": ""
-    },
-    {
-      "name": "Patron Makes",
+      "name": "Google Buys King's Cross",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "Affordable Housing Push As",
+      "name": "HQ For",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "Investors Warm To Sector",
+      "name": "The London Deal Sheet",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "Hyde and Patron Capital",
+      "name": "Google",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "Lloyds",
+      "name": "Pancras Square",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "Lloyds Banking Group",
+      "name": "King's Cross",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "Together Housing Group",
+      "name": "London",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "Royal Gateway",
+      "name": "Hyde",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "Canning Town",
+      "name": "Hyde and European",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "Peter Apps",
+      "name": "Patron Capital",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "Birmingham. An",
+      "name": "The Week",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "Birmingham",
+      "name": "TSMs",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Rayner",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Galliard",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Housing Week London. The",
       "type": "Other",
       "mentions": 1,
       "context": ""
@@ -183,757 +190,761 @@
   "regions": [],
   "stories": [
     {
-      "id": "c5b5e2bd294f",
-      "title": "Lloyds agrees £265m deal with housing association",
+      "id": "8d364fbdc9bb",
+      "title": "Hyde and private equity firm launch £250m affordable housing venture",
       "source": "Inside Housing",
       "source_key": "inside_housing",
-      "url": "https://insidehousing.co.uk/home/lloyds-agrees-265m-deal-with-housing-association-99876",
-      "published": "2026-11-26T16:00:00+00:00",
+      "url": "https://insidehousing.co.uk/home/hyde-and-private-equity-firm-launch-250m-affordable-housing-venture-99896",
+      "published": "2026-11-27T16:30:00+00:00",
       "kind": "news",
-      "excerpt": "Lloyds Banking Group has agreed a £265m finance package with Together Housing Group",
+      "excerpt": "Housing association Hyde and European private equity investor Patron Capital have formed a joint venture to invest more than £250m in affordable housing",
       "importance": "Medium",
-      "summary": "Lloyds Banking Group has agreed a £265m finance package with Together Housing Group",
+      "summary": "Housing association Hyde and European private equity investor Patron Capital have formed a joint venture to invest more than £250m in affordable housing",
       "why_it_matters": "",
       "themes": [
         "Residential investment",
         "Affordable housing"
       ],
       "companies": [
-        "Lloyds",
-        "Lloyds Banking Group",
-        "Together Housing Group"
+        "Hyde",
+        "Housing",
+        "Hyde and European",
+        "Patron Capital"
       ],
       "locations": []
     },
     {
-      "id": "2366164eadfc",
-      "title": "Language programmes evaluation reports",
+      "id": "6557647f3076",
+      "title": "The Week in Housing: TSMs deep dive, Rayner comes down hard on Galliard, and headlines from Housing Week London",
+      "source": "Inside Housing",
+      "source_key": "inside_housing",
+      "url": "https://insidehousing.co.uk/home/the-week-in-housing-tsms-deep-dive-rayner-comes-down-hard-on-galliard-and-headlines-from-housing-week-london-99870",
+      "published": "2026-11-27T16:23:00+00:00",
+      "kind": "news",
+      "excerpt": "The Week in Housing is our weekly newsletter, rounding up the most important headlines for housing professionals. Sign up below to get it direct to your inbox every Friday",
+      "importance": "Medium",
+      "summary": "The Week in Housing is our weekly newsletter, rounding up the most important headlines for housing professionals. Sign up below to get it direct to your inbox every Friday",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "The Week",
+        "Housing",
+        "TSMs",
+        "Rayner"
+      ],
+      "locations": []
+    },
+    {
+      "id": "fa5c84f050c8",
+      "title": "9 takeaways from HOMES UK 2026",
+      "source": "Inside Housing",
+      "source_key": "inside_housing",
+      "url": "https://insidehousing.co.uk/home/9-takeaways-from-homes-uk-2026-99877",
+      "published": "2026-11-27T16:06:41+00:00",
+      "kind": "news",
+      "excerpt": "This week the housing sector, including most of Inside Housing’s editorial team, gathered at Excel London for the two-day HOMES UK event. What were the main takeaways?",
+      "importance": "Medium",
+      "summary": "This week the housing sector, including most of Inside Housing’s editorial team, gathered at Excel London for the two-day HOMES UK event. What were the main takeaways?",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "HOMES UK",
+        "Inside Housing’s",
+        "Excel London",
+        "What"
+      ],
+      "locations": []
+    },
+    {
+      "id": "1137cbfcfc25",
+      "title": "National assessment of flood and coastal erosion risk in England 2024",
       "source": "HM Land Registry — UK HPI",
       "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/language-programmes-evaluation-interim-report",
-      "published": "2026-11-26T16:00:00+00:00",
+      "url": "https://gov.uk/government/publications/national-assessment-of-flood-and-coastal-erosion-risk-in-england-2024",
+      "published": "2026-11-27T15:00:57+00:00",
       "kind": "data",
-      "excerpt": "Findings from an evaluation of the delivery of multiple programmes that support language provision in schools in England.",
+      "excerpt": "This assessment provides a picture of current and future flood and coastal erosion risk across England.",
       "importance": "Medium",
-      "summary": "Findings from an evaluation of the delivery of multiple programmes that support language provision in schools in England.",
+      "summary": "This assessment provides a picture of current and future flood and coastal erosion risk across England.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "National"
+      ],
+      "locations": []
+    },
+    {
+      "id": "03acd911a5f9",
+      "title": "New housing supply in England falls to lowest annual total in a decade, figures reveal",
+      "source": "Inside Housing",
+      "source_key": "inside_housing",
+      "url": "https://insidehousing.co.uk/home/new-housing-supply-in-england-falls-to-lowest-annual-total-in-a-decade-figures-reveal-99889",
+      "published": "2026-11-27T14:30:00+00:00",
+      "kind": "news",
+      "excerpt": "The number of new homes added to England’s housing stock in the last financial year fell to a 10-year low, the latest official figures show",
+      "importance": "Medium",
+      "summary": "The number of new homes added to England’s housing stock in the last financial year fell to a 10-year low, the latest official figures show",
       "why_it_matters": "",
       "themes": [
         "Housing supply"
       ],
       "companies": [
-        "Language",
-        "Findings"
+        "England’s"
       ],
       "locations": []
     },
     {
-      "id": "845d753d1a42",
-      "title": "National survey of children’s experiences of social care: scoping and feasibility",
+      "id": "2d0b8b437686",
+      "title": "UK Import Trends Monitor",
       "source": "HM Land Registry — UK HPI",
       "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/national-survey-of-childrens-experiences-of-social-care-scoping-and-feasibility",
-      "published": "2026-11-26T16:00:00+00:00",
+      "url": "https://gov.uk/government/publications/import-trends-monitor",
+      "published": "2026-11-27T12:33:29+00:00",
       "kind": "data",
-      "excerpt": "Research report that explores the feasibility of developing a national survey of children and young people's experiences of children's social care.",
+      "excerpt": "This new tool provides import data for goods to the UK over the past year, helping identify anomalies in volume and prices that may affect UK producers.",
       "importance": "Medium",
-      "summary": "Research report that explores the feasibility of developing a national survey of children and young people's experiences of children's social care.",
+      "summary": "This new tool provides import data for goods to the UK over the past year, helping identify anomalies in volume and prices that may affect UK producers.",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "National",
-        "Research"
+        "UK Import Trends Monitor"
       ],
       "locations": []
     },
     {
-      "id": "2b167b9a46b6",
-      "title": "RPC Opinion: EU Partnership Bill",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/rpc-opinion-eu-partnership-bill",
-      "published": "2026-11-26T15:49:40+00:00",
-      "kind": "data",
-      "excerpt": "Regulatory Policy Committee's opinion of the quality of the evidence and analysis in the impact assessment from the Cabinet Office",
-      "importance": "Medium",
-      "summary": "Regulatory Policy Committee's opinion of the quality of the evidence and analysis in the impact assessment from the Cabinet Office",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "RPC Opinion",
-        "EU Partnership Bill. Regulatory",
-        "Policy Committee's",
-        "Cabinet Office"
-      ],
-      "locations": []
-    },
-    {
-      "id": "bd0b60066d56",
-      "title": "UK AI compute benefits realisation report",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/uk-ai-compute-benefits-realisation-report",
-      "published": "2026-11-26T15:44:58+00:00",
-      "kind": "data",
-      "excerpt": "Report on benefits realisation and return on investment for the UK government’s investment in AI compute infrastructure.…",
-      "importance": "Medium",
-      "summary": "Report on benefits realisation and return on investment for the UK government’s investment in AI compute infrastructure.…",
-      "why_it_matters": "",
-      "themes": [
-        "Residential investment"
-      ],
-      "companies": [
-        "UK AI",
-        "Report"
-      ],
-      "locations": []
-    },
-    {
-      "id": "0e5b1777368f",
-      "title": "Quantifying artificial intelligence (AI) compute user demand",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/quantifying-artificial-intelligence-ai-compute-user-demand",
-      "published": "2026-11-26T15:37:38+00:00",
-      "kind": "data",
-      "excerpt": "This report estimates the present and future advanced AI compute needs across academia, industry, and government.",
-      "importance": "Medium",
-      "summary": "This report estimates the present and future advanced AI compute needs across academia, industry, and government.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Quantifying"
-      ],
-      "locations": []
-    },
-    {
-      "id": "af5e514753c2",
-      "title": "Baseline evaluation of the AI Research Resource (AIRR)",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/baseline-evaluation-of-the-ai-research-resource-airr",
-      "published": "2026-11-26T15:00:52+00:00",
-      "kind": "data",
-      "excerpt": "Process and early impact evaluation of the UK Government’s investments into Dawn (Cambridge) and Isambard-AI (Bristol) supercomputers.",
-      "importance": "Medium",
-      "summary": "Process and early impact evaluation of the UK Government’s investments into Dawn (Cambridge) and Isambard-AI (Bristol) supercomputers.",
-      "why_it_matters": "",
-      "themes": [
-        "Residential investment"
-      ],
-      "companies": [
-        "Baseline",
-        "AI Research Resource",
-        "AIRR",
-        "Process"
-      ],
-      "locations": []
-    },
-    {
-      "id": "2bf19b7742ce",
-      "title": "Bolton lines up 275,000 sq ft Peel industrial for approval",
+      "id": "530c82fc0102",
+      "title": "Henley makes its case ahead of re-examination of £1.3bn Salford scheme",
       "source": "Place North West",
       "source_key": "place_north_west",
-      "url": "https://placenorthwest.co.uk/bolton-lines-up-275000-sq-ft-peel-industrial-for-approval",
-      "published": "2026-11-26T14:41:04+00:00",
+      "url": "https://placenorthwest.co.uk/henley-makes-its-case-ahead-of-re-examination-of-1-3bn-salford-scheme",
+      "published": "2026-11-27T11:16:47+00:00",
       "kind": "news",
-      "excerpt": "Outline plans for up to three units on 22 acres close to Junction 4 of the M61 have been recommended for approval by the council's officers, who agree with the developer that the site is Grey Belt. The post Bolton lines up 275,000 sq ft Peel industrial for approval appeared first on Place North West .",
+      "excerpt": "As it prepares to face the city council's planning committee for a third time, the developer behind plans for Regent Park, which features a 78-storey tower, has bolstered its case in a raft of fresh planning documents. The post Henley makes its case ahead of re-examination of £1.3bn Salford scheme appeared first on Place North West .",
       "importance": "Medium",
-      "summary": "Outline plans for up to three units on 22 acres close to Junction 4 of the M61 have been recommended for approval by the council's officers, who agree with the developer that the site is Grey Belt. The post Bolton lines ",
+      "summary": "As it prepares to face the city council's planning committee for a third time, the developer behind plans for Regent Park, which features a 78-storey tower, has bolstered its case in a raft of fresh planning documents. T",
+      "why_it_matters": "",
+      "themes": [
+        "Planning policy",
+        "Residential investment"
+      ],
+      "companies": [
+        "Henley",
+        "Salford",
+        "Regent Park",
+        "Place North West"
+      ],
+      "locations": []
+    },
+    {
+      "id": "356b6e5d8ec3",
+      "title": "Price paid data: October 2026",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/statistical-data-sets/price-paid-data-october-2026",
+      "published": "2026-11-27T11:00:05+00:00",
+      "kind": "data",
+      "excerpt": "…The current month's Price Paid Data includes new monthly transactions, earlier updates and SPPD/APPD, with CSV and TXT downloads.…",
+      "importance": "Medium",
+      "summary": "…The current month's Price Paid Data includes new monthly transactions, earlier updates and SPPD/APPD, with CSV and TXT downloads.…",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Price",
+        "Price Paid Data",
+        "SPPD",
+        "APPD"
+      ],
+      "locations": []
+    },
+    {
+      "id": "47674a20aab5",
+      "title": "GALLERY | Inside the new Liverpool School of Architecture building",
+      "source": "Place North West",
+      "source_key": "place_north_west",
+      "url": "https://placenorthwest.co.uk/gallery-inside-the-new-liverpool-school-of-architecture-building",
+      "published": "2026-11-27T10:36:45+00:00",
+      "kind": "news",
+      "excerpt": "Designed with students and staff, the refurbished and extended University of Liverpool facility is equipped to help budding architects build up skills in virtual reality and digital design. The post GALLERY | Inside the new Liverpool School of Architecture building appeared first on Place North West .",
+      "importance": "Medium",
+      "summary": "Designed with students and staff, the refurbished and extended University of Liverpool facility is equipped to help budding architects build up skills in virtual reality and digital design. The post GALLERY | Inside the ",
+      "why_it_matters": "",
+      "themes": [
+        "Student housing"
+      ],
+      "companies": [
+        "GALLERY",
+        "Inside",
+        "Liverpool School of Architecture",
+        "Designed"
+      ],
+      "locations": []
+    },
+    {
+      "id": "ea41e54800f0",
+      "title": "Homes England director addresses concerns around SAHP annual profiles as CEO predicts ‘real slowing down’ in delivery",
+      "source": "Inside Housing",
+      "source_key": "inside_housing",
+      "url": "https://insidehousing.co.uk/home/homes-england-director-addresses-concerns-around-sahp-annual-profiles-as-ceo-predicts-real-slowing-down-in-delivery-99885",
+      "published": "2026-11-27T10:30:00+00:00",
+      "kind": "news",
+      "excerpt": "Homes England’s director of affordable housing has responded to concerns about grant funding availability and annual drawdown constraints",
+      "importance": "Medium",
+      "summary": "Homes England’s director of affordable housing has responded to concerns about grant funding availability and annual drawdown constraints",
+      "why_it_matters": "",
+      "themes": [
+        "Housing supply",
+        "Residential investment",
+        "Affordable housing"
+      ],
+      "companies": [
+        "Homes England",
+        "SAHP",
+        "Homes England’s"
+      ],
+      "locations": []
+    },
+    {
+      "id": "92bd325fb91c",
+      "title": "Breck picks up contentious South Ribble plot",
+      "source": "Place North West",
+      "source_key": "place_north_west",
+      "url": "https://placenorthwest.co.uk/breck-picks-up-contentious-south-ribble-plot",
+      "published": "2026-11-27T10:29:46+00:00",
+      "kind": "news",
+      "excerpt": "Nine acres off Chain House Lane in Whitestake are the subject of proposals for 118 affordable homes. The post Breck picks up contentious South Ribble plot appeared first on Place North West .",
+      "importance": "Medium",
+      "summary": "Nine acres off Chain House Lane in Whitestake are the subject of proposals for 118 affordable homes. The post Breck picks up contentious South Ribble plot appeared first on Place North West .",
+      "why_it_matters": "",
+      "themes": [
+        "Affordable housing"
+      ],
+      "companies": [
+        "Breck",
+        "South Ribble",
+        "Nine",
+        "Chain House Lane"
+      ],
+      "locations": []
+    },
+    {
+      "id": "4dbbbb539d2d",
+      "title": "Aldi tipped for Wigton win",
+      "source": "Place North West",
+      "source_key": "place_north_west",
+      "url": "https://placenorthwest.co.uk/aldi-tipped-for-wigton-win",
+      "published": "2026-11-27T10:17:26+00:00",
+      "kind": "news",
+      "excerpt": "Plans for a foodstore go before Cumberland Council’s planning committee next week recommended for approval. The post Aldi tipped for Wigton win appeared first on Place North West .",
+      "importance": "Medium",
+      "summary": "Plans for a foodstore go before Cumberland Council’s planning committee next week recommended for approval. The post Aldi tipped for Wigton win appeared first on Place North West .",
       "why_it_matters": "",
       "themes": [
         "Planning policy"
       ],
       "companies": [
-        "Bolton",
-        "Peel",
-        "Outline",
-        "Junction"
+        "Aldi",
+        "Wigton",
+        "Plans",
+        "Cumberland Council’s"
       ],
       "locations": []
     },
     {
-      "id": "25dd81b72f80",
-      "title": "Sefton prepares to turn the page on Sandway",
-      "source": "Place North West",
-      "source_key": "place_north_west",
-      "url": "https://placenorthwest.co.uk/sefton-prepares-to-turn-the-page-on-sandway",
-      "published": "2026-11-26T13:44:16+00:00",
-      "kind": "news",
-      "excerpt": "Work is expected to complete before Christmas on the organisation’s final scheme, as the council gears up for a turbo-charged housing delivery programme up to 2030. The post Sefton prepares to turn the page on Sandway appeared first on Place North West .",
-      "importance": "Medium",
-      "summary": "Work is expected to complete before Christmas on the organisation’s final scheme, as the council gears up for a turbo-charged housing delivery programme up to 2030. The post Sefton prepares to turn the page on Sandway ap",
-      "why_it_matters": "",
-      "themes": [
-        "Housing supply"
-      ],
-      "companies": [
-        "Sefton",
-        "Sandway. Work",
-        "Christmas",
-        "Sandway"
-      ],
-      "locations": []
-    },
-    {
-      "id": "d668d835ccdd",
-      "title": "HMPPS Offender Equalities Annual Report 2025 to 2026",
+      "id": "4e0860df3246",
+      "title": "Business enterprise research and development, UK: 2025",
       "source": "HM Land Registry — UK HPI",
       "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistics/hmpps-offender-equalities-annual-report-2025-to-2026",
-      "published": "2026-11-26T13:20:14+00:00",
+      "url": "https://gov.uk/government/statistics/business-enterprise-research-and-development-uk-2025",
+      "published": "2026-11-27T09:30:02+00:00",
       "kind": "data",
-      "excerpt": "This report provides statistics on offenders in prison and their protected characteristics.",
+      "excerpt": "Spending and numbers employed on research and development performed by businesses in the UK, including data on sources of funds and regional distribution.",
       "importance": "Medium",
-      "summary": "This report provides statistics on offenders in prison and their protected characteristics.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "HMPPS Offender Equalities Annual",
-        "Report"
-      ],
-      "locations": []
-    },
-    {
-      "id": "483a4d88c5f7",
-      "title": "Government launches investigation into supported exempt accommodation in Birmingham",
-      "source": "Inside Housing",
-      "source_key": "inside_housing",
-      "url": "https://insidehousing.co.uk/home/government-launches-investigation-into-supported-exempt-accommodation-in-birmingham-99868",
-      "published": "2026-11-26T12:28:12+00:00",
-      "kind": "news",
-      "excerpt": "An investigation has been launched by the government into supported exempt accommodation in Birmingham",
-      "importance": "Medium",
-      "summary": "An investigation has been launched by the government into supported exempt accommodation in Birmingham",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Birmingham. An",
-        "Birmingham"
-      ],
-      "locations": []
-    },
-    {
-      "id": "35ada6c97c5d",
-      "title": "Royal Gateway transfer slab emergency evacuation: the full story",
-      "source": "Inside Housing",
-      "source_key": "inside_housing",
-      "url": "https://insidehousing.co.uk/home/royal-gateway-transfer-slab-emergency-evacuation-the-full-story-99674",
-      "published": "2026-11-26T12:24:36+00:00",
-      "kind": "news",
-      "excerpt": "A complex of residential buildings in Canning Town has been evacuated since last month due to serious cracking in their transfer slabs. The saga should be a loud and clear warning to the sector, writes Peter Apps",
-      "importance": "Medium",
-      "summary": "A complex of residential buildings in Canning Town has been evacuated since last month due to serious cracking in their transfer slabs. The saga should be a loud and clear warning to the sector, writes Peter Apps",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Royal Gateway",
-        "Canning Town",
-        "Peter Apps"
-      ],
-      "locations": []
-    },
-    {
-      "id": "227adf37514e",
-      "title": "Investigating use of Offshore Service Providers",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/investigating-use-of-offshore-service-providers",
-      "published": "2026-11-26T10:08:35+00:00",
-      "kind": "data",
-      "excerpt": "This research explored what drives customer demand for offshore service providers, how customers access them and their experiences of using them.",
-      "importance": "Medium",
-      "summary": "This research explored what drives customer demand for offshore service providers, how customers access them and their experiences of using them.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Investigating",
-        "Offshore Service Providers. This"
-      ],
-      "locations": []
-    },
-    {
-      "id": "edc280c4f01b",
-      "title": "Business awareness and use of the Customs Civil Penalty Regime",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/business-awareness-and-use-of-the-customs-civil-penalty-regime",
-      "published": "2026-11-26T10:00:02+00:00",
-      "kind": "data",
-      "excerpt": "Research was conducted with businesses that have interacted with the Customs Civil Penalty Regime (CCP), exploring their experiences and levels of awareness.",
-      "importance": "Medium",
-      "summary": "Research was conducted with businesses that have interacted with the Customs Civil Penalty Regime (CCP), exploring their experiences and levels of awareness.",
+      "summary": "Spending and numbers employed on research and development performed by businesses in the UK, including data on sources of funds and regional distribution.",
       "why_it_matters": "",
       "themes": [],
       "companies": [
         "Business",
-        "Customs Civil Penalty Regime",
-        "Research"
+        "Spending"
       ],
       "locations": []
     },
     {
-      "id": "427f79898b88",
-      "title": "Research into Voluntary National Insurance contributions",
+      "id": "55e4723beacd",
+      "title": "The impact of Sport England’s Local Delivery Pilots on adult physical activity",
       "source": "HM Land Registry — UK HPI",
       "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/research-into-voluntary-national-insurance-contributions",
-      "published": "2026-11-26T10:00:02+00:00",
+      "url": "https://gov.uk/government/publications/the-impact-of-sport-englands-local-delivery-pilots-on-adult-physical-activity",
+      "published": "2026-11-27T09:30:02+00:00",
       "kind": "data",
-      "excerpt": "HM Revenue and Customs (HMRC) commissioned Ipsos to undertake qualitative research with customers who had paid voluntary National Insurance contributions.",
+      "excerpt": "Research on the effect of Sport England's Local Delivery Pilots on adult sports participation, using Active Lives Survey data from 2015 to 2025.",
       "importance": "Medium",
-      "summary": "HM Revenue and Customs (HMRC) commissioned Ipsos to undertake qualitative research with customers who had paid voluntary National Insurance contributions.",
+      "summary": "Research on the effect of Sport England's Local Delivery Pilots on adult sports participation, using Active Lives Survey data from 2015 to 2025.",
       "why_it_matters": "",
-      "themes": [],
+      "themes": [
+        "Housing supply"
+      ],
       "companies": [
+        "Sport England’s Local Delivery",
+        "Pilots",
         "Research",
-        "Voluntary National Insurance",
-        "HM Revenue and Customs",
-        "HMRC"
+        "Sport England's Local Delivery"
       ],
       "locations": []
     },
     {
-      "id": "617ca39a2653",
-      "title": "Manchester hotel to expand with basement conversion",
-      "source": "Place North West",
-      "source_key": "place_north_west",
-      "url": "https://placenorthwest.co.uk/manchester-hotel-to-expand-with-basement-conversion",
-      "published": "2026-11-26T09:41:57+00:00",
-      "kind": "news",
-      "excerpt": "Twenty additional bedrooms at grade two-listed Heathcote Hotel close to Manchester Piccadilly will be created by scrapping meeting rooms and a bar. The post Manchester hotel to expand with basement conversion appeared first on Place North West .",
-      "importance": "Medium",
-      "summary": "Twenty additional bedrooms at grade two-listed Heathcote Hotel close to Manchester Piccadilly will be created by scrapping meeting rooms and a bar. The post Manchester hotel to expand with basement conversion appeared fi",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Manchester",
-        "Twenty",
-        "Heathcote Hotel",
-        "Manchester Piccadilly"
-      ],
-      "locations": []
-    },
-    {
-      "id": "0face93c090f",
-      "title": "Richborough eyes 650,000 sq ft St Helens industrial",
-      "source": "Place North West",
-      "source_key": "place_north_west",
-      "url": "https://placenorthwest.co.uk/richborough-eyes-650000-sq-ft-st-helens-industrial",
-      "published": "2026-11-26T09:34:49+00:00",
-      "kind": "news",
-      "excerpt": "The land promoter will work with the owner of a 56-acre Green Belt site off Junction 7 of the M62 to draw up plans for a large employment scheme. The post Richborough eyes 650,000 sq ft St Helens industrial appeared first on Place North West .",
-      "importance": "Medium",
-      "summary": "The land promoter will work with the owner of a 56-acre Green Belt site off Junction 7 of the M62 to draw up plans for a large employment scheme. The post Richborough eyes 650,000 sq ft St Helens industrial appeared firs",
-      "why_it_matters": "",
-      "themes": [
-        "Planning policy"
-      ],
-      "companies": [
-        "Richborough",
-        "St Helens",
-        "Green Belt",
-        "Junction"
-      ],
-      "locations": []
-    },
-    {
-      "id": "7b947a180875",
-      "title": "Analysis of Ukrainian nationals entering employment in the UK",
+      "id": "9f82e7ee4a45",
+      "title": "Children’s Health in Northern Ireland 2024/25",
       "source": "HM Land Registry — UK HPI",
       "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/analysis-of-ukrainian-nationals-entering-employment-in-the-uk",
-      "published": "2026-11-26T09:30:28+00:00",
+      "url": "https://gov.uk/government/statistics/childrens-health-in-northern-ireland-202425",
+      "published": "2026-11-27T09:30:02+00:00",
       "kind": "data",
-      "excerpt": "Counts of Ukrainian nationals in employment by age, gender and region in UK, England, Scotland, Wales and Northern Ireland.",
+      "excerpt": "A statistical profile containing information on various aspects of the health of children in Northern Ireland.",
       "importance": "Medium",
-      "summary": "Counts of Ukrainian nationals in employment by age, gender and region in UK, England, Scotland, Wales and Northern Ireland.",
+      "summary": "A statistical profile containing information on various aspects of the health of children in Northern Ireland.",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "Analysis of Ukrainian",
-        "UK. Counts of Ukrainian",
-        "Wales and Northern Ireland"
+        "Children’s Health",
+        "Northern Ireland"
       ],
       "locations": []
     },
     {
-      "id": "fcb86e1c72aa",
-      "title": "Homes for Ukraine Sponsorship Scheme: Visa data by age and sex of applicant",
+      "id": "3cca788e2a70",
+      "title": "Rough sleeping data framework, July to September 2026",
       "source": "HM Land Registry — UK HPI",
       "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/homes-for-ukraine-sponsorship-scheme-and-ukraine-family-scheme-visa-data-by-age-and-sex-of-applicant",
-      "published": "2026-11-26T09:30:28+00:00",
+      "url": "https://gov.uk/government/publications/rough-sleeping-data-framework-july-to-september-2026",
+      "published": "2026-11-27T09:30:02+00:00",
       "kind": "data",
-      "excerpt": "Visa data by age and sex in separate tables for UK, England, Scotland, Wales and Northern Ireland.",
+      "excerpt": "Management information to understand how far rough sleeping is prevented wherever possible, and where it does occur, if it is rare, brief, and non-recurring.",
       "importance": "Medium",
-      "summary": "Visa data by age and sex in separate tables for UK, England, Scotland, Wales and Northern Ireland.",
+      "summary": "Management information to understand how far rough sleeping is prevented wherever possible, and where it does occur, if it is rare, brief, and non-recurring.",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "Homes",
-        "Ukraine Sponsorship Scheme",
-        "Visa",
-        "Wales and Northern Ireland"
+        "Rough",
+        "Management"
       ],
       "locations": []
     },
     {
-      "id": "583ac5bdbf6f",
-      "title": "Nationwide launches 1% deposit mortgage",
-      "source": "Property Industry Eye",
-      "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/nationwide-launches-1-deposit-mortgage",
-      "published": "2026-11-26T06:56:57+00:00",
-      "kind": "news",
-      "excerpt": "First-time buyers could now get on the ladder years earlier than they planned",
+      "id": "d8f1b6e67a43",
+      "title": "Rough Sleeping Programme management information, October 2026",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/publications/rough-sleeping-programme-management-information-october-2026",
+      "published": "2026-11-27T09:30:02+00:00",
+      "kind": "data",
+      "excerpt": "Management information monitoring the delivery of the Rough Sleeping Programme.",
       "importance": "Medium",
-      "summary": "First-time buyers could now get on the ladder years earlier than they planned",
+      "summary": "Management information monitoring the delivery of the Rough Sleeping Programme.",
       "why_it_matters": "",
       "themes": [
-        "Interest rates & mortgages"
+        "Housing supply"
       ],
       "companies": [
-        "Nationwide",
-        "First-time"
+        "Rough Sleeping Programme",
+        "Management"
       ],
       "locations": []
     },
     {
-      "id": "ce4f2dfff96c",
-      "title": "Agents need lots of Google reviews to be recommended by ChatGPT",
+      "id": "5a4bdf8f7150",
+      "title": "Inclusive wealth and income accounts, UK: 2005 to 2024",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/statistics/inclusive-wealth-and-income-accounts-uk-2005-to-2024",
+      "published": "2026-11-27T09:30:02+00:00",
+      "kind": "data",
+      "excerpt": "Estimates and analysis of economic progress, including a broader range of economic activities and assets than gross domestic product (GDP), like unpaid household services, ecosystem services, and more. These are official sta…",
+      "importance": "Medium",
+      "summary": "Estimates and analysis of economic progress, including a broader range of economic activities and assets than gross domestic product (GDP), like unpaid household services, ecosystem services, and more. These are official",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Inclusive",
+        "Estimates",
+        "These"
+      ],
+      "locations": []
+    },
+    {
+      "id": "83a230a7ac9a",
+      "title": "Household Costs Indices for UK household groups: July to September 2026",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/statistics/household-costs-indices-for-uk-household-groups-july-to-september-2026",
+      "published": "2026-11-27T09:30:02+00:00",
+      "kind": "data",
+      "excerpt": "Household Costs Indices, 12-month growth rates, expenditure shares and contributions for UK household groups and all-households.",
+      "importance": "Medium",
+      "summary": "Household Costs Indices, 12-month growth rates, expenditure shares and contributions for UK household groups and all-households.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Household Costs Indices"
+      ],
+      "locations": []
+    },
+    {
+      "id": "e7052bb309aa",
+      "title": "Alcohol Bulletin",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/statistics/alcohol-bulletin",
+      "published": "2026-11-27T09:30:02+00:00",
+      "kind": "data",
+      "excerpt": "Quarterly statistics from the alcohol duty regime administered by HM Revenue and Customs.",
+      "importance": "Medium",
+      "summary": "Quarterly statistics from the alcohol duty regime administered by HM Revenue and Customs.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Alcohol Bulletin. Quarterly",
+        "HM Revenue and Customs"
+      ],
+      "locations": []
+    },
+    {
+      "id": "b4cbb5af4912",
+      "title": "Platform Housing Group reveals significant half-year increase in new and existing homes spend",
+      "source": "Inside Housing",
+      "source_key": "inside_housing",
+      "url": "https://insidehousing.co.uk/home/platform-housing-group-reveals-significant-half-year-increase-in-new-and-existing-homes-spend-99888",
+      "published": "2026-11-27T09:30:00+00:00",
+      "kind": "news",
+      "excerpt": "Platform has published its half-year financial report, announcing a significant increase in the number of new homes as well as spending on existing homes",
+      "importance": "Medium",
+      "summary": "Platform has published its half-year financial report, announcing a significant increase in the number of new homes as well as spending on existing homes",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Platform Housing Group",
+        "Platform"
+      ],
+      "locations": []
+    },
+    {
+      "id": "40c7ded2dbaa",
+      "title": "Last week saw unexpected growth in UK home sales",
       "source": "Property Industry Eye",
       "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/agents-need-lots-of-google-reviews-to-be-recommended-by-chatgpt",
-      "published": "2026-11-26T06:54:56+00:00",
+      "url": "https://propertyindustryeye.com/last-week-saw-unexpected-growth-in-uk-home-sales",
+      "published": "2026-11-27T06:56:07+00:00",
       "kind": "news",
-      "excerpt": "SEO agency describes what ChatGPT is looking for",
+      "excerpt": "Fewer homes came to market, yet more buyers and sellers agreed a deal",
       "importance": "Medium",
-      "summary": "SEO agency describes what ChatGPT is looking for",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Agents",
-        "Google",
-        "ChatGPT. SEO",
-        "ChatGPT"
-      ],
-      "locations": []
-    },
-    {
-      "id": "d100e5c25fe1",
-      "title": "First-time buyers increasingly choose ‘forever’ starter homes",
-      "source": "Property Industry Eye",
-      "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/first-time-buyers-increasingly-choose-forever-starter-homes",
-      "published": "2026-11-26T06:52:18+00:00",
-      "kind": "news",
-      "excerpt": "Over 80% of first-time buyers purchased a house in October",
-      "importance": "Medium",
-      "summary": "Over 80% of first-time buyers purchased a house in October",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "First-time",
-        "Over"
-      ],
-      "locations": []
-    },
-    {
-      "id": "72167b0e038f",
-      "title": "AI answers out-of-hours repairs and fly-tip reports",
-      "source": "Property Industry Eye",
-      "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/ai-answers-out-of-hours-repairs-and-fly-tip-reports",
-      "published": "2026-11-26T06:50:19+00:00",
-      "kind": "news",
-      "excerpt": "Councils dealt with over one million fly-tipping incidents last year",
-      "importance": "Medium",
-      "summary": "Councils dealt with over one million fly-tipping incidents last year",
-      "why_it_matters": "",
-      "themes": [
-        "Residential investment"
-      ],
-      "companies": [
-        "Councils"
-      ],
-      "locations": []
-    },
-    {
-      "id": "c31281b3f951",
-      "title": "allAgents calls for regulators to investigate fake reviews on Trustpilot",
-      "source": "Property Industry Eye",
-      "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/allagents-calls-for-regulators-to-investigate-fake-reviews-on-trustpilot",
-      "published": "2026-11-26T06:48:22+00:00",
-      "kind": "news",
-      "excerpt": "Trust should be earned not manufactured",
-      "importance": "Medium",
-      "summary": "Trust should be earned not manufactured",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Trustpilot. Trust"
-      ],
-      "locations": []
-    },
-    {
-      "id": "adb1f580cb25",
-      "title": "First-Tier Tribunals slash landlord rental rises by nearly half",
-      "source": "Property Industry Eye",
-      "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/first-tier-tribunals-slash-landlord-rental-rises-by-nearly-half",
-      "published": "2026-11-26T06:46:07+00:00",
-      "kind": "news",
-      "excerpt": "Almost half of renters know they can challenge a rent increase at the First-tier Tribunal.",
-      "importance": "Medium",
-      "summary": "Almost half of renters know they can challenge a rent increase at the First-tier Tribunal.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "First-Tier Tribunals",
-        "Almost",
-        "First-tier Tribunal"
-      ],
-      "locations": []
-    },
-    {
-      "id": "6ea929d82bf4",
-      "title": "Two-thirds of homeowners considering an interest-only mortgage",
-      "source": "Property Industry Eye",
-      "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/almost-two-thirds-of-homeowners-considering-an-interest-only-mortgage",
-      "published": "2026-11-26T06:44:34+00:00",
-      "kind": "news",
-      "excerpt": "Those leaving five-year fixed-rate mortgages are paying almost £300 per month more now",
-      "importance": "Medium",
-      "summary": "Those leaving five-year fixed-rate mortgages are paying almost £300 per month more now",
-      "why_it_matters": "",
-      "themes": [
-        "Interest rates & mortgages",
-        "Residential investment"
-      ],
-      "companies": [
-        "Two-thirds",
-        "Those"
-      ],
-      "locations": []
-    },
-    {
-      "id": "7defbdd10302",
-      "title": "Another bank turns to the bank of mum and dad",
-      "source": "Property Industry Eye",
-      "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/another-bank-turns-to-the-bank-of-mum-and-dad",
-      "published": "2026-11-26T06:42:01+00:00",
-      "kind": "news",
-      "excerpt": "Almost 80% of parents say helping their child buy a home is important to them",
-      "importance": "Medium",
-      "summary": "Almost 80% of parents say helping their child buy a home is important to them",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Another",
-        "Almost"
-      ],
-      "locations": []
-    },
-    {
-      "id": "5e18ba13cb47",
-      "title": "Lincolnshire dominates the dampest homes table",
-      "source": "Property Industry Eye",
-      "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/lincolnshire-dominates-the-dampest-homes-table",
-      "published": "2026-11-26T06:40:54+00:00",
-      "kind": "news",
-      "excerpt": "Flood warnings have increased by 200% in England in the past 10 years",
-      "importance": "Medium",
-      "summary": "Flood warnings have increased by 200% in England in the past 10 years",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Lincolnshire",
-        "Flood"
-      ],
-      "locations": []
-    },
-    {
-      "id": "05a9ab97f60a",
-      "title": "First Time Buyers now need just 1% deposit",
-      "source": "Estate Agent Today",
-      "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/first-time-buyers-now-need-just-1-deposit",
-      "published": "2026-11-26T00:07:00+00:00",
-      "kind": "news",
-      "excerpt": "The new Nationwide mortgage addresses two major problems for first time buyers",
-      "importance": "Medium",
-      "summary": "The new Nationwide mortgage addresses two major problems for first time buyers",
-      "why_it_matters": "",
-      "themes": [
-        "Interest rates & mortgages"
-      ],
-      "companies": [
-        "First Time Buyers",
-        "Nationwide"
-      ],
-      "locations": []
-    },
-    {
-      "id": "0f559a694fa5",
-      "title": "Knight Frank brokerage scheme expands into new locations",
-      "source": "Estate Agent Today",
-      "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/knight-frank-brokerage-scheme-expands-into-new-locations",
-      "published": "2026-11-26T00:06:00+00:00",
-      "kind": "news",
-      "excerpt": "New hires are set to be named soon",
-      "importance": "Medium",
-      "summary": "New hires are set to be named soon",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Knight Frank"
-      ],
-      "locations": []
-    },
-    {
-      "id": "c6de7eb5f29e",
-      "title": "Should HM The King be exempt from leasehold reform?",
-      "source": "Estate Agent Today",
-      "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/should-hm-the-king-be-exempt-from-leasehold-reform",
-      "published": "2026-11-26T00:05:00+00:00",
-      "kind": "news",
-      "excerpt": "A pressure group wants government to justify the exemption",
-      "importance": "Medium",
-      "summary": "A pressure group wants government to justify the exemption",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Should HM The King"
-      ],
-      "locations": []
-    },
-    {
-      "id": "c642a53af8f8",
-      "title": "Brokerage devises in-house AI to help self-employed agents",
-      "source": "Estate Agent Today",
-      "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/brokerage-devises-in-house-ai-to-help-self-employed-agents",
-      "published": "2026-11-26T00:02:00+00:00",
-      "kind": "news",
-      "excerpt": "London brokerage Harding Green has revealed it’s now using its own AI technology to handle what it calls “initial administration” for new instructions. Originally introduced this autumn to cut admin, the technology has since evolved into what the firm describes as “an interconnected system capable of managing increasingly complex operational workflows.” Beyond onboarding customers, it […]",
-      "importance": "Medium",
-      "summary": "London brokerage Harding Green has revealed it’s now using its own AI technology to handle what it calls “initial administration” for new instructions. Originally introduced this autumn to cut admin, the technology has s",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Brokerage",
-        "London",
-        "Harding Green",
-        "Originally"
-      ],
-      "locations": []
-    },
-    {
-      "id": "b7e2f10514e6",
-      "title": "Property SigNATure: In a flat spin over leasehold reform",
-      "source": "Estate Agent Today",
-      "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/property-signature-in-a-flat-spin-over-leasehold-reform",
-      "published": "2026-11-26T00:01:00+00:00",
-      "kind": "news",
-      "excerpt": "Exploring how leasehold reform, shifting buyer demand and investment opportunities could shape the future of the UK flats market.",
-      "importance": "Medium",
-      "summary": "Exploring how leasehold reform, shifting buyer demand and investment opportunities could shape the future of the UK flats market.",
+      "summary": "Fewer homes came to market, yet more buyers and sellers agreed a deal",
       "why_it_matters": "",
       "themes": [
         "Residential investment"
       ],
       "companies": [
-        "Property SigNATure",
-        "Exploring"
+        "Last",
+        "Fewer"
       ],
       "locations": []
     },
     {
-      "id": "2942e4037725",
-      "title": "First time buyers moving away from flats to houses",
-      "source": "Estate Agent Today",
-      "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/first-time-buyers-moving-away-from-flats-to-houses",
-      "published": "2026-11-26T00:00:00+00:00",
+      "id": "4d4215162a88",
+      "title": "Cost of providing rental homes rises over 40% in a decade",
+      "source": "Property Industry Eye",
+      "source_key": "property_industry_eye",
+      "url": "https://propertyindustryeye.com/cost-of-providing-rental-homes-rises-over-40-in-a-decade",
+      "published": "2026-11-27T06:54:30+00:00",
       "kind": "news",
-      "excerpt": "Barclays has conducted a survey of its banking clients",
+      "excerpt": "Landlords cannot simply absorb ever increasing costs",
       "importance": "Medium",
-      "summary": "Barclays has conducted a survey of its banking clients",
+      "summary": "Landlords cannot simply absorb ever increasing costs",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "First",
-        "Barclays"
+        "Cost",
+        "Landlords"
       ],
       "locations": []
     },
     {
-      "id": "cb542686ec48",
-      "title": "Patron Makes £250M Affordable Housing Push As Investors Warm To Sector",
-      "source": "Bisnow UK",
-      "source_key": "bisnow_uk",
-      "url": "https://bisnow.com/news/london/affordable-housing/hyde-and-patron-launch-pound250m-affordable-housing-joint-venture",
-      "published": "2026-11-25T18:12:53+00:00",
-      "kind": "news",
-      "excerpt": "Hyde and Patron Capital launched a £250M joint venture to boost affordable housing, shared ownership and social rent across England.",
-      "importance": "Medium",
-      "summary": "Hyde and Patron Capital launched a £250M joint venture to boost affordable housing, shared ownership and social rent across England.",
-      "why_it_matters": "",
-      "themes": [
-        "Residential investment",
-        "Affordable housing"
-      ],
-      "companies": [
-        "Patron Makes",
-        "Affordable Housing Push As",
-        "Investors Warm To Sector",
-        "Hyde and Patron Capital"
-      ],
-      "locations": []
-    },
-    {
-      "id": "f32869b83691",
+      "id": "0a035c7ec6ce",
       "title": "LRG acquires major estate agency business",
-      "source": "Estate Agent Today",
-      "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/lrg-acquires-major-estate-agency-business",
-      "published": "2026-11-25T14:05:48+00:00",
+      "source": "Property Industry Eye",
+      "source_key": "property_industry_eye",
+      "url": "https://propertyindustryeye.com/lrg-acquires-major-estate-agency-business",
+      "published": "2026-11-27T06:52:20+00:00",
       "kind": "news",
-      "excerpt": "The acquisition takes effect from February 1",
+      "excerpt": "LRG’s network will grow to over 100 residential estate agency offices across Greater London",
       "importance": "Medium",
-      "summary": "The acquisition takes effect from February 1",
+      "summary": "LRG’s network will grow to over 100 residential estate agency offices across Greater London",
       "why_it_matters": "",
-      "themes": [
-        "Residential investment"
+      "themes": [],
+      "companies": [
+        "LRG’s",
+        "Greater London"
       ],
+      "locations": []
+    },
+    {
+      "id": "512b7b410708",
+      "title": "Council withdraws selective licensing scheme after legal challenge",
+      "source": "Property Industry Eye",
+      "source_key": "property_industry_eye",
+      "url": "https://propertyindustryeye.com/council-withdraws-selective-licensing-scheme-after-legal-challenge",
+      "published": "2026-11-27T06:50:44+00:00",
+      "kind": "news",
+      "excerpt": "A second successful challenge",
+      "importance": "Medium",
+      "summary": "A second successful challenge",
+      "why_it_matters": "",
+      "themes": [],
       "companies": [],
       "locations": []
     },
     {
-      "id": "98c188011994",
-      "title": "Private rental affordability, England, Wales and Northern Ireland: 2024",
-      "source": "ONS — Housing & Prices",
-      "source_key": "ons_housing",
-      "url": "https://ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/privaterentalaffordabilityengland/2024",
-      "published": null,
-      "kind": "data",
-      "excerpt": "Private rent prices by country and English region, expressed as a percentage of gross monthly income of private renting households. Part of our additional measures of housing affordability series.",
+      "id": "188349626012",
+      "title": "Scotland’s new council tax bands make system more confusing",
+      "source": "Property Industry Eye",
+      "source_key": "property_industry_eye",
+      "url": "https://propertyindustryeye.com/scotlands-new-council-tax-bands-make-outdated-system-more-confusing",
+      "published": "2026-11-27T06:48:37+00:00",
+      "kind": "news",
+      "excerpt": "The Scottish Government should review its existing property taxes says Propertymark",
       "importance": "Medium",
-      "summary": "Private rent prices by country and English region, expressed as a percentage of gross monthly income of private renting households. Part of our additional measures of housing affordability series.",
+      "summary": "The Scottish Government should review its existing property taxes says Propertymark",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "Private",
-        "Wales and Northern Ireland",
-        "English",
-        "Part"
+        "Scotland’s",
+        "The Scottish Government",
+        "Propertymark"
+      ],
+      "locations": []
+    },
+    {
+      "id": "484a684e3b03",
+      "title": "Over half of letting agencies fail to advertise their fees",
+      "source": "Property Industry Eye",
+      "source_key": "property_industry_eye",
+      "url": "https://propertyindustryeye.com/over-half-of-letting-agencies-fail-to-advertise-their-fees",
+      "published": "2026-11-27T06:46:00+00:00",
+      "kind": "news",
+      "excerpt": "Many agents have forgotten the need to accurately publish fees in their offices and on their websites",
+      "importance": "Medium",
+      "summary": "Many agents have forgotten the need to accurately publish fees in their offices and on their websites",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Over",
+        "Many"
+      ],
+      "locations": []
+    },
+    {
+      "id": "2ab5e4b63320",
+      "title": "Homes near top primary schools cost £65,000 more",
+      "source": "Property Industry Eye",
+      "source_key": "property_industry_eye",
+      "url": "https://propertyindustryeye.com/homes-near-top-primary-schools-cost-65000-more",
+      "published": "2026-11-27T06:44:23+00:00",
+      "kind": "news",
+      "excerpt": "Homes near England’s highest-rated primary schools face an average house price premium of 21.5%",
+      "importance": "Medium",
+      "summary": "Homes near England’s highest-rated primary schools face an average house price premium of 21.5%",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Homes",
+        "England’s"
+      ],
+      "locations": []
+    },
+    {
+      "id": "2a7bec8b5e84",
+      "title": "Two-thirds of mortgaged rentals make less profit than in 2021",
+      "source": "Property Industry Eye",
+      "source_key": "property_industry_eye",
+      "url": "https://propertyindustryeye.com/two-thirds-of-mortgaged-rentals-make-less-profit-than-in-2021",
+      "published": "2026-11-27T06:42:42+00:00",
+      "kind": "news",
+      "excerpt": "But 85% of landlords are still making a rental profit",
+      "importance": "Medium",
+      "summary": "But 85% of landlords are still making a rental profit",
+      "why_it_matters": "",
+      "themes": [
+        "Interest rates & mortgages"
+      ],
+      "companies": [
+        "Two-thirds"
+      ],
+      "locations": []
+    },
+    {
+      "id": "682f1b957550",
+      "title": "Rent arrears reach £9,000 on average before court hearings",
+      "source": "Property Industry Eye",
+      "source_key": "property_industry_eye",
+      "url": "https://propertyindustryeye.com/rent-arrears-reach-9000-on-average-before-court-hearings",
+      "published": "2026-11-27T06:40:49+00:00",
+      "kind": "news",
+      "excerpt": "Landlords are increasingly seeking protection against rental income loss",
+      "importance": "Medium",
+      "summary": "Landlords are increasingly seeking protection against rental income loss",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Rent",
+        "Landlords"
+      ],
+      "locations": []
+    },
+    {
+      "id": "ab7de21fe2d3",
+      "title": "New BestAgent scheme will list every agency in ‘transparency standard’",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/bestagent-puts-every-agent-in-new-scheme-even-if-they-dont-agree",
+      "published": "2026-11-27T00:10:00+00:00",
+      "kind": "news",
+      "excerpt": "Controversial PropTech platform BestAgent says it will list every agency in England and Wales in a new “baseline transparency standard” – and if agents don’t like it, they have to opt out. It’s the latest scheme from BestAgent founder Charlie Lamdin. Those who don’t agree with his latest proposal are being told they have “at […]",
+      "importance": "Medium",
+      "summary": "Controversial PropTech platform BestAgent says it will list every agency in England and Wales in a new “baseline transparency standard” – and if agents don’t like it, they have to opt out. It’s the latest scheme from Bes",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "New BestAgent",
+        "Controversial PropTech",
+        "BestAgent",
+        "England and Wales"
+      ],
+      "locations": []
+    },
+    {
+      "id": "d198e0d0711b",
+      "title": "Bank of England’s stark housing market warning about mortgages",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/bank-of-englands-stark-housing-market-warning-about-mortgages",
+      "published": "2026-11-27T00:05:00+00:00",
+      "kind": "news",
+      "excerpt": "Hundreds of thousands of mortgaged home owners are set to face higher interest rates in 2027 – just as they are hit by bigger energy bills too. And the Bank of England has issued a warning that a much larger number – some 6.5m borrowers – will face a monthly increase in payments y 2029 as […]",
+      "importance": "Medium",
+      "summary": "Hundreds of thousands of mortgaged home owners are set to face higher interest rates in 2027 – just as they are hit by bigger energy bills too. And the Bank of England has issued a warning that a much larger number – som",
+      "why_it_matters": "",
+      "themes": [
+        "Interest rates & mortgages"
+      ],
+      "companies": [
+        "Bank of England’s",
+        "Hundreds",
+        "Bank of England"
+      ],
+      "locations": []
+    },
+    {
+      "id": "ef189a8d0739",
+      "title": "New taxes set to disrupt housing market warns Propertymark",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/new-taxes-set-to-disrupt-housing-market-warns-propertymark",
+      "published": "2026-11-27T00:04:00+00:00",
+      "kind": "news",
+      "excerpt": "Propertymark says proposed new high-value council tax bands will damage the housing market. Instead the organisation is calling for a comprehensive review of property taxation rather than further isolated tax increases. The Council Tax (High Value Dwellings etc.) (Scotland) Bill, introduced to the Scottish Parliament last week, proposes two additional council tax bands for properties […]",
+      "importance": "Medium",
+      "summary": "Propertymark says proposed new high-value council tax bands will damage the housing market. Instead the organisation is calling for a comprehensive review of property taxation rather than further isolated tax increases. ",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Propertymark. Propertymark",
+        "Instead",
+        "The Council Tax",
+        "High Value Dwellings"
+      ],
+      "locations": []
+    },
+    {
+      "id": "4ceca1bb8194",
+      "title": "Maverick agent use of AI raises data protection worries- claim",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/maverick-agent-use-of-ai-raises-data-protection-worries-claim",
+      "published": "2026-11-27T00:03:00+00:00",
+      "kind": "news",
+      "excerpt": "A survey of agencies shows 69% use AI daily, but often because individuals use the tool without bosses necessarily knowing. Only 34% of agencies use AI as a result of a leadership decision, and 14% say nobody is driving its use at all. The jobs agents use AI for most are property descriptions (67%), emails […]",
+      "importance": "Medium",
+      "summary": "A survey of agencies shows 69% use AI daily, but often because individuals use the tool without bosses necessarily knowing. Only 34% of agencies use AI as a result of a leadership decision, and 14% say nobody is driving ",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Maverick",
+        "Only"
+      ],
+      "locations": []
+    },
+    {
+      "id": "3d97bc8dd43b",
+      "title": "Agents told of 10 worst areas for new invasive threat to homes",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/agents-told-of-10-worst-areas-for-new-invasive-threat-to-homes",
+      "published": "2026-11-27T00:01:00+00:00",
+      "kind": "news",
+      "excerpt": "New figures from invasive plant specialist Environet reveal the UK postcode areas most impacted by invasive bamboo. This list is based on customer enquiries and survey requests in 2026, with the south-east region accounting for all but one of the worst-affected locations. The Guildford (GU) postcode area accounted for 6.5% of bamboo enquiries and survey […]",
+      "importance": "Medium",
+      "summary": "New figures from invasive plant specialist Environet reveal the UK postcode areas most impacted by invasive bamboo. This list is based on customer enquiries and survey requests in 2026, with the south-east region account",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Agents",
+        "Environet",
+        "The Guildford"
+      ],
+      "locations": []
+    },
+    {
+      "id": "474af1d21031",
+      "title": "Huge premiums sought by sellers in primary school catchment areas",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/11/huge-premiums-sought-by-sellers-in-primary-school-catchment-areas",
+      "published": "2026-11-27T00:00:00+00:00",
+      "kind": "news",
+      "excerpt": "Primary school application deadlines are in January",
+      "importance": "Medium",
+      "summary": "Primary school application deadlines are in January",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Huge",
+        "Primary"
+      ],
+      "locations": []
+    },
+    {
+      "id": "87afe8ce78cd",
+      "title": "Google Buys King's Cross HQ For £500M: The London Deal Sheet",
+      "source": "Bisnow UK",
+      "source_key": "bisnow_uk",
+      "url": "https://bisnow.com/news/london/deal-sheet/google-buys-king-s-cross-hq-for-pound500m-the-london-deal-sheet",
+      "published": "2026-11-26T19:15:41+00:00",
+      "kind": "news",
+      "excerpt": "Google buys 6 Pancras Square in King's Cross for £500M, plus major London housing, planning, funding and people moves.",
+      "importance": "Medium",
+      "summary": "Google buys 6 Pancras Square in King's Cross for £500M, plus major London housing, planning, funding and people moves.",
+      "why_it_matters": "",
+      "themes": [
+        "Planning policy",
+        "Residential investment"
+      ],
+      "companies": [
+        "Google Buys King's Cross",
+        "HQ For",
+        "The London Deal Sheet",
+        "Google"
       ],
       "locations": []
     }
@@ -949,30 +960,26 @@
     "by_source": [
       {
         "name": "HM Land Registry — UK HPI",
-        "count": 12
+        "count": 11
       },
       {
         "name": "Property Industry Eye",
         "count": 9
       },
       {
+        "name": "Inside Housing",
+        "count": 6
+      },
+      {
         "name": "Estate Agent Today",
-        "count": 7
+        "count": 6
       },
       {
         "name": "Place North West",
         "count": 4
       },
       {
-        "name": "Inside Housing",
-        "count": 3
-      },
-      {
         "name": "Bisnow UK",
-        "count": 1
-      },
-      {
-        "name": "ONS — Housing & Prices",
         "count": 1
       }
     ]
@@ -1039,9 +1046,9 @@
       "name": "Bisnow UK",
       "route": "feed",
       "url": "https://www.bisnow.com/london/rss",
-      "found": 1,
+      "found": 2,
       "attempts": [
-        "feed https://www.bisnow.com/london/rss -> 1"
+        "feed https://www.bisnow.com/london/rss -> 2"
       ]
     },
     {
@@ -1072,9 +1079,9 @@
       "name": "Place North West",
       "route": "feed",
       "url": "https://www.placenorthwest.co.uk/feed/",
-      "found": 9,
+      "found": 8,
       "attempts": [
-        "feed https://www.placenorthwest.co.uk/feed/ -> 9"
+        "feed https://www.placenorthwest.co.uk/feed/ -> 8"
       ]
     },
     {
@@ -1092,9 +1099,9 @@
       "name": "Estate Agent Today",
       "route": "feed",
       "url": "https://www.estateagenttoday.co.uk/newsfeeds",
-      "found": 13,
+      "found": 12,
       "attempts": [
-        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 13"
+        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 12"
       ]
     },
     {
@@ -1137,7 +1144,7 @@
     "rated": 0,
     "unrated": 37,
     "degraded": true,
-    "degraded_reason": "Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChRyPzV4DDuP9t1XpnoiL'}",
+    "degraded_reason": "Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChTr67sFy5f8pdx5AXuRk'}",
     "model": null
   }
 }
