@@ -1,0 +1,1114 @@
+{
+  "collected_at": "2026-12-03T09:35:31+00:00",
+  "date_london": "2026-12-03",
+  "counts": {
+    "seen_in_feeds": 81,
+    "new": 63,
+    "sources_live": 6,
+    "sources_total": 9
+  },
+  "source_health": [
+    {
+      "source": "bisnow_uk",
+      "name": "Bisnow UK",
+      "route": "failed",
+      "url": "https://www.bisnow.com/london",
+      "found": 0,
+      "attempts": [
+        "feed https://www.bisnow.com/london/rss -> 0",
+        "feed https://www.bisnow.com/rss/london -> 0",
+        "feed https://www.bisnow.com/london/news/rss -> 0",
+        "feed https://www.bisnow.com/rss -> 0",
+        "scrape https://www.bisnow.com/london -> 0"
+      ]
+    },
+    {
+      "source": "inside_housing",
+      "name": "Inside Housing",
+      "route": "feed",
+      "url": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
+      "found": 9,
+      "attempts": [
+        "feed https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10 -> 9"
+      ]
+    },
+    {
+      "source": "property_week_resi",
+      "name": "Property Week — Residential",
+      "route": "failed",
+      "url": "https://www.propertyweek.com/residential",
+      "found": 0,
+      "attempts": [
+        "feed https://www.propertyweek.com/rss -> 0",
+        "feed https://www.propertyweek.com/residential/rss -> 0",
+        "feed https://www.propertyweek.com/feed -> 0",
+        "scrape https://www.propertyweek.com/residential -> 0"
+      ]
+    },
+    {
+      "source": "place_north_west",
+      "name": "Place North West",
+      "route": "feed",
+      "url": "https://www.placenorthwest.co.uk/feed/",
+      "found": 11,
+      "attempts": [
+        "feed https://www.placenorthwest.co.uk/feed/ -> 11"
+      ]
+    },
+    {
+      "source": "property_industry_eye",
+      "name": "Property Industry Eye",
+      "route": "feed",
+      "url": "https://propertyindustryeye.com/feed/",
+      "found": 20,
+      "attempts": [
+        "feed https://propertyindustryeye.com/feed/ -> 20"
+      ]
+    },
+    {
+      "source": "estate_agent_today",
+      "name": "Estate Agent Today",
+      "route": "feed",
+      "url": "https://www.estateagenttoday.co.uk/newsfeeds",
+      "found": 12,
+      "attempts": [
+        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 12"
+      ]
+    },
+    {
+      "source": "landlordzone",
+      "name": "LandlordZONE",
+      "route": "failed",
+      "url": "https://www.landlordzone.co.uk/news",
+      "found": 0,
+      "attempts": [
+        "feed https://www.landlordzone.co.uk/news/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/blog/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/rss.xml -> 0",
+        "scrape https://www.landlordzone.co.uk/news -> 0"
+      ]
+    },
+    {
+      "source": "hm_land_registry",
+      "name": "HM Land Registry — UK HPI",
+      "route": "feed",
+      "url": "https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest",
+      "found": 20,
+      "attempts": [
+        "feed https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest -> 20"
+      ]
+    },
+    {
+      "source": "ons_housing",
+      "name": "ONS — Housing & Prices",
+      "route": "scrape",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications",
+      "found": 10,
+      "attempts": [
+        "feed https://www.ons.gov.uk/peoplepopulationandcommunity/housing/rss -> 0",
+        "feed https://www.ons.gov.uk/economy/inflationandpriceindices/rss -> 0",
+        "scrape https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications -> 10"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Berkeley bemoans CME grant funding delay and Crest Nicholson extends covenant waiver",
+      "url": "https://insidehousing.co.uk/home/berkeley-bemoans-cme-grant-funding-delay-and-crest-nicholson-extends-covenant-waiver-99967",
+      "published": "2026-12-03T09:15:15+00:00",
+      "excerpt": "Large house builder Berkeley Group has raised concerns about delays to affordable housing grant allocations under continuous market engagement (CME), as its latest update details a ‘deterioration’ in the operating environment",
+      "entities": [
+        "Berkeley",
+        "Crest Nicholson",
+        "Large",
+        "Berkeley Group"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:40+00:00",
+      "id": "c54c48fd34b5"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Bankrupt English council could sell 1,350-home portfolio that includes TA and shared ownership to private equity firm",
+      "url": "https://insidehousing.co.uk/home/bankrupt-english-council-could-sell-1350-home-portfolio-that-includes-ta-and-shared-ownership-to-private-equity-firm-99962",
+      "published": "2026-12-03T09:11:13+00:00",
+      "excerpt": "A bankrupt council could sell its 1,350-home portfolio to a private equity firm in a deal that includes shared ownership, temporary accommodation and discount market rent homes",
+      "entities": [
+        "Bankrupt English"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:40+00:00",
+      "id": "b6875401e5df"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Edinburgh housing schemes earmarked for tourist tax funding hit by delays",
+      "url": "https://insidehousing.co.uk/home/edinburgh-housing-schemes-earmarked-for-tourist-tax-funding-hit-by-delays-99899",
+      "published": "2026-12-02T14:30:00+00:00",
+      "excerpt": "All three housing schemes earmarked to benefit from Edinburgh’s tourist tax have been hit by delays after two development agreements collapsed and rising costs forced a third scheme to be redesigned",
+      "entities": [
+        "Edinburgh",
+        "Edinburgh’s"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:40+00:00",
+      "id": "bb8bdd7a92ae"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "London council launches search for development partner for £1bn town centre regeneration",
+      "url": "https://insidehousing.co.uk/home/london-council-launches-search-for-development-partner-for-1bn-town-centre-regeneration-99951",
+      "published": "2026-12-02T13:30:00+00:00",
+      "excerpt": "Merton Council is seeking a development partner for its £1bn town centre regeneration scheme",
+      "entities": [
+        "London",
+        "Merton Council"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:40+00:00",
+      "id": "779276fc0863"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Places for London could miss 2031 target for 20,000 homes",
+      "url": "https://insidehousing.co.uk/home/places-for-london-could-miss-2031-target-for-20000-homes-99954",
+      "published": "2026-12-02T15:22:36+00:00",
+      "excerpt": "Transport for London’s property company said a challenging property market could delay its plan to enable the construction of 20,000 homes beyond its 2031 target",
+      "entities": [
+        "Places",
+        "London",
+        "Transport",
+        "London’s"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:40+00:00",
+      "id": "1c176bd3c804"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "NIHE to increase spending on upgrading homes in Mid Ulster to more than £20m",
+      "url": "https://insidehousing.co.uk/home/nihe-to-increase-spending-on-upgrading-homes-in-mid-ulster-to-more-than-20m-99933",
+      "published": "2026-12-02T15:23:58+00:00",
+      "excerpt": "The Northern Ireland Housing Executive has said planned investment at Mid Ulster District Council for 2026-27 is projected at £20.31m, subject to funding availability",
+      "entities": [
+        "NIHE",
+        "Mid Ulster",
+        "The Northern Ireland Housing",
+        "Executive",
+        "Mid Ulster District Council"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:40+00:00",
+      "id": "8db9301d36b9"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Scottish landlords forecast rise in completions but budget for fraction of potential net-zero cost",
+      "url": "https://insidehousing.co.uk/home/scottish-landlords-forecast-rise-in-completions-but-budget-for-fraction-of-potential-net-zero-cost-99947",
+      "published": "2026-12-01T15:00:00+00:00",
+      "excerpt": "Social landlords in Scotland are reporting larger development pipelines but only three in ten have included potential net-zero costs in their budgets",
+      "entities": [
+        "Scottish",
+        "Social"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:40+00:00",
+      "id": "93bae83e39ff"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Blackpool Council partners with Place North for MIPIM 2027",
+      "url": "https://placenorthwest.co.uk/blackpool-council-partners-with-place-north-for-mipim-2027",
+      "published": "2026-12-03T08:57:39+00:00",
+      "excerpt": "The local authority is continuing to promote the town to international investors at the world’s largest property and investment conference. The post Blackpool Council partners with Place North for MIPIM 2027 appeared first on Place North West .",
+      "entities": [
+        "Blackpool Council",
+        "Place North",
+        "MIPIM",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:47+00:00",
+      "id": "a2fe0aeada47"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Hallam lodges plans for 2,800 Cheshire East homes",
+      "url": "https://placenorthwest.co.uk/hallam-lodges-plans-for-2800-cheshire-east-homes",
+      "published": "2026-12-03T08:41:02+00:00",
+      "excerpt": "One application for 1,700 properties in Leighton and another for 1,100 in Alsager have been submitted to the local council. The post Hallam lodges plans for 2,800 Cheshire East homes appeared first on Place North West .",
+      "entities": [
+        "Hallam",
+        "Cheshire East",
+        "Leighton",
+        "Alsager",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:47+00:00",
+      "id": "329585676eec"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Liverpool softens stance on commercial terms for first tower at £1bn Kings",
+      "url": "https://placenorthwest.co.uk/liverpool-moves-to-allay-concerns-about-commercial-terms-for-first-tower-at-1bn-kings",
+      "published": "2026-12-03T08:00:36+00:00",
+      "excerpt": "Several months of negotiations between the city and the team behind the 28-storey No1 Kings have resulted in the council softening its stance around profit thresholds and agreeing to a more market-facing level of returns for the developer. The post Liverpool softens stance on commercial terms for first tower at £1bn Kings appeared first on Place North West .",
+      "entities": [
+        "Liverpool",
+        "Kings. Several",
+        "Kings",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:47+00:00",
+      "id": "8bd7deeb7826"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Warrington to determine next steps for Wolves’ former stadium",
+      "url": "https://placenorthwest.co.uk/warrington-to-determine-next-steps-for-wolves-former-stadium",
+      "published": "2026-12-03T07:30:06+00:00",
+      "excerpt": "Edwards Homes is seeking permission for 62 properties on the 4.4-acre site once occupied by Wilderspool Stadium. The post Warrington to determine next steps for Wolves’ former stadium appeared first on Place North West .",
+      "entities": [
+        "Warrington",
+        "Wolves",
+        "Edwards Homes",
+        "Wilderspool Stadium. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:47+00:00",
+      "id": "36f612c10482"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Sovini works up 80-home Runcorn proposal",
+      "url": "https://placenorthwest.co.uk/sovini-works-up-80-home-runcorn-proposal",
+      "published": "2026-12-02T16:00:21+00:00",
+      "excerpt": "A mix of 52 apartments and 28 houses makes up the housing association’s plans for land off Brookvale Avenue North. The post Sovini works up 80-home Runcorn proposal appeared first on Place North West .",
+      "entities": [
+        "Sovini",
+        "Runcorn",
+        "Brookvale Avenue North. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:47+00:00",
+      "id": "e570e002e755"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "CWAC approves 268 controversial Sandiway homes",
+      "url": "https://placenorthwest.co.uk/cwac-approves-268-controversial-cuddington-homes",
+      "published": "2026-12-02T11:44:48+00:00",
+      "excerpt": "A hotly contested dual proposal to expand the village's built-up area south over the A556 squeaked through, while another narrow vote saw committee decide that the council should not defend against Wain Estates' appeal over a Davenham project. The post CWAC approves 268 controversial Sandiway homes appeared first on Place North West .",
+      "entities": [
+        "CWAC",
+        "Sandiway",
+        "Wain Estates",
+        "Davenham",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:47+00:00",
+      "id": "a4351516a46d"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Sefton looks to sign off 450 homes",
+      "url": "https://placenorthwest.co.uk/sefton-looks-to-sign-off-450-homes",
+      "published": "2026-12-02T11:30:59+00:00",
+      "excerpt": "It could be a merry Christmas for Mac Mic Strategic Land, whose outline application for a 50-acre plot off Lambshear Lane in Lydiate is recommended for approval at next week’s planning committee meeting. The post Sefton looks to sign off 450 homes appeared first on Place North West .",
+      "entities": [
+        "Sefton",
+        "Christmas",
+        "Mac Mic Strategic Land",
+        "Lambshear Lane",
+        "Lydiate",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:47+00:00",
+      "id": "664c1c9ffb26"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Cityheart completes first 62 flats of £145m Stopford Park",
+      "url": "https://placenorthwest.co.uk/cityheart-completes-first-62-flats-of-145m-stopford-park",
+      "published": "2026-12-02T11:15:24+00:00",
+      "excerpt": "Oak Construction has handed over the six-storey Bosden, the first of three residential buildings on the old Stockport College site. The post Cityheart completes first 62 flats of £145m Stopford Park appeared first on Place North West .",
+      "entities": [
+        "Cityheart",
+        "Stopford Park. Oak Construction",
+        "Bosden",
+        "Stockport College",
+        "Stopford Park",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:47+00:00",
+      "id": "9d6a85b8bb07"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Peel Land preps latest Warrington scheme",
+      "url": "https://placenorthwest.co.uk/peel-land-preps-latest-warrington-scheme",
+      "published": "2026-12-02T11:15:13+00:00",
+      "excerpt": "The landowner is working up proposals for 200 homes on land north of Culcheth High School, building on plans for more than 450 homes across the borough lodged earlier this year. The post Peel Land preps latest Warrington scheme appeared first on Place North West .",
+      "entities": [
+        "Peel Land",
+        "Warrington",
+        "Culcheth High School",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:47+00:00",
+      "id": "2e1441536180"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Genesis on site with first phase of 10,000-home Cumbria masterplan",
+      "url": "https://placenorthwest.co.uk/genesis-on-site-with-first-phase-of-10000-home-cumbria-masterplan",
+      "published": "2026-12-02T09:37:03+00:00",
+      "excerpt": "The housebuilder has begun delivering 157 properties off Cumwhinton Drive within St Cuthbert's Garden Village south of Carlisle. The post Genesis on site with first phase of 10,000-home Cumbria masterplan appeared first on Place North West .",
+      "entities": [
+        "Genesis",
+        "Cumbria",
+        "Cumwhinton Drive",
+        "St Cuthbert's Garden Village",
+        "Carlisle. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:47+00:00",
+      "id": "7a42e3efd2ce"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Chorley sets out stall for 78 homes in Mawdesley",
+      "url": "https://placenorthwest.co.uk/chorley-sets-out-stall-for-78-home-mawdesley-development",
+      "published": "2026-12-01T11:57:11+00:00",
+      "excerpt": "After the local authority failed to make a ruling on the planning application in good time, applicant Applethwaite has made an appeal to the Planning Inspectorate. The post Chorley sets out stall for 78 homes in Mawdesley appeared first on Place North West .",
+      "entities": [
+        "Chorley",
+        "Mawdesley. After",
+        "Applethwaite",
+        "Planning Inspectorate. The",
+        "Mawdesley",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:47+00:00",
+      "id": "ea0272954435"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Who will control property inventory as AI changes the market?",
+      "url": "https://propertyindustryeye.com/who-will-control-property-inventory-as-ai-changes-the-market",
+      "published": "2026-12-03T04:54:34+00:00",
+      "excerpt": "Could AI loosen the grip of property portals?",
+      "entities": [
+        "Could AI"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "fe05a87ad27f"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Labour MP sparks backlash with call for rent controls",
+      "url": "https://propertyindustryeye.com/labour-mp-sparks-backlash-with-call-for-rent-controls",
+      "published": "2026-12-03T03:56:53+00:00",
+      "excerpt": "Economists hit back at Labour MP’s call for rent controls",
+      "entities": [
+        "Labour MP",
+        "Economists",
+        "Labour MP’s"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "159f329c44f5"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Mortgage rates hit three-year high as housing market pressures mount",
+      "url": "https://propertyindustryeye.com/mortgage-rates-hit-three-year-high-as-housing-market-pressures-mount",
+      "published": "2026-12-03T03:20:24+00:00",
+      "excerpt": "Gloomy outlook for housing market",
+      "entities": [
+        "Mortgage",
+        "Gloomy"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "665c26950e50"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Housing market slowdown claims another casualty as property firm’s shares plunge",
+      "url": "https://propertyindustryeye.com/housing-market-slowdown-claims-another-casualty-as-property-firms-shares-plunge",
+      "published": "2026-12-03T02:40:47+00:00",
+      "excerpt": "Company cuts its profit forecast amid weakening buyer demand, rising property taxes and higher borrowing costs",
+      "entities": [
+        "Housing",
+        "Company"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "738696ae90ba"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Fast-growing estate agency group seals 11th deal as expansion gathers pace",
+      "url": "https://propertyindustryeye.com/fast-growing-estate-agency-group-seals-11th-deal-as-expansion-gathers-pace",
+      "published": "2026-12-03T02:22:42+00:00",
+      "excerpt": "Estate agency merger takes company’s property portfolio to £500m",
+      "entities": [
+        "Fast-growing",
+        "Estate"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "c400e3b0fc41"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "LSL ramps up restructuring in drive to cut costs by £5m a year",
+      "url": "https://propertyindustryeye.com/lsl-ramps-up-restructuring-in-drive-to-cut-costs-by-5m-a-year",
+      "published": "2026-12-03T02:16:48+00:00",
+      "excerpt": "The restructuring follows a wider overhaul of LSL’s business model",
+      "entities": [
+        "LSL’s"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "f0998b40dd6d"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Agency targets growth following acquisition",
+      "url": "https://propertyindustryeye.com/agency-targets-expansion-following-acquisition",
+      "published": "2026-12-03T01:22:54+00:00",
+      "excerpt": "Agency eyes expansion after key move",
+      "entities": [
+        "Agency"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "aff5fbf10007"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Battle for estate agency CRM market intensifies as rivals secure new deals",
+      "url": "https://propertyindustryeye.com/battle-for-estate-agency-crm-market-intensifies-as-rivals-secure-new-deals",
+      "published": "2026-12-03T01:20:26+00:00",
+      "excerpt": "Street Group and Alto announce new estate agency deals as competition for a greater share of the CRM market hots up",
+      "entities": [
+        "Battle",
+        "Street Group and Alto"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "567f72148029"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Forget the festive coffee – estate agents urged to back charity Christmas single",
+      "url": "https://propertyindustryeye.com/forget-the-festive-coffee-estate-agents-urged-to-back-charity-christmas-single",
+      "published": "2026-12-03T00:50:03+00:00",
+      "excerpt": "Day’s original song, It’s not the same for everyone on Christmas Day, is available to download for a donation of just £3",
+      "entities": [
+        "Forget",
+        "Christmas",
+        "Day’s",
+        "It’s",
+        "Christmas Day"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "3b3c4df7175e"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "BestAgent: Has Charlie Lamdin spectacularly missed the point?",
+      "url": "https://propertyindustryeye.com/bestagent-plenty-of-controversy-but-where-are-the-buyers",
+      "published": "2026-12-02T04:50:35+00:00",
+      "excerpt": "Charlie Lamdin needs to stop shouting and start listening",
+      "entities": [
+        "BestAgent",
+        "Has Charlie Lamdin",
+        "Charlie Lamdin"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "b23b1ce142de"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "£300k commission in six weeks? Self-employed estate agent eyes bumper payday",
+      "url": "https://propertyindustryeye.com/300k-commission-in-six-weeks-self-employed-estate-agent-eyes-bumper-payday",
+      "published": "2026-12-02T04:00:32+00:00",
+      "excerpt": "Time to hand in your notice?",
+      "entities": [
+        "Self-employed",
+        "Time"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "e792bc76f98f"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Agency completes 14th acquisition of the year as buying spree continues",
+      "url": "https://propertyindustryeye.com/dwelly-acquires-another-agency-as-acquisition-spree-continues",
+      "published": "2026-12-02T03:30:40+00:00",
+      "excerpt": "Independent estate agency sells lettings division",
+      "entities": [
+        "Agency",
+        "Independent"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "a64aa7b4f70d"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Agents face fresh compliance burden under HMRC proposals",
+      "url": "https://propertyindustryeye.com/letting-agents-face-fresh-compliance-burden-under-hmrc-proposals",
+      "published": "2026-12-02T02:50:12+00:00",
+      "excerpt": "HMRC plans reporting overhaul",
+      "entities": [
+        "Agents",
+        "HMRC"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "1c9f783612b7"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Pass the tissues! Estate agency Christmas advert strikes an emotional chord",
+      "url": "https://propertyindustryeye.com/pass-the-tissues-estate-agency-christmas-advert-strikes-an-emotional-chord",
+      "published": "2026-12-02T02:30:19+00:00",
+      "excerpt": "Christmas video follows a buyer’s journey to homeownership, attracting thousands of views",
+      "entities": [
+        "Pass",
+        "Estate",
+        "Christmas"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "c8a37fddda4e"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Government refuses to relax 12-month re-letting ban",
+      "url": "https://propertyindustryeye.com/government-refuses-to-relax-12-month-re-letting-ban",
+      "published": "2026-12-02T02:24:25+00:00",
+      "excerpt": "Failed property sales could leave landlords without rent for a year",
+      "entities": [
+        "Failed"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "96d8dc028667"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Rents surge as landlords grow more cautious over tenant selection",
+      "url": "https://propertyindustryeye.com/rents-surge-as-landlords-grow-more-cautious-over-tenant-selection",
+      "published": "2026-12-02T02:00:11+00:00",
+      "excerpt": "Rental market: Rents rise as landlords grow more cautious",
+      "entities": [
+        "Rents",
+        "Rental"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "857749dae81b"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "What should letting agents be preparing for in 2027?",
+      "url": "https://propertyindustryeye.com/what-should-letting-agents-be-preparing-for-in-2027",
+      "published": "2026-12-02T01:30:30+00:00",
+      "excerpt": "What next for letting agents?",
+      "entities": [
+        "What"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "692fff4dc8c5"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Nothing MINI about Chestertons’ latest fleet deal",
+      "url": "https://propertyindustryeye.com/nothing-mini-about-chestertons-latest-fleet-deal",
+      "published": "2026-12-02T00:50:00+00:00",
+      "excerpt": "Chestertons puts its foot down with 99 new MINIs",
+      "entities": [
+        "Nothing MINI",
+        "Chestertons",
+        "MINIs"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "b3bf57ed8c87"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Agency giant reveals latest step in move to save £5m",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agency-giant-reveals-latest-step-in-move-to-save-5m",
+      "published": "2026-12-03T00:10:00+00:00",
+      "excerpt": "LSL Property Services has launched what it calls a transformation programme",
+      "entities": [
+        "Agency",
+        "LSL Property Services"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "f4b81f867bc1"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Self-employed agency sets London as major 2027 growth target",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/self-employed-agency-sets-london-as-major-2027-growth-target",
+      "published": "2026-12-03T00:09:00+00:00",
+      "excerpt": "TAUK currently has around 300 agents across the UK",
+      "entities": [
+        "Self-employed",
+        "London",
+        "TAUK"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "8962703640fd"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Parliamentary petition to ban AI images in property listings",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/parliamentary-petition-to-ban-ai-images-in-property-listings",
+      "published": "2026-12-03T00:07:00+00:00",
+      "excerpt": "A parliamentary petition calls on the government to outlaw AI generated images in the marketing of homes to buyers and renters. It’s been launched by Malaika Scotney, founder of property viewing company Eyes on the Ground. The petition argues that AI-altered or AI-generated photos can exaggerate room sizes, ceiling heights, or modern finishes, wasting buyers’ […]",
+      "entities": [
+        "Parliamentary",
+        "It’s",
+        "Malaika Scotney",
+        "Eyes",
+        "Ground. The",
+        "AI-altered",
+        "AI-generated"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "950a9b3f1b2f"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Agents Do Charity at Christmas – a dog video to brighten your day!",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agents-do-charity-at-christmas-a-dog-video-to-brighten-your-day",
+      "published": "2026-12-03T00:04:00+00:00",
+      "excerpt": "We'd love to show your agency's Christmas videos on Estate Agent Today",
+      "entities": [
+        "Agents Do Charity",
+        "Christmas",
+        "We'd",
+        "Estate Agent Today"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "ea35581095ef"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "CRM wars continue as agents switch suppliers",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/crm-wars-continue-as-agents-switch-suppliers",
+      "published": "2026-12-03T00:02:00+00:00",
+      "excerpt": "The fierce competition between CRM providers has continued with announcements from both Street Group and Alto. Firstly Andrews Property Group has signed a multi-year agreement to move its sales and lettings operations onto the Street Group CRM. The rollout covers all Andrews branches across the south of England, with the group due to go live […]",
+      "entities": [
+        "Street Group and Alto. Firstly",
+        "Andrews Property Group",
+        "Street Group CRM. The",
+        "Andrews"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "850d21e32b2a"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Consumer-focussed property advice podcast launches today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/consumer-focussed-property-advice-podcast-launches-today",
+      "published": "2026-12-03T00:01:00+00:00",
+      "excerpt": "It's produced by the respected HomeOwners Alliance",
+      "entities": [
+        "Consumer-focussed",
+        "It's",
+        "HomeOwners Alliance"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "4c1e725deeec"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Agent bags £300,000 in fees in just six weeks",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agent-bags-300000-in-fees-in-just-six-weeks",
+      "published": "2026-12-02T00:07:00+00:00",
+      "excerpt": "Is this evidence that a self-employed brokerage model really works?",
+      "entities": [
+        "Agent"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "f80ebf185c27"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Agency to focus on sales after selling off lettings book",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agency-to-focus-on-sales-after-selling-off-lettings-book",
+      "published": "2026-12-02T00:06:00+00:00",
+      "excerpt": "It's the 14th acquisition of the year for an AI-powered agency service",
+      "entities": [
+        "Agency",
+        "It's",
+        "AI-powered"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "dad3a42b8aef"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Market problem is a pause, not a crash – expert",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/market-problem-is-a-pause-not-a-crash-mortgage-firm-steadies-the-ship",
+      "published": "2026-12-02T00:03:00+00:00",
+      "excerpt": "This is according to the Nationwide",
+      "entities": [
+        "Market",
+        "Nationwide"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "374cd36e9ec9"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Agency buys 99 eco-friendly Minis (and it’s not Foxtons)",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agency-buys-99-eco-friendly-minis-and-its-not-foxtons",
+      "published": "2026-12-02T00:02:00+00:00",
+      "excerpt": "The car boasts a string of environmental friendly credentials",
+      "entities": [
+        "Agency",
+        "Minis",
+        "Foxtons"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "0969b8701840"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "New blow for Burnham as housing supply slumps",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/new-blow-for-burnham-as-housing-supply-slumps",
+      "published": "2026-12-02T00:01:00+00:00",
+      "excerpt": "Statistics released by the Ministry of Housing, Communities and Local Government",
+      "entities": [
+        "Burnham",
+        "Statistics",
+        "Ministry of Housing",
+        "Communities and Local Government"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "97ce13283f82"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Not just capital appreciation – it’s Marks and Spencer capital appreciation…",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/not-just-capital-appreciation-its-marks-and-spencer-capital-appreciation",
+      "published": "2026-12-02T00:00:00+00:00",
+      "excerpt": "But does M&S guarantee you the biggest capital uplift?",
+      "entities": [
+        "Marks and Spencer"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-03T09:35:48+00:00",
+      "id": "cc893c265013"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Driver CPC qualification and training data",
+      "url": "https://gov.uk/government/statistical-data-sets/driver-cpc-qualification-and-training-data",
+      "published": "2026-12-03T09:35:11+00:00",
+      "excerpt": "Driver Certificate of Professional Competence (CPC) statistics, including initial qualifications and periodic training completed.",
+      "entities": [
+        "Driver CPC",
+        "Driver Certificate of Professional Competence"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-03T09:35:55+00:00",
+      "id": "c7d7eb3307fe"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Prison population projections",
+      "url": "https://gov.uk/government/statistics/prison-population-projections-ns",
+      "published": "2026-12-03T09:30:10+00:00",
+      "excerpt": "The latest Accredited Official Statistics on prison population projections.",
+      "entities": [
+        "Prison",
+        "Accredited Official Statistics"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-03T09:35:55+00:00",
+      "id": "05d5ddf2d3f3"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Farm business income",
+      "url": "https://gov.uk/government/statistics/farm-business-income",
+      "published": "2026-12-03T09:30:08+00:00",
+      "excerpt": "Annual statistics on farm business income in England.",
+      "entities": [
+        "Farm",
+        "Annual"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-03T09:35:55+00:00",
+      "id": "46b6dba5688c"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "UK official holdings of international reserves: November 2026",
+      "url": "https://gov.uk/government/publications/uk-official-holdings-of-international-reserves-november-2026",
+      "published": "2026-12-03T09:30:08+00:00",
+      "excerpt": "This release details movements in the international reserves of gold and assets held by the UK government.",
+      "entities": [],
+      "kind": "data",
+      "collected_at": "2026-12-03T09:35:55+00:00",
+      "id": "17294d616775"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "National Travel Survey: 2025",
+      "url": "https://gov.uk/government/statistics/national-travel-survey-2025",
+      "published": "2026-12-03T09:30:08+00:00",
+      "excerpt": "National Travel Survey (NTS) covering personal travel in 2025 by residents of England. Statistics on how and why people travel, their vehicles and licences.",
+      "entities": [
+        "National Travel Survey",
+        "England. Statistics"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-03T09:35:55+00:00",
+      "id": "7d7701310696"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Historical farm business income",
+      "url": "https://gov.uk/government/statistics/historic-farm-business-income",
+      "published": "2026-12-03T09:30:08+00:00",
+      "excerpt": "Previously published copies of the annual statistics on farm business income in England.",
+      "entities": [
+        "Historical",
+        "Previously"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-03T09:35:55+00:00",
+      "id": "adf39cec6bf6"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Prison Population Projections 2026-2031",
+      "url": "https://gov.uk/government/statistics/prison-population-projections-2026-2031",
+      "published": "2026-12-03T09:30:07+00:00",
+      "excerpt": "Five year projections for the population in England and Wales prisons.",
+      "entities": [
+        "Prison Population Projections",
+        "Five",
+        "England and Wales"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-03T09:35:55+00:00",
+      "id": "026b3d8bd28d"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Quarterly Service Personnel Statistics: 2026",
+      "url": "https://gov.uk/government/statistics/quarterly-service-personnel-statistics-2026",
+      "published": "2026-12-03T09:30:07+00:00",
+      "excerpt": "UK service personnel statistics on strengths, requirements, intake, applications and outflow, by service for 2026.",
+      "entities": [
+        "Quarterly Service Personnel Statistics"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-03T09:35:55+00:00",
+      "id": "3b7b29a6ce82"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Adult social care provider statistics, England: quarterly update to November 2026",
+      "url": "https://gov.uk/government/statistics/adult-social-care-provider-statistics-england-quarterly-update-to-november-2026",
+      "published": "2026-12-03T09:30:06+00:00",
+      "excerpt": "Official statistics on the number of people receiving adult social care services, and information on adult social care settings.",
+      "entities": [
+        "Adult",
+        "Official"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-03T09:35:55+00:00",
+      "id": "381146184aeb"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Abortion statistics for England and Wales: 2023",
+      "url": "https://gov.uk/government/statistics/abortion-statistics-for-england-and-wales-2023",
+      "published": "2026-12-03T09:30:06+00:00",
+      "excerpt": "Statistics and commentary on abortions carried out in 2023.",
+      "entities": [
+        "Abortion",
+        "England and Wales",
+        "Statistics"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-03T09:35:55+00:00",
+      "id": "1afac1f926a7"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "The pattern of military low flying across the UK: 2025/2026",
+      "url": "https://gov.uk/government/statistics/the-pattern-of-military-low-flying-across-the-uk-20252026",
+      "published": "2026-12-03T09:30:06+00:00",
+      "excerpt": "Statistics on military low flying activity conducted in the UK Low Flying System from 1 April 2025 to 31 March 2026.",
+      "entities": [
+        "Statistics",
+        "UK Low Flying System"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-03T09:35:55+00:00",
+      "id": "efbde2d1974c"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "CS, ES and SFI option uptake data October 2026",
+      "url": "https://gov.uk/government/statistics/cs-es-and-sfi-option-uptake-data-october-2026",
+      "published": "2026-12-03T09:30:05+00:00",
+      "excerpt": "Countryside Stewardship, Environmental Stewardship and Sustainable Farming Incentive option uptake data as of 1st October 2026",
+      "entities": [
+        "ES and SFI",
+        "Countryside Stewardship",
+        "Environmental Stewardship and Sustainable Farming",
+        "Incentive"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-03T09:35:55+00:00",
+      "id": "271810da468e"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Defence departmental resources: 2026",
+      "url": "https://gov.uk/government/statistics/defence-departmental-resources-2026",
+      "published": "2026-12-03T09:30:05+00:00",
+      "excerpt": "MOD expenditure over time, including breakdowns by expenditure groups, and comparisons to spending in other government areas.",
+      "entities": [
+        "Defence"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-03T09:35:55+00:00",
+      "id": "9e7bef38c83f"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Respiratory syncytial virus (RSV) maternal vaccination coverage in England",
+      "url": "https://gov.uk/government/statistics/respiratory-syncytial-virus-rsv-maternal-vaccination-coverage-in-england",
+      "published": "2026-12-03T09:30:04+00:00",
+      "excerpt": "Official statistics data and reporting on vaccine uptake for the RSV (respiratory syncytial virus) vaccination programme for pregnant women.",
+      "entities": [
+        "Respiratory",
+        "England. Official"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-03T09:35:55+00:00",
+      "id": "b4f44f497aa8"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Respiratory syncytial virus (RSV) older adults vaccination coverage in England",
+      "url": "https://gov.uk/government/statistics/respiratory-syncytial-virus-rsv-older-adults-vaccination-coverage-in-england",
+      "published": "2026-12-03T09:30:04+00:00",
+      "excerpt": "Vaccine uptake data for the respiratory syncytial virus (RSV) vaccination programme for older adults.",
+      "entities": [
+        "Respiratory",
+        "England. Vaccine"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-03T09:35:55+00:00",
+      "id": "f9fa5d73076b"
+    }
+  ]
+}
