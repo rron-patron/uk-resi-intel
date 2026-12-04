@@ -1,0 +1,828 @@
+{
+  "generated_at": "2026-12-04T16:31:51+00:00",
+  "date_label": "Friday 04 December 2026",
+  "executive_summary": "AI analysis did not run for this edition, so the briefing below is unanalysed. Reason: Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Chh1HYxH8b4ztdRDJuCrV'}\n\n45 items were collected and are listed under Top stories with their original headlines and links. Themes and companies are keyword counts, not analysis.",
+  "sentiment": {
+    "overall": "neutral",
+    "score": 0,
+    "rationale": "No sentiment reading — analysis unavailable.",
+    "positive_signals": [],
+    "neutral_signals": [],
+    "negative_signals": []
+  },
+  "themes": [
+    {
+      "name": "Affordable housing",
+      "count": 7,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Residential investment",
+      "count": 7,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Housing supply",
+      "count": 5,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Planning policy",
+      "count": 3,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Regional development",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Housebuilders",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Build-to-rent",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Interest rates & mortgages",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    }
+  ],
+  "companies": [
+    {
+      "name": "Place North West",
+      "type": "Other",
+      "mentions": 6,
+      "context": ""
+    },
+    {
+      "name": "BestAgent",
+      "type": "Other",
+      "mentions": 3,
+      "context": ""
+    },
+    {
+      "name": "Housing",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Large",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Where",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "EYE NEWSFLASH",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Ed Mead",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Agents",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Property",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Investment",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "London",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "The Week",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Doomsday",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Awaab’s Law Phase",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Mergers",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Places",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "People’s",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "People",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Charity",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Scottish",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    }
+  ],
+  "projects": [],
+  "policy": [],
+  "investor_view": {
+    "opportunities": [],
+    "risks": [],
+    "capital_flows": [],
+    "watch_next": []
+  },
+  "regions": [],
+  "articles": {
+    "6b739ca73805": {
+      "id": "6b739ca73805",
+      "importance": "Medium",
+      "summary": "The Week in Housing is our weekly newsletter, rounding up the most important headlines for housing professionals",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "The Week",
+        "Housing",
+        "Doomsday",
+        "Awaab’s Law Phase"
+      ],
+      "locations": []
+    },
+    "f08b930bcbe3": {
+      "id": "f08b930bcbe3",
+      "importance": "Medium",
+      "summary": "Large national housing association Places for People has reported a half-year boost in operating profit and turnover due to rent increases and two mergers",
+      "why_it_matters": "",
+      "themes": [
+        "Affordable housing"
+      ],
+      "companies": [
+        "Mergers",
+        "Places",
+        "People’s",
+        "Large"
+      ],
+      "locations": []
+    },
+    "2f63536fce13": {
+      "id": "2f63536fce13",
+      "importance": "Medium",
+      "summary": "The Scottish government is putting £2m behind a charity’s temporary accommodation model to support its further roll-out across both Scotland and England",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Charity",
+        "Scottish",
+        "The Scottish",
+        "Scotland and England"
+      ],
+      "locations": []
+    },
+    "2bed40b78ef8": {
+      "id": "2bed40b78ef8",
+      "importance": "Medium",
+      "summary": "Whether around city transport hubs or through Northern regeneration, two recent research reports offer innovative approaches to boost development, writes Adam Knight-Markiegi, housing evaluation director at Verian and a ",
+      "why_it_matters": "",
+      "themes": [
+        "Regional development"
+      ],
+      "companies": [
+        "Where",
+        "Whether",
+        "Adam Knight-Markiegi",
+        "Verian"
+      ],
+      "locations": []
+    },
+    "1e2bfa08a436": {
+      "id": "1e2bfa08a436",
+      "importance": "Medium",
+      "summary": "The Affordable Housing Supply Programme in Scotland has been allocated £953m in funding in the government’s Budget for 2026-27",
+      "why_it_matters": "",
+      "themes": [
+        "Housing supply",
+        "Residential investment",
+        "Affordable housing"
+      ],
+      "companies": [
+        "Scottish Budget",
+        "The Affordable Housing Supply",
+        "Programme",
+        "Budget"
+      ],
+      "locations": []
+    },
+    "f65dfa527352": {
+      "id": "f65dfa527352",
+      "importance": "Medium",
+      "summary": "The government has given £20m in dormant assets funding to a new scheme that will provide settled homes for people experiencing homelessness",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [],
+      "locations": []
+    },
+    "e845c518741a": {
+      "id": "e845c518741a",
+      "importance": "Medium",
+      "summary": "The Tees Valley Housing Partnership has set out a new pledge to raise the quality of all Section 106 and other affordable homes",
+      "why_it_matters": "",
+      "themes": [
+        "Planning policy",
+        "Affordable housing"
+      ],
+      "companies": [
+        "Tees Valley Housing Partnership",
+        "The Tees Valley Housing",
+        "Partnership",
+        "Section"
+      ],
+      "locations": []
+    },
+    "5ee69eb1311d": {
+      "id": "5ee69eb1311d",
+      "importance": "Medium",
+      "summary": "Empower Housing Association has officially joined Progress Housing Group as a subsidiary",
+      "why_it_matters": "",
+      "themes": [
+        "Affordable housing"
+      ],
+      "companies": [
+        "Progress Housing Group",
+        "Empower Housing Association"
+      ],
+      "locations": []
+    },
+    "ed3be55f8ce2": {
+      "id": "ed3be55f8ce2",
+      "importance": "Medium",
+      "summary": "Housing association Sanctuary reported a drop in interest cover in the first half of the year due to higher capital maintenance spending and borrowing costs",
+      "why_it_matters": "",
+      "themes": [
+        "Affordable housing"
+      ],
+      "companies": [
+        "Sanctuary",
+        "Housing"
+      ],
+      "locations": []
+    },
+    "bcfa3b534299": {
+      "id": "bcfa3b534299",
+      "importance": "Medium",
+      "summary": "After a years-long search for a development partner, Lancaster City Council has selected the hotel owner and operator to bring the former seafront theme park back into use. The post Hy Group picked to lead on £100m redev",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Hy Group",
+        "Morecambe’s Frontierland. After",
+        "Lancaster City Council",
+        "Morecambe’s Frontierland"
+      ],
+      "locations": []
+    },
+    "5970257c3136": {
+      "id": "5970257c3136",
+      "importance": "Medium",
+      "summary": "Twenty-two acres of Grey Belt land next to Junction 4 of the M61 are to be redeveloped into an industrial scheme following council approval. The post Green light for Peel Land’s 275,000 sq ft Bolton sheds plan appeared f",
+      "why_it_matters": "",
+      "themes": [
+        "Planning policy"
+      ],
+      "companies": [
+        "Green",
+        "Peel Land’s",
+        "Bolton",
+        "Twenty-two"
+      ],
+      "locations": []
+    },
+    "c62021d6498f": {
+      "id": "c62021d6498f",
+      "importance": "Medium",
+      "summary": "The developer has started construction on 84 affordable homes at the former sports venue, unused since 2009. The post Breck opens its Huyton Cricket Club innings appeared first on Place North West .",
+      "why_it_matters": "",
+      "themes": [
+        "Affordable housing"
+      ],
+      "companies": [
+        "Breck",
+        "Huyton Cricket Club",
+        "Place North West"
+      ],
+      "locations": []
+    },
+    "47ac038c328a": {
+      "id": "47ac038c328a",
+      "importance": "Medium",
+      "summary": "The housebuilder has begun work on the first tranche of 171 homes, part of the long-running redevelopment of the former Lancashire hospital site. The post David Wilson kicks off Whittingham resi appeared first on Place N",
+      "why_it_matters": "",
+      "themes": [
+        "Housebuilders"
+      ],
+      "companies": [
+        "David Wilson",
+        "Whittingham",
+        "Lancashire",
+        "Place North West"
+      ],
+      "locations": []
+    },
+    "208e3232339f": {
+      "id": "208e3232339f",
+      "importance": "Medium",
+      "summary": "Brack Construction has lodged an appeal against the city council’s rejection of the residential scheme, a decision that left the developer “stumped”. The post Liverpool forced to defend refusal of 290 flats in Vauxhall a",
+      "why_it_matters": "",
+      "themes": [
+        "Planning policy"
+      ],
+      "companies": [
+        "Liverpool",
+        "Vauxhall. Brack Construction",
+        "Vauxhall",
+        "Place North West"
+      ],
+      "locations": []
+    },
+    "7d24542efa7c": {
+      "id": "7d24542efa7c",
+      "importance": "Medium",
+      "summary": "What will 2027 bring for the built environment? Those attending Place North’s networking lunch yesterday heard from a series of experts in politics, industrial and logistics, retail, build-to-rent, local government, and ",
+      "why_it_matters": "",
+      "themes": [
+        "Build-to-rent"
+      ],
+      "companies": [
+        "GALLERY",
+        "Economic Forecast Lunch",
+        "The North",
+        "What"
+      ],
+      "locations": []
+    },
+    "cfc37450e02c": {
+      "id": "cfc37450e02c",
+      "importance": "Medium",
+      "summary": "The NRLA has given ministers until next week to address serious concerns over landlords’ privacy and data security or face potential legal action",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "EYE NEWSFLASH",
+        "NRLA",
+        "The NRLA"
+      ],
+      "locations": []
+    },
+    "9df04e21d314": {
+      "id": "9df04e21d314",
+      "importance": "Medium",
+      "summary": "Properties disappear, agent numbers stand still",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "EYE NEWS UPDATE",
+        "BestAgent",
+        "Where",
+        "Properties"
+      ],
+      "locations": []
+    },
+    "5fb2be9d7998": {
+      "id": "5fb2be9d7998",
+      "importance": "Medium",
+      "summary": "Winkworth has settled its High Court dispute with founder Simon Agace, who will step down as chairman as part of a wider board restructuring",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "BREAKING",
+        "Winkworth",
+        "Simon Agace",
+        "High Court"
+      ],
+      "locations": []
+    },
+    "83f1fe692a3f": {
+      "id": "83f1fe692a3f",
+      "importance": "Medium",
+      "summary": "Who benefits from agents’ listings?",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Ed Mead",
+        "BestAgent",
+        "Agents"
+      ],
+      "locations": []
+    },
+    "959f25d09d46": {
+      "id": "959f25d09d46",
+      "importance": "Medium",
+      "summary": "All UK agents listed on allAgents automatically enter the awards free of charge",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Agent Awards",
+        "All UK"
+      ],
+      "locations": []
+    },
+    "5ab5e6cf2d9f": {
+      "id": "5ab5e6cf2d9f",
+      "importance": "Medium",
+      "summary": "What's currently happening in the UK property market?",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Property",
+        "What's"
+      ],
+      "locations": []
+    },
+    "3dc6ee41c7bd": {
+      "id": "3dc6ee41c7bd",
+      "importance": "Medium",
+      "summary": "‘The final straw’ for landlords?",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Fresh"
+      ],
+      "locations": []
+    },
+    "7ac379e1e53a": {
+      "id": "7ac379e1e53a",
+      "importance": "Medium",
+      "summary": "Three in four landlords ‘in the dark’ over new rental database",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Landlord",
+        "Alarm",
+        "Three"
+      ],
+      "locations": []
+    },
+    "f1bdb29780b5": {
+      "id": "f1bdb29780b5",
+      "importance": "Medium",
+      "summary": "Will Your First Home stimulate buyer demand?",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Property",
+        "Investment",
+        "Will Your First Home"
+      ],
+      "locations": []
+    },
+    "4652c2ea2c58": {
+      "id": "4652c2ea2c58",
+      "importance": "Medium",
+      "summary": "Rightmove puts valuations in the spotlight with its new Christmas TV campaign. Watch the advert here",
+      "why_it_matters": "",
+      "themes": [
+        "Housing supply"
+      ],
+      "companies": [
+        "Rightmove",
+        "Christmas TV",
+        "Watch"
+      ],
+      "locations": []
+    },
+    "4a2cf0e6aafb": {
+      "id": "4a2cf0e6aafb",
+      "importance": "Medium",
+      "summary": "The agency has launched a dedicated buying agency division targeting the £1m-£2m property market in prime central London",
+      "why_it_matters": "",
+      "themes": [
+        "Housing supply",
+        "Residential investment"
+      ],
+      "companies": [
+        "Estate",
+        "London"
+      ],
+      "locations": []
+    },
+    "03b7a63301b7": {
+      "id": "03b7a63301b7",
+      "importance": "Medium",
+      "summary": "LRG has taken delivery of 60 electric Toyota vehicles as the estate agency group replaces petrol and diesel company cars",
+      "why_it_matters": "",
+      "themes": [
+        "Housing supply"
+      ],
+      "companies": [
+        "Toyota"
+      ],
+      "locations": []
+    },
+    "48e446c49c48": {
+      "id": "48e446c49c48",
+      "importance": "Medium",
+      "summary": "Cheaper rents do not always mean greater affordability",
+      "why_it_matters": "",
+      "themes": [
+        "Affordable housing"
+      ],
+      "companies": [
+        "Revealed",
+        "The UK’s",
+        "Cheaper"
+      ],
+      "locations": []
+    },
+    "a9194d21436e": {
+      "id": "a9194d21436e",
+      "importance": "Medium",
+      "summary": "BestAgent takes aim at estate agency practices",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "EYE NEWSFLASH",
+        "BestAgent",
+        "Ed Mead"
+      ],
+      "locations": []
+    },
+    "2af7180f7042": {
+      "id": "2af7180f7042",
+      "importance": "Medium",
+      "summary": "Large financial transactions and personal client details make agents a target",
+      "why_it_matters": "",
+      "themes": [
+        "Housing supply"
+      ],
+      "companies": [
+        "Warning",
+        "Large"
+      ],
+      "locations": []
+    },
+    "e1afc0803b28": {
+      "id": "e1afc0803b28",
+      "importance": "Medium",
+      "summary": "The completion time is already twice what it was a generation ago",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Completion"
+      ],
+      "locations": []
+    },
+    "76274e1df509": {
+      "id": "76274e1df509",
+      "importance": "Medium",
+      "summary": "The service already has potential clients from across London",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Sales",
+        "London"
+      ],
+      "locations": []
+    },
+    "5029c8a1d00f": {
+      "id": "5029c8a1d00f",
+      "importance": "Medium",
+      "summary": "Five year fixed rates ending now were agreed when borrowing was very cheap",
+      "why_it_matters": "",
+      "themes": [
+        "Interest rates & mortgages"
+      ],
+      "companies": [
+        "Agents",
+        "Five"
+      ],
+      "locations": []
+    },
+    "386ebe4e1b80": {
+      "id": "386ebe4e1b80",
+      "importance": "Medium",
+      "summary": "Winter may be the least popular season but there are still plenty of sales agreed",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Winter"
+      ],
+      "locations": []
+    },
+    "b8d8568325f6": {
+      "id": "b8d8568325f6",
+      "importance": "Medium",
+      "summary": "Digital advertising is already under way - old-school TV ads start on December 25",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Valuations",
+        "Rightmove. Digital"
+      ],
+      "locations": []
+    },
+    "caa546ecfd15": {
+      "id": "caa546ecfd15",
+      "importance": "Medium",
+      "summary": "Statistics on the active disease surveillance of transmissible spongiform encephalopathies (TSEs) and the Compulsory Scrapie Flock Scheme.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Active",
+        "Statistics",
+        "TSEs",
+        "Compulsory Scrapie Flock Scheme"
+      ],
+      "locations": []
+    },
+    "b17493cc855b": {
+      "id": "b17493cc855b",
+      "importance": "Medium",
+      "summary": "An epidemiological report on a bovine spongiform encephalopathy (BSE) case in Scotland in 2026.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [],
+      "locations": []
+    },
+    "68895652b569": {
+      "id": "68895652b569",
+      "importance": "Medium",
+      "summary": "Evidence from the Army’s research programme on the health and physical performance of women in ground close combat and other arduous military roles, with recommendations to protect health and optimise performance.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Women",
+        "Ground Close Combat Roles",
+        "Report. Evidence",
+        "Army’s"
+      ],
+      "locations": []
+    },
+    "cf049dd5090b": {
+      "id": "cf049dd5090b",
+      "importance": "Medium",
+      "summary": "Report produced for the R&D Science and Analysis Programme - Understanding player experiences of loot box protections research project.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Understanding",
+        "Report",
+        "R&D Science and Analysis Programme"
+      ],
+      "locations": []
+    },
+    "31e524af5988": {
+      "id": "31e524af5988",
+      "importance": "Medium",
+      "summary": "Preliminary outbreak assessments for Newcastle disease in Europe.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Newcastle",
+        "Europe. Preliminary",
+        "Europe"
+      ],
+      "locations": []
+    },
+    "08a142ccc8aa": {
+      "id": "08a142ccc8aa",
+      "importance": "Medium",
+      "summary": "The net rate of return on capital employed for UK private non-financial corporations related to their UK operations.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Profitability of UK"
+      ],
+      "locations": []
+    },
+    "4d82ff7341ea": {
+      "id": "4d82ff7341ea",
+      "importance": "Medium",
+      "summary": "Analysis of associations between unusual weather and fluctuations in consumer-to-business and business-to-business spending, using fixed-effects panel methods applied to granular UK transaction data linked with local wea",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Impact",
+        "Analysis"
+      ],
+      "locations": []
+    },
+    "d8c86df12ef4": {
+      "id": "d8c86df12ef4",
+      "importance": "Medium",
+      "summary": "Data about fuel consumption and emissions for different transport modes.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Transport",
+        "Data"
+      ],
+      "locations": []
+    },
+    "0bbad865e27a": {
+      "id": "0bbad865e27a",
+      "importance": "Medium",
+      "summary": "…Annual, current price data. These are official statistics in development.",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Investment",
+        "Annual",
+        "These"
+      ],
+      "locations": []
+    },
+    "8ec49ba0c446": {
+      "id": "8ec49ba0c446",
+      "importance": "Medium",
+      "summary": "…A discovery exercise into blood and urine testing policy during the UK's nuclear testing programme (1952 - 1967).…",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK's"
+      ],
+      "locations": []
+    }
+  },
+  "meta": {
+    "rated": 0,
+    "unrated": 45,
+    "degraded": true,
+    "degraded_reason": "Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Chh1HYxH8b4ztdRDJuCrV'}",
+    "model": null
+  }
+}
