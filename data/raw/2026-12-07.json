@@ -1,0 +1,636 @@
+{
+  "collected_at": "2026-12-07T21:09:25+00:00",
+  "date_london": "2026-12-07",
+  "counts": {
+    "seen_in_feeds": 43,
+    "new": 33,
+    "sources_live": 6,
+    "sources_total": 9
+  },
+  "source_health": [
+    {
+      "source": "bisnow_uk",
+      "name": "Bisnow UK",
+      "route": "failed",
+      "url": "https://www.bisnow.com/london",
+      "found": 0,
+      "attempts": [
+        "feed https://www.bisnow.com/london/rss -> 0",
+        "feed https://www.bisnow.com/rss/london -> 0",
+        "feed https://www.bisnow.com/london/news/rss -> 0",
+        "feed https://www.bisnow.com/rss -> 0",
+        "scrape https://www.bisnow.com/london -> 0"
+      ]
+    },
+    {
+      "source": "inside_housing",
+      "name": "Inside Housing",
+      "route": "feed",
+      "url": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
+      "found": 5,
+      "attempts": [
+        "feed https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10 -> 5"
+      ]
+    },
+    {
+      "source": "property_week_resi",
+      "name": "Property Week — Residential",
+      "route": "failed",
+      "url": "https://www.propertyweek.com/residential",
+      "found": 0,
+      "attempts": [
+        "feed https://www.propertyweek.com/rss -> 0",
+        "feed https://www.propertyweek.com/residential/rss -> 0",
+        "feed https://www.propertyweek.com/feed -> 0",
+        "scrape https://www.propertyweek.com/residential -> 0"
+      ]
+    },
+    {
+      "source": "place_north_west",
+      "name": "Place North West",
+      "route": "feed",
+      "url": "https://www.placenorthwest.co.uk/feed/",
+      "found": 6,
+      "attempts": [
+        "feed https://www.placenorthwest.co.uk/feed/ -> 6"
+      ]
+    },
+    {
+      "source": "property_industry_eye",
+      "name": "Property Industry Eye",
+      "route": "feed",
+      "url": "https://propertyindustryeye.com/feed/",
+      "found": 9,
+      "attempts": [
+        "feed https://propertyindustryeye.com/feed/ -> 9"
+      ]
+    },
+    {
+      "source": "estate_agent_today",
+      "name": "Estate Agent Today",
+      "route": "feed",
+      "url": "https://www.estateagenttoday.co.uk/newsfeeds",
+      "found": 6,
+      "attempts": [
+        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 6"
+      ]
+    },
+    {
+      "source": "landlordzone",
+      "name": "LandlordZONE",
+      "route": "failed",
+      "url": "https://www.landlordzone.co.uk/news",
+      "found": 0,
+      "attempts": [
+        "feed https://www.landlordzone.co.uk/news/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/blog/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/rss.xml -> 0",
+        "scrape https://www.landlordzone.co.uk/news -> 0"
+      ]
+    },
+    {
+      "source": "hm_land_registry",
+      "name": "HM Land Registry — UK HPI",
+      "route": "feed",
+      "url": "https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest",
+      "found": 7,
+      "attempts": [
+        "feed https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest -> 7"
+      ]
+    },
+    {
+      "source": "ons_housing",
+      "name": "ONS — Housing & Prices",
+      "route": "scrape",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications",
+      "found": 10,
+      "attempts": [
+        "feed https://www.ons.gov.uk/peoplepopulationandcommunity/housing/rss -> 0",
+        "feed https://www.ons.gov.uk/economy/inflationandpriceindices/rss -> 0",
+        "scrape https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications -> 10"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Five housing associations to sell shared ownership homes to jointly created for-profit provider",
+      "url": "https://insidehousing.co.uk/home/five-housing-associations-to-sell-shared-ownership-homes-to-jointly-created-for-profit-provider-100016",
+      "published": "2026-12-07T14:45:37+00:00",
+      "excerpt": "A group of five housing associations has created a specialist shared ownership provider to sell their homes to, with the aim of unlocking millions of pounds",
+      "entities": [
+        "Five"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:34+00:00",
+      "id": "3e2e2324d378"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Housing minister backs new National Development Corporation Leadership Network",
+      "url": "https://insidehousing.co.uk/home/housing-minister-backs-new-national-development-corporation-leadership-network-100015",
+      "published": "2026-12-07T09:30:00+00:00",
+      "excerpt": "A new National Development Corporation Leadership Network was launched with the support of the housing minister, Matthew Pennycook",
+      "entities": [
+        "Housing",
+        "National Development Corporation Leadership",
+        "Network",
+        "Matthew Pennycook"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:34+00:00",
+      "id": "01480e1428cc"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "The price of refinancing",
+      "url": "https://insidehousing.co.uk/home/the-price-of-refinancing-99202",
+      "published": "2026-12-07T14:46:20+00:00",
+      "excerpt": "Housing associations looking to refinance face some tough choices. Jenny Messenger reports",
+      "entities": [
+        "Housing",
+        "Jenny Messenger"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:34+00:00",
+      "id": "a49b32bd4569"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Clarion gets nod for Gorton homes",
+      "url": "https://placenorthwest.co.uk/clarion-gets-nod-for-gorton-homes",
+      "published": "2026-12-07T15:40:23+00:00",
+      "excerpt": "The redevelopment of the former Peacock Centre off Gorton Lane into 75 home is the first phase of a planned £60m investment in the Manchester district centre. The post Clarion gets nod for Gorton homes appeared first on Place North West .",
+      "entities": [
+        "Clarion",
+        "Gorton",
+        "Peacock Centre",
+        "Gorton Lane",
+        "Manchester",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:41+00:00",
+      "id": "c7dc10a6d926"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Trafford outlines 2,500-home Davenport Green vision",
+      "url": "https://placenorthwest.co.uk/trafford-outlines-2500-home-davenport-green-vision",
+      "published": "2026-12-07T11:35:00+00:00",
+      "excerpt": "A 200-acre rural park, 645,800 sq ft of employment land, local centre facilities, and primary school are also part of the masterplan for the area formerly known as Timperley Wedge. The post Trafford outlines 2,500-home Davenport Green vision appeared first on Place North West .",
+      "entities": [
+        "Trafford",
+        "Davenport Green",
+        "Timperley Wedge. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:41+00:00",
+      "id": "42a2932bcde1"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "New chair for Your Housing Group",
+      "url": "https://placenorthwest.co.uk/new-chair-for-your-housing-group",
+      "published": "2026-12-07T10:41:35+00:00",
+      "excerpt": "Lee Sugden will succeed Bev Messinger as the head of the housing association’s board when her term of office concludes in March 2027. The post New chair for Your Housing Group appeared first on Place North West .",
+      "entities": [
+        "Your Housing Group. Lee",
+        "Sugden",
+        "Bev Messinger",
+        "Your Housing Group",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:41+00:00",
+      "id": "488f109a1e63"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Rampant Breck to finish off Blackpool NS&I redevelopment",
+      "url": "https://placenorthwest.co.uk/rampant-breck-to-finish-off-blackpool-nsi-redevelopment",
+      "published": "2026-12-07T10:34:35+00:00",
+      "excerpt": "The final phase of the residential regeneration of the Preston New Road site is being brought forward by one of the region’s most active developers. The post Rampant Breck to finish off Blackpool NS&I redevelopment appeared first on Place North West .",
+      "entities": [
+        "Rampant Breck",
+        "Blackpool NS&I",
+        "Preston New Road",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:41+00:00",
+      "id": "82ce5a9ad909"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Placefirst makes Crewe debut to round off Watkin Jones scheme",
+      "url": "https://placenorthwest.co.uk/placefirst-makes-crewe-debut-to-round-off-watkin-jones-scheme",
+      "published": "2026-12-07T10:24:06+00:00",
+      "excerpt": "A forward-funding deal has been agreed that will see the rental specialist take on the final 64 homes at Acorn Meadows in Crewe, with construction to start in January. The post Placefirst makes Crewe debut to round off Watkin Jones scheme appeared first on Place North West .",
+      "entities": [
+        "Placefirst",
+        "Crewe",
+        "Watkin Jones",
+        "Acorn Meadows",
+        "January. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:41+00:00",
+      "id": "db3261f549dc"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Cumberland consents Aldi, defers 99 homes",
+      "url": "https://placenorthwest.co.uk/cumberland-consents-aldi-defers-99-homes",
+      "published": "2026-12-07T08:35:52+00:00",
+      "excerpt": "Plans for a food store on part of the former Hope’s Auction Mart site in Wigton were given the thumbs up, while Story Homes will have to wait for a verdict on its proposal for almost 100 properties in Dalston. The post Cumberland consents Aldi, defers 99 homes appeared first on Place North West .",
+      "entities": [
+        "Cumberland",
+        "Aldi",
+        "Plans",
+        "Hope’s Auction Mart",
+        "Wigton",
+        "Story Homes",
+        "Dalston. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:41+00:00",
+      "id": "fdf118ca58e8"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "BestAgent: Opt out now, potentially pay later",
+      "url": "https://propertyindustryeye.com/bestagent-opt-out-now-potentially-pay-later",
+      "published": "2026-12-07T04:50:06+00:00",
+      "excerpt": "BestAgent copyright opt-out could come at a price",
+      "entities": [
+        "BestAgent"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:42+00:00",
+      "id": "bc57bee38750"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Tributes to estate agency stalwart who founded three-generation family business",
+      "url": "https://propertyindustryeye.com/tributes-to-estate-agency-stalwart-who-founded-three-generation-family-business",
+      "published": "2026-12-07T04:00:37+00:00",
+      "excerpt": "The respected businessman founded the estate agency in 1979",
+      "entities": [
+        "Tributes"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:42+00:00",
+      "id": "82c978b71b33"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "BestAgent property numbers surge as years-old listings reappear",
+      "url": "https://propertyindustryeye.com/bestagent-property-numbers-surge-as-years-old-listings-reappear",
+      "published": "2026-12-07T03:56:04+00:00",
+      "excerpt": "BestAgent faces fresh questions over listing accuracy after an estate agent uncovers historic properties reportedly advertised as available for sale",
+      "entities": [
+        "BestAgent"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:42+00:00",
+      "id": "2d2be50063df"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Rip it up and start again – where is the Spotlight of Blame today?",
+      "url": "https://propertyindustryeye.com/rip-it-up-and-start-again-where-is-the-spotlight-of-blame-today",
+      "published": "2026-12-07T03:50:10+00:00",
+      "excerpt": "Is it time to stop playing the conveyancing blame game and focus on making the existing system work better?",
+      "entities": [
+        "Spotlight of Blame"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:42+00:00",
+      "id": "1bc1ac1f5d57"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Mansion tax plans hit fresh obstacle as councils warn over deadline",
+      "url": "https://propertyindustryeye.com/mansion-tax-plans-hit-fresh-obstacle-as-councils-warn-over-deadline",
+      "published": "2026-12-07T02:58:44+00:00",
+      "excerpt": "Councils cast doubt over government’s mansion tax timetable",
+      "entities": [
+        "Mansion",
+        "Councils"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:42+00:00",
+      "id": "30dafa89446e"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Estate agent’s heartwarming Christmas advert steals the show",
+      "url": "https://propertyindustryeye.com/estate-agents-heartwarming-christmas-advert-steals-the-show",
+      "published": "2026-12-07T02:50:57+00:00",
+      "excerpt": "Two little brothers, a handful of chocolate coins and a sprinkling of Christmas magic are the ingredients behind a heartwarming festive advert from independent estate agency James Dean. Taking inspiration from the much-loved Christmas adverts that have become a British tradition, the family-run agency has produced its own festive film. And who better to take … Continued",
+      "entities": [
+        "Estate",
+        "Christmas",
+        "James Dean. Taking",
+        "British",
+        "Continued"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:42+00:00",
+      "id": "8b4c869daa4d"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Greater Choices following acquisition of franchised agency’s lettings business",
+      "url": "https://propertyindustryeye.com/greater-choices-following-acquisition-of-franchised-agencys-lettings-business",
+      "published": "2026-12-07T01:20:59+00:00",
+      "excerpt": "Choices, choices: Agency group strikes another acquisition deal",
+      "entities": [
+        "Greater Choices",
+        "Choices",
+        "Agency"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:42+00:00",
+      "id": "e35513798851"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Free training for letting agents as uncertainty over landlord database deepens",
+      "url": "https://propertyindustryeye.com/free-training-for-letting-agents-as-uncertainty-over-landlord-database-deepens",
+      "published": "2026-12-07T00:50:11+00:00",
+      "excerpt": "Letting agents and landlords are being offered free training amid concerns over data security, registration requirements and industry preparedness",
+      "entities": [
+        "Free",
+        "Letting"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:42+00:00",
+      "id": "4ce6dd1a8bf3"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Estate agents urged to rethink growth as Webb challenges bigger-is-better mentality",
+      "url": "https://propertyindustryeye.com/estate-agents-urged-to-rethink-growth-as-webb-challenges-bigger-is-better-mentality",
+      "published": "2026-12-07T00:30:17+00:00",
+      "excerpt": "Chris Webb argues that profitability and operational efficiency should take precedence over expansion for its own sake",
+      "entities": [
+        "Estate",
+        "Webb",
+        "Chris Webb"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:42+00:00",
+      "id": "dd89ec2a01f5"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Tributes paid to high profile estate agency founder",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/tributes-paid-to-high-profile-estate-agency-founder",
+      "published": "2026-12-07T00:06:00+00:00",
+      "excerpt": "He was a well known figure in the industry and in his community",
+      "entities": [
+        "Tributes"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:42+00:00",
+      "id": "27929b288852"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Valuation disputes may scupper Mansion Tax",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/valuation-disputes-may-scupper-mansion-tax",
+      "published": "2026-12-07T00:05:00+00:00",
+      "excerpt": "Are local authorities equipped to deal with valuation disputes?",
+      "entities": [
+        "Valuation",
+        "Mansion Tax. Are"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:42+00:00",
+      "id": "beeb87e6c08d"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Upfront safety info will make flats easier to sell says Propertymark",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/upfront-safety-info-will-make-flats-easier-to-sell-says-propertymark",
+      "published": "2026-12-07T00:04:00+00:00",
+      "excerpt": "Propertymark wants safety information to be shared with potential buyers to allay fears about purchasing flats. Specifically it’s calling on the Welsh Government to make building safety information easier to access, set clear deadlines for decisions on who is responsible for buildings, and ensure new regulations are enforced. The matter has come to a head […]",
+      "entities": [
+        "Upfront",
+        "Propertymark. Propertymark",
+        "Specifically",
+        "Welsh Government"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:42+00:00",
+      "id": "da47aac7e13d"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Ex-Bank of England chief economist says ‘scrap stamp duty’",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/ex-bank-of-england-chief-economist-says-scrap-stamp-duty",
+      "published": "2026-12-07T00:02:00+00:00",
+      "excerpt": "It deters downsizers and upsizers",
+      "entities": [
+        "Ex-Bank of England"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:42+00:00",
+      "id": "8a7db3fe6d73"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Agency giant reveals new fleet of 60 EVs",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agency-giant-reveals-new-fleet-of-60-evs",
+      "published": "2026-12-07T00:01:00+00:00",
+      "excerpt": "It's one aspect of the agency groups' eco-friendly strategy",
+      "entities": [
+        "Agency",
+        "EVs. It's"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:42+00:00",
+      "id": "5eccea9ca2f8"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Homeowners pay more but build less equity as mortgage costs rise",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/homeowners-pay-more-but-build-less-equity-as-mortgage-costs-rise",
+      "published": "2026-12-07T00:00:00+00:00",
+      "excerpt": "This is the latest e.surv House Price Index",
+      "entities": [
+        "Homeowners",
+        "House Price Index"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-07T21:09:42+00:00",
+      "id": "55cb8a399977"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Safeguarding adults, England: 2025 to 2026 report",
+      "url": "https://gov.uk/government/statistics/safeguarding-adults-england-2025-to-2026-report",
+      "published": "2026-12-07T17:19:31+00:00",
+      "excerpt": "Official statistics on adult safeguarding concerns that were raised and where enquiries took place during 2025 to 2026 in England.",
+      "entities": [
+        "Safeguarding",
+        "Official"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-07T21:09:49+00:00",
+      "id": "76c09778904b"
+    },
+    {
+      "source_key": "ons_housing",
+      "source_name": "ONS — Housing & Prices",
+      "title": "Short-term lets through online collaborative economy platforms, UK: July 2023 to December 2025",
+      "url": "https://ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/shorttermletsthroughonlinecollaborativeeconomyplatformsuk/july2023todecember2025",
+      "published": null,
+      "excerpt": "Number of guest nights, nights, and stays for short-term lets offered via online collaborative economy platforms from July 2023 to December 2025.",
+      "entities": [
+        "Short-term",
+        "Number"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-07T21:09:54+00:00",
+      "id": "4f6394df668e"
+    },
+    {
+      "source_key": "ons_housing",
+      "source_name": "ONS — Housing & Prices",
+      "title": "Private rental prices development plan, UK: updated May 2026",
+      "url": "https://ons.gov.uk/peoplepopulationandcommunity/housing/articles/privaterentalpricesdevelopmentplan/updatedmay2026",
+      "published": null,
+      "excerpt": "Overview of our plans for the statistical development of rental prices statistics, including a timeline for development.",
+      "entities": [
+        "Private",
+        "Overview"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-07T21:09:54+00:00",
+      "id": "8d82abb5a970"
+    },
+    {
+      "source_key": "ons_housing",
+      "source_name": "ONS — Housing & Prices",
+      "title": "Housing affordability in England and Wales: 2025",
+      "url": "https://ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/housingaffordabilityinenglandandwales/2025",
+      "published": null,
+      "excerpt": "Data on house prices and annual earnings to calculate affordability ratios for national and subnational geographies in England and Wales on an annual basis.",
+      "entities": [
+        "Housing",
+        "England and Wales",
+        "Data"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-07T21:09:54+00:00",
+      "id": "00ef6ff8fb03"
+    },
+    {
+      "source_key": "ons_housing",
+      "source_name": "ONS — Housing & Prices",
+      "title": "Short-term lets through online collaborative economy platforms, UK: July 2024 to June 2025",
+      "url": "https://ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/shorttermletsthroughonlinecollaborativeeconomyplatformsuk/july2024tojune2025",
+      "published": null,
+      "excerpt": "Number of guest nights, nights, and stays for short-term lets offered via online collaborative economy platforms from July 2024 to June 2025.",
+      "entities": [
+        "Short-term",
+        "Number"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-07T21:09:54+00:00",
+      "id": "d04dbed0d233"
+    },
+    {
+      "source_key": "ons_housing",
+      "source_name": "ONS — Housing & Prices",
+      "title": "Private rental prices development plan, UK: updated October 2025",
+      "url": "https://ons.gov.uk/peoplepopulationandcommunity/housing/articles/privaterentalpricesdevelopmentplan/updatedoctober2025",
+      "published": null,
+      "excerpt": "Overview of our plans for the statistical development of rental prices statistics, including a timeline for development.",
+      "entities": [
+        "Private",
+        "Overview"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-07T21:09:54+00:00",
+      "id": "433423424fd0"
+    },
+    {
+      "source_key": "ons_housing",
+      "source_name": "ONS — Housing & Prices",
+      "title": "Energy efficiency of housing in England and Wales: 2025",
+      "url": "https://ons.gov.uk/peoplepopulationandcommunity/housing/articles/energyefficiencyofhousinginenglandandwales/2025",
+      "published": null,
+      "excerpt": "Energy efficiency, carbon dioxide emissions and central heating main fuel type for new and existing homes by property type, tenure, and property age.",
+      "entities": [
+        "Energy",
+        "England and Wales"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-07T21:09:54+00:00",
+      "id": "4291d96a1b54"
+    },
+    {
+      "source_key": "ons_housing",
+      "source_name": "ONS — Housing & Prices",
+      "title": "Private rented sector statistics from across the UK: 2025",
+      "url": "https://ons.gov.uk/peoplepopulationandcommunity/housing/articles/privaterentedsectorstatisticsfromacrosstheuk/2025",
+      "published": null,
+      "excerpt": "A summary of private rented sector statistics from across the UK to assess their comparability and limitations, and improve statistical coherence.",
+      "entities": [
+        "Private"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-07T21:09:54+00:00",
+      "id": "d610e5bca60f"
+    },
+    {
+      "source_key": "ons_housing",
+      "source_name": "ONS — Housing & Prices",
+      "title": "Housing Purchase Affordability, UK: 2024",
+      "url": "https://ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/housingpurchaseaffordabilitygreatbritain/2024",
+      "published": null,
+      "excerpt": "Ratios of house prices to annual disposable household incomes, for countries of the UK, English regions, and local authorities in England and Wales.",
+      "entities": [
+        "Housing Purchase Affordability",
+        "Ratios",
+        "English",
+        "England and Wales"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-07T21:09:54+00:00",
+      "id": "c0d5d3942568"
+    }
+  ]
+}

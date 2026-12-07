@@ -1,0 +1,616 @@
+{
+  "generated_at": "2026-12-07T21:09:54+00:00",
+  "date_label": "Monday 07 December 2026",
+  "executive_summary": "AI analysis did not run for this edition, so the briefing below is unanalysed. Reason: Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cho3v8U9ysreMUKJ4NMrm'}\n\n33 items were collected and are listed under Top stories with their original headlines and links. Themes and companies are keyword counts, not analysis.",
+  "sentiment": {
+    "overall": "neutral",
+    "score": 0,
+    "rationale": "No sentiment reading — analysis unavailable.",
+    "positive_signals": [],
+    "neutral_signals": [],
+    "negative_signals": []
+  },
+  "themes": [
+    {
+      "name": "Residential investment",
+      "count": 4,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Affordable housing",
+      "count": 3,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Regional development",
+      "count": 2,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Interest rates & mortgages",
+      "count": 2,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    }
+  ],
+  "companies": [
+    {
+      "name": "Place North West",
+      "type": "Other",
+      "mentions": 6,
+      "context": ""
+    },
+    {
+      "name": "Housing",
+      "type": "Other",
+      "mentions": 3,
+      "context": ""
+    },
+    {
+      "name": "Private",
+      "type": "Other",
+      "mentions": 3,
+      "context": ""
+    },
+    {
+      "name": "England and Wales",
+      "type": "Other",
+      "mentions": 3,
+      "context": ""
+    },
+    {
+      "name": "BestAgent",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Tributes",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Estate",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Agency",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Short-term",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Number",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Overview",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Five",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "National Development Corporation Leadership",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Network",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Matthew Pennycook",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Jenny Messenger",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Clarion",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Gorton",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Peacock Centre",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Gorton Lane",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    }
+  ],
+  "projects": [],
+  "policy": [],
+  "investor_view": {
+    "opportunities": [],
+    "risks": [],
+    "capital_flows": [],
+    "watch_next": []
+  },
+  "regions": [],
+  "articles": {
+    "3e2e2324d378": {
+      "id": "3e2e2324d378",
+      "importance": "Medium",
+      "summary": "A group of five housing associations has created a specialist shared ownership provider to sell their homes to, with the aim of unlocking millions of pounds",
+      "why_it_matters": "",
+      "themes": [
+        "Affordable housing"
+      ],
+      "companies": [
+        "Five"
+      ],
+      "locations": []
+    },
+    "01480e1428cc": {
+      "id": "01480e1428cc",
+      "importance": "Medium",
+      "summary": "A new National Development Corporation Leadership Network was launched with the support of the housing minister, Matthew Pennycook",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Housing",
+        "National Development Corporation Leadership",
+        "Network",
+        "Matthew Pennycook"
+      ],
+      "locations": []
+    },
+    "a49b32bd4569": {
+      "id": "a49b32bd4569",
+      "importance": "Medium",
+      "summary": "Housing associations looking to refinance face some tough choices. Jenny Messenger reports",
+      "why_it_matters": "",
+      "themes": [
+        "Affordable housing"
+      ],
+      "companies": [
+        "Housing",
+        "Jenny Messenger"
+      ],
+      "locations": []
+    },
+    "c7dc10a6d926": {
+      "id": "c7dc10a6d926",
+      "importance": "Medium",
+      "summary": "The redevelopment of the former Peacock Centre off Gorton Lane into 75 home is the first phase of a planned £60m investment in the Manchester district centre. The post Clarion gets nod for Gorton homes appeared first on ",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Clarion",
+        "Gorton",
+        "Peacock Centre",
+        "Gorton Lane"
+      ],
+      "locations": []
+    },
+    "42a2932bcde1": {
+      "id": "42a2932bcde1",
+      "importance": "Medium",
+      "summary": "A 200-acre rural park, 645,800 sq ft of employment land, local centre facilities, and primary school are also part of the masterplan for the area formerly known as Timperley Wedge. The post Trafford outlines 2,500-home D",
+      "why_it_matters": "",
+      "themes": [
+        "Regional development"
+      ],
+      "companies": [
+        "Trafford",
+        "Davenport Green",
+        "Timperley Wedge. The",
+        "Place North West"
+      ],
+      "locations": []
+    },
+    "488f109a1e63": {
+      "id": "488f109a1e63",
+      "importance": "Medium",
+      "summary": "Lee Sugden will succeed Bev Messinger as the head of the housing association’s board when her term of office concludes in March 2027. The post New chair for Your Housing Group appeared first on Place North West .",
+      "why_it_matters": "",
+      "themes": [
+        "Affordable housing"
+      ],
+      "companies": [
+        "Your Housing Group. Lee",
+        "Sugden",
+        "Bev Messinger",
+        "Your Housing Group"
+      ],
+      "locations": []
+    },
+    "82ce5a9ad909": {
+      "id": "82ce5a9ad909",
+      "importance": "Medium",
+      "summary": "The final phase of the residential regeneration of the Preston New Road site is being brought forward by one of the region’s most active developers. The post Rampant Breck to finish off Blackpool NS&I redevelopment appea",
+      "why_it_matters": "",
+      "themes": [
+        "Regional development"
+      ],
+      "companies": [
+        "Rampant Breck",
+        "Blackpool NS&I",
+        "Preston New Road",
+        "Place North West"
+      ],
+      "locations": []
+    },
+    "db3261f549dc": {
+      "id": "db3261f549dc",
+      "importance": "Medium",
+      "summary": "A forward-funding deal has been agreed that will see the rental specialist take on the final 64 homes at Acorn Meadows in Crewe, with construction to start in January. The post Placefirst makes Crewe debut to round off W",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Placefirst",
+        "Crewe",
+        "Watkin Jones",
+        "Acorn Meadows"
+      ],
+      "locations": []
+    },
+    "fdf118ca58e8": {
+      "id": "fdf118ca58e8",
+      "importance": "Medium",
+      "summary": "Plans for a food store on part of the former Hope’s Auction Mart site in Wigton were given the thumbs up, while Story Homes will have to wait for a verdict on its proposal for almost 100 properties in Dalston. The post C",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Cumberland",
+        "Aldi",
+        "Plans",
+        "Hope’s Auction Mart"
+      ],
+      "locations": []
+    },
+    "bc57bee38750": {
+      "id": "bc57bee38750",
+      "importance": "Medium",
+      "summary": "BestAgent copyright opt-out could come at a price",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "BestAgent"
+      ],
+      "locations": []
+    },
+    "82c978b71b33": {
+      "id": "82c978b71b33",
+      "importance": "Medium",
+      "summary": "The respected businessman founded the estate agency in 1979",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Tributes"
+      ],
+      "locations": []
+    },
+    "2d2be50063df": {
+      "id": "2d2be50063df",
+      "importance": "Medium",
+      "summary": "BestAgent faces fresh questions over listing accuracy after an estate agent uncovers historic properties reportedly advertised as available for sale",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "BestAgent"
+      ],
+      "locations": []
+    },
+    "1bc1ac1f5d57": {
+      "id": "1bc1ac1f5d57",
+      "importance": "Medium",
+      "summary": "Is it time to stop playing the conveyancing blame game and focus on making the existing system work better?",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Spotlight of Blame"
+      ],
+      "locations": []
+    },
+    "30dafa89446e": {
+      "id": "30dafa89446e",
+      "importance": "Medium",
+      "summary": "Councils cast doubt over government’s mansion tax timetable",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Mansion",
+        "Councils"
+      ],
+      "locations": []
+    },
+    "8b4c869daa4d": {
+      "id": "8b4c869daa4d",
+      "importance": "Medium",
+      "summary": "Two little brothers, a handful of chocolate coins and a sprinkling of Christmas magic are the ingredients behind a heartwarming festive advert from independent estate agency James Dean. Taking inspiration from the much-l",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Estate",
+        "Christmas",
+        "James Dean. Taking",
+        "British"
+      ],
+      "locations": []
+    },
+    "e35513798851": {
+      "id": "e35513798851",
+      "importance": "Medium",
+      "summary": "Choices, choices: Agency group strikes another acquisition deal",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Greater Choices",
+        "Choices",
+        "Agency"
+      ],
+      "locations": []
+    },
+    "4ce6dd1a8bf3": {
+      "id": "4ce6dd1a8bf3",
+      "importance": "Medium",
+      "summary": "Letting agents and landlords are being offered free training amid concerns over data security, registration requirements and industry preparedness",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Free",
+        "Letting"
+      ],
+      "locations": []
+    },
+    "dd89ec2a01f5": {
+      "id": "dd89ec2a01f5",
+      "importance": "Medium",
+      "summary": "Chris Webb argues that profitability and operational efficiency should take precedence over expansion for its own sake",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Estate",
+        "Webb",
+        "Chris Webb"
+      ],
+      "locations": []
+    },
+    "27929b288852": {
+      "id": "27929b288852",
+      "importance": "Medium",
+      "summary": "He was a well known figure in the industry and in his community",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Tributes"
+      ],
+      "locations": []
+    },
+    "beeb87e6c08d": {
+      "id": "beeb87e6c08d",
+      "importance": "Medium",
+      "summary": "Are local authorities equipped to deal with valuation disputes?",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Valuation",
+        "Mansion Tax. Are"
+      ],
+      "locations": []
+    },
+    "da47aac7e13d": {
+      "id": "da47aac7e13d",
+      "importance": "Medium",
+      "summary": "Propertymark wants safety information to be shared with potential buyers to allay fears about purchasing flats. Specifically it’s calling on the Welsh Government to make building safety information easier to access, set ",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Upfront",
+        "Propertymark. Propertymark",
+        "Specifically",
+        "Welsh Government"
+      ],
+      "locations": []
+    },
+    "8a7db3fe6d73": {
+      "id": "8a7db3fe6d73",
+      "importance": "Medium",
+      "summary": "It deters downsizers and upsizers",
+      "why_it_matters": "",
+      "themes": [
+        "Interest rates & mortgages"
+      ],
+      "companies": [
+        "Ex-Bank of England"
+      ],
+      "locations": []
+    },
+    "5eccea9ca2f8": {
+      "id": "5eccea9ca2f8",
+      "importance": "Medium",
+      "summary": "It's one aspect of the agency groups' eco-friendly strategy",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Agency",
+        "EVs. It's"
+      ],
+      "locations": []
+    },
+    "55cb8a399977": {
+      "id": "55cb8a399977",
+      "importance": "Medium",
+      "summary": "This is the latest e.surv House Price Index",
+      "why_it_matters": "",
+      "themes": [
+        "Interest rates & mortgages"
+      ],
+      "companies": [
+        "Homeowners",
+        "House Price Index"
+      ],
+      "locations": []
+    },
+    "76c09778904b": {
+      "id": "76c09778904b",
+      "importance": "Medium",
+      "summary": "Official statistics on adult safeguarding concerns that were raised and where enquiries took place during 2025 to 2026 in England.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Safeguarding",
+        "Official"
+      ],
+      "locations": []
+    },
+    "4f6394df668e": {
+      "id": "4f6394df668e",
+      "importance": "Medium",
+      "summary": "Number of guest nights, nights, and stays for short-term lets offered via online collaborative economy platforms from July 2023 to December 2025.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Short-term",
+        "Number"
+      ],
+      "locations": []
+    },
+    "8d82abb5a970": {
+      "id": "8d82abb5a970",
+      "importance": "Medium",
+      "summary": "Overview of our plans for the statistical development of rental prices statistics, including a timeline for development.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Private",
+        "Overview"
+      ],
+      "locations": []
+    },
+    "00ef6ff8fb03": {
+      "id": "00ef6ff8fb03",
+      "importance": "Medium",
+      "summary": "Data on house prices and annual earnings to calculate affordability ratios for national and subnational geographies in England and Wales on an annual basis.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Housing",
+        "England and Wales",
+        "Data"
+      ],
+      "locations": []
+    },
+    "d04dbed0d233": {
+      "id": "d04dbed0d233",
+      "importance": "Medium",
+      "summary": "Number of guest nights, nights, and stays for short-term lets offered via online collaborative economy platforms from July 2024 to June 2025.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Short-term",
+        "Number"
+      ],
+      "locations": []
+    },
+    "433423424fd0": {
+      "id": "433423424fd0",
+      "importance": "Medium",
+      "summary": "Overview of our plans for the statistical development of rental prices statistics, including a timeline for development.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Private",
+        "Overview"
+      ],
+      "locations": []
+    },
+    "4291d96a1b54": {
+      "id": "4291d96a1b54",
+      "importance": "Medium",
+      "summary": "Energy efficiency, carbon dioxide emissions and central heating main fuel type for new and existing homes by property type, tenure, and property age.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Energy",
+        "England and Wales"
+      ],
+      "locations": []
+    },
+    "d610e5bca60f": {
+      "id": "d610e5bca60f",
+      "importance": "Medium",
+      "summary": "A summary of private rented sector statistics from across the UK to assess their comparability and limitations, and improve statistical coherence.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Private"
+      ],
+      "locations": []
+    },
+    "c0d5d3942568": {
+      "id": "c0d5d3942568",
+      "importance": "Medium",
+      "summary": "Ratios of house prices to annual disposable household incomes, for countries of the UK, English regions, and local authorities in England and Wales.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Housing Purchase Affordability",
+        "Ratios",
+        "English",
+        "England and Wales"
+      ],
+      "locations": []
+    }
+  },
+  "meta": {
+    "rated": 0,
+    "unrated": 33,
+    "degraded": true,
+    "degraded_reason": "Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cho3v8U9ysreMUKJ4NMrm'}",
+    "model": null
+  }
+}
