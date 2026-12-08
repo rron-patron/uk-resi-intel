@@ -1,0 +1,724 @@
+{
+  "collected_at": "2026-12-08T19:53:04+00:00",
+  "date_london": "2026-12-08",
+  "counts": {
+    "seen_in_feeds": 80,
+    "new": 38,
+    "sources_live": 7,
+    "sources_total": 9
+  },
+  "source_health": [
+    {
+      "source": "bisnow_uk",
+      "name": "Bisnow UK",
+      "route": "feed",
+      "url": "https://www.bisnow.com/london/rss",
+      "found": 1,
+      "attempts": [
+        "feed https://www.bisnow.com/london/rss -> 1"
+      ]
+    },
+    {
+      "source": "inside_housing",
+      "name": "Inside Housing",
+      "route": "feed",
+      "url": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
+      "found": 8,
+      "attempts": [
+        "feed https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10 -> 8"
+      ]
+    },
+    {
+      "source": "property_week_resi",
+      "name": "Property Week — Residential",
+      "route": "failed",
+      "url": "https://www.propertyweek.com/residential",
+      "found": 0,
+      "attempts": [
+        "feed https://www.propertyweek.com/rss -> 0",
+        "feed https://www.propertyweek.com/residential/rss -> 0",
+        "feed https://www.propertyweek.com/feed -> 0",
+        "scrape https://www.propertyweek.com/residential -> 0"
+      ]
+    },
+    {
+      "source": "place_north_west",
+      "name": "Place North West",
+      "route": "feed",
+      "url": "https://www.placenorthwest.co.uk/feed/",
+      "found": 12,
+      "attempts": [
+        "feed https://www.placenorthwest.co.uk/feed/ -> 12"
+      ]
+    },
+    {
+      "source": "property_industry_eye",
+      "name": "Property Industry Eye",
+      "route": "feed",
+      "url": "https://propertyindustryeye.com/feed/",
+      "found": 20,
+      "attempts": [
+        "feed https://propertyindustryeye.com/feed/ -> 20"
+      ]
+    },
+    {
+      "source": "estate_agent_today",
+      "name": "Estate Agent Today",
+      "route": "feed",
+      "url": "https://www.estateagenttoday.co.uk/newsfeeds",
+      "found": 13,
+      "attempts": [
+        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 13"
+      ]
+    },
+    {
+      "source": "landlordzone",
+      "name": "LandlordZONE",
+      "route": "failed",
+      "url": "https://www.landlordzone.co.uk/news",
+      "found": 0,
+      "attempts": [
+        "feed https://www.landlordzone.co.uk/news/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/blog/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/rss.xml -> 0",
+        "scrape https://www.landlordzone.co.uk/news -> 0"
+      ]
+    },
+    {
+      "source": "hm_land_registry",
+      "name": "HM Land Registry — UK HPI",
+      "route": "feed",
+      "url": "https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest",
+      "found": 16,
+      "attempts": [
+        "feed https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest -> 16"
+      ]
+    },
+    {
+      "source": "ons_housing",
+      "name": "ONS — Housing & Prices",
+      "route": "scrape",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications",
+      "found": 10,
+      "attempts": [
+        "feed https://www.ons.gov.uk/peoplepopulationandcommunity/housing/rss -> 0",
+        "feed https://www.ons.gov.uk/economy/inflationandpriceindices/rss -> 0",
+        "scrape https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications -> 10"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "source_key": "bisnow_uk",
+      "source_name": "Bisnow UK",
+      "title": "Don't Build And They Will Come Is The New Mantra For Westfield",
+      "url": "https://bisnow.com/news/london/retail/don-t-build-and-they-will-come-is-the-new-mantra-for-westfield",
+      "published": "2026-12-08T17:52:35+00:00",
+      "excerpt": "Westfield is using artificial intelligence, shopper data and retail media to boost tenant sales and unlock growth across its shopping centres.",
+      "entities": [
+        "Don't Build And They",
+        "Will Come Is The",
+        "New Mantra For Westfield",
+        "Westfield"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:04+00:00",
+      "id": "ca90ecb61dc2"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Greater Manchester housing associations explore procuring energy service company to retrofit pooled communal-heating assets",
+      "url": "https://insidehousing.co.uk/home/greater-manchester-housing-associations-explore-procuring-energy-service-company-to-retrofit-pooled-communal-heating-assets-100031",
+      "published": "2026-12-08T13:30:00+00:00",
+      "excerpt": "A group of North West housing associations is exploring the feasibility of procuring an energy service company as part of a regional model for decarbonisation",
+      "entities": [
+        "Greater Manchester",
+        "North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:05+00:00",
+      "id": "50cb30d3da03"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Homes England launches developer search for 1,700-home regeneration project in Sheffield",
+      "url": "https://insidehousing.co.uk/home/homes-england-launches-developer-search-for-1700-home-regeneration-project-in-sheffield-100023",
+      "published": "2026-12-08T10:15:00+00:00",
+      "excerpt": "Homes England is looking for a developer to regenerate the Moorfoot Catalyst site in Sheffield, which has the potential to deliver around 1,700 homes",
+      "entities": [
+        "Homes England",
+        "Sheffield. Homes England",
+        "Moorfoot Catalyst",
+        "Sheffield"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:05+00:00",
+      "id": "17904383e3ea"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Tom Copley: ‘Very likely next funding opportunity for housing associations will be low-cost loans early next year’",
+      "url": "https://insidehousing.co.uk/home/tom-copley-very-likely-next-funding-opportunity-for-housing-associations-will-be-low-cost-loans-early-next-year-100024",
+      "published": "2026-12-08T09:30:00+00:00",
+      "excerpt": "The deputy mayor of London has told unsuccessful bidders for London’s affordable housing cash that they should keep an eye out for the low-cost loans programme",
+      "entities": [
+        "Tom Copley",
+        "Very",
+        "London",
+        "London’s"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:05+00:00",
+      "id": "2bc82e70d180"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "City Hall names 54 successful bidders to first £6bn wave of London SAHP cash",
+      "url": "https://insidehousing.co.uk/home/city-hall-names-54-successful-bidders-to-first-6bn-wave-of-london-sahp-cash-100025",
+      "published": "2026-12-08T19:32:35+00:00",
+      "excerpt": "The London mayor allocated £5.96bn to 54 providers in the first wave of funding under the Social and Affordable Homes Programme, with two-thirds going to councils",
+      "entities": [
+        "City Hall",
+        "London SAHP",
+        "The London",
+        "Social and Affordable Homes Programme"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:05+00:00",
+      "id": "b1771019c19b"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Bloor cracks on with 325-home Sandbach scheme",
+      "url": "https://placenorthwest.co.uk/bloor-cracks-on-with-325-home-sandbach-scheme",
+      "published": "2026-12-08T14:54:46+00:00",
+      "excerpt": "Cheshire East Council’s rejection of proposals for hundreds of homes on 47 acres off The Hill was overturned in July, paving the way for the housebuilder to flesh out its plans. The post Bloor cracks on with 325-home Sandbach scheme appeared first on Place North West .",
+      "entities": [
+        "Bloor",
+        "Sandbach",
+        "Cheshire East Council’s",
+        "The Hill",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:13+00:00",
+      "id": "ec3b38b604b6"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Peel strikes deal with Motorpoint at Stockport Retail Park",
+      "url": "https://placenorthwest.co.uk/peel-strikes-deal-with-motorpoint-at-stockport-retail-park",
+      "published": "2026-12-08T14:54:03+00:00",
+      "excerpt": "The landlord has taken ownership of a former National Grid gasholder site and has lodged plans for the dealership's 23rd outlet. The post Peel strikes deal with Motorpoint at Stockport Retail Park appeared first on Place North West .",
+      "entities": [
+        "Peel",
+        "Motorpoint",
+        "Stockport Retail Park. The",
+        "National Grid",
+        "Stockport Retail Park",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:13+00:00",
+      "id": "d3f8890121fd"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "LCR gets £105m govt loan for GM-style housing fund",
+      "url": "https://placenorthwest.co.uk/lcr-gets-105m-govt-loan-for-gm-style-housing-fund",
+      "published": "2026-12-08T14:12:59+00:00",
+      "excerpt": "The investment comes from the government’s £1.5bn Housing Accelerator Fund and is intended to help Liverpool City Region hit its target of delivering 63,000 homes over the next two decades. The post LCR gets £105m govt loan for GM-style housing fund appeared first on Place North West .",
+      "entities": [
+        "GM-style",
+        "Housing Accelerator Fund",
+        "Liverpool City Region",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:13+00:00",
+      "id": "6532d15731a1"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Domis completes £80m Salford block",
+      "url": "https://placenorthwest.co.uk/domis-completes-80m-salford-block",
+      "published": "2026-12-08T11:29:47+00:00",
+      "excerpt": "Reaching 26 storeys at its tallest point, the project delivered with long-standing joint venture partner Salboy brings 250 homes to Trinity Way. The post Domis completes £80m Salford block appeared first on Place North West .",
+      "entities": [
+        "Domis",
+        "Salford",
+        "Reaching",
+        "Salboy",
+        "Trinity Way. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:13+00:00",
+      "id": "41004ff6a63b"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Breck puts in for 50 Macclesfield homes",
+      "url": "https://placenorthwest.co.uk/breck-puts-in-for-50-macclesfield-homes",
+      "published": "2026-12-08T09:33:57+00:00",
+      "excerpt": "The housebuilder is plotting affordable homes next to a site being advanced by Jones Homes and Redrow off Chelford Road. The post Breck puts in for 50 Macclesfield homes appeared first on Place North West .",
+      "entities": [
+        "Breck",
+        "Macclesfield",
+        "Jones Homes and Redrow",
+        "Chelford Road. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:13+00:00",
+      "id": "31acba2902a5"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Manchester to dispose of four sites for specialist homes",
+      "url": "https://placenorthwest.co.uk/manchester-to-dispose-of-four-sites-for-specialist-homes",
+      "published": "2026-12-08T08:48:00+00:00",
+      "excerpt": "Southway-Wythenshawe Homes and Great Places Housing Group are to develop a combined 110 units across three council-owned plots in Longsight and another in Ardwick. The post Manchester to dispose of four sites for specialist homes appeared first on Place North West .",
+      "entities": [
+        "Manchester",
+        "Southway-Wythenshawe Homes and Great Places Housing",
+        "Group",
+        "Longsight",
+        "Ardwick. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:13+00:00",
+      "id": "01f062e0cace"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Uni of Liverpool to buy The Spine",
+      "url": "https://placenorthwest.co.uk/uni-of-liverpool-to-buy-the-spine",
+      "published": "2026-12-08T08:22:32+00:00",
+      "excerpt": "Interest from the university presents the city council with a ‘unique opportunity’ to sell the 155,000 sq ft Paddington Village office at best value in a challenging investment climate, according to the local authority. The post Uni of Liverpool to buy The Spine appeared first on Place North West .",
+      "entities": [
+        "Uni of Liverpool",
+        "The Spine. Interest",
+        "Paddington Village",
+        "The Spine",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:13+00:00",
+      "id": "b957526d8fe1"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "‘I’m coming for you’: Defiant Charlie Lamdin refuses to apologise to estate agents",
+      "url": "https://propertyindustryeye.com/im-coming-for-you-defiant-charlie-lamdin-refuses-to-apologise-to-estate-agents",
+      "published": "2026-12-08T05:00:29+00:00",
+      "excerpt": "In an interview with Russell Quirk, Charlie Lamdin refuses to apologise to estate agents, admits responsibility for BestAgent listing errors and issues a stark warning to dishonest agents",
+      "entities": [
+        "Defiant Charlie Lamdin",
+        "Russell Quirk",
+        "Charlie Lamdin",
+        "BestAgent"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:14+00:00",
+      "id": "81e0b821a7ea"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Government backs down over landlord database but legal threat remains",
+      "url": "https://propertyindustryeye.com/government-backs-down-over-landlord-database-but-legal-threat-remains",
+      "published": "2026-12-08T02:40:31+00:00",
+      "excerpt": "Ministers agree to keep landlords’ personal details out of the public domain, but the NRLA is demanding a halt to the database rollout",
+      "entities": [
+        "Ministers",
+        "NRLA"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:14+00:00",
+      "id": "900f3bd15065"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Estate agent bills BestAgent for using his property images",
+      "url": "https://propertyindustryeye.com/estate-agent-bills-bestagent-for-using-his-property-images",
+      "published": "2026-12-08T01:22:04+00:00",
+      "excerpt": "Estate agent turns tables on BestAgent – and sends Charlie Lamdin an invoice",
+      "entities": [
+        "Estate",
+        "BestAgent",
+        "Charlie Lamdin"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:14+00:00",
+      "id": "bf5cffa3b278"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Housing market faces prolonged stalemate as further interest rate hike looms",
+      "url": "https://propertyindustryeye.com/housing-market-faces-prolonged-stalemate-as-further-interest-rate-hike-looms",
+      "published": "2026-12-08T01:02:20+00:00",
+      "excerpt": "Estate agents warn of a slow start to 2027 as rising mortgage costs squeeze buyers’ budgets and Lloyds predicts another interest rate rise",
+      "entities": [
+        "Housing",
+        "Estate",
+        "Lloyds"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:14+00:00",
+      "id": "ae40b0f8dfdc"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Leasehold reform: Pressure mounts to regulate managing agents",
+      "url": "https://propertyindustryeye.com/leasehold-reform-pressure-mounts-to-regulate-managing-agents",
+      "published": "2026-12-08T00:20:23+00:00",
+      "excerpt": "Leaseholders demand mandatory licensing, tougher sanctions and greater service charge transparency as pressure mounts for statutory regulation of managing agents",
+      "entities": [
+        "Leasehold",
+        "Pressure",
+        "Leaseholders"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:14+00:00",
+      "id": "33f8b348cbe6"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Comings & Goings",
+      "url": "https://propertyindustryeye.com/comings-goings-492",
+      "published": "2026-12-08T00:10:44+00:00",
+      "excerpt": "Estate agency appointments: Savills, Strutt & Parker and Fine & Country",
+      "entities": [
+        "Comings",
+        "Goings. Estate",
+        "Savills",
+        "Strutt",
+        "Parker and Fine",
+        "Country"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:14+00:00",
+      "id": "922961bcbe23"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "The gift that keeps on giving: Estate agency marks milestone with Christmas video",
+      "url": "https://propertyindustryeye.com/the-gift-that-keeps-on-giving-estate-agency-marks-milestone-with-christmas-video",
+      "published": "2026-12-08T00:08:25+00:00",
+      "excerpt": "Palmer & Partners celebrates seven years of charitable giving, with its 500 Club donating more than £85,000 to local causes across Essex and Suffolk",
+      "entities": [
+        "Estate",
+        "Christmas",
+        "Palmer",
+        "Partners",
+        "Club",
+        "Essex and Suffolk"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:14+00:00",
+      "id": "cbc039519d48"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Prime London house prices fall as sellers slash asking prices and rents climb",
+      "url": "https://propertyindustryeye.com/prime-london-house-prices-fall-as-sellers-slash-asking-prices-and-rents-climb",
+      "published": "2026-12-08T00:06:39+00:00",
+      "excerpt": "Prime London sellers cut prices as rental market squeeze intensifies",
+      "entities": [
+        "Prime London"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:14+00:00",
+      "id": "c791953b518b"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Fine & Country Christmas concert raises £21,000 for homelessness charities",
+      "url": "https://propertyindustryeye.com/fine-country-christmas-concert-raises-21000-for-homelessness-charities",
+      "published": "2026-12-08T00:05:02+00:00",
+      "excerpt": "Estate agents help raise much-needed funds for homelessness charities",
+      "entities": [
+        "Fine",
+        "Country Christmas",
+        "Estate"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:14+00:00",
+      "id": "f19f48cd41c1"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "New landlord compliance app launches ahead of rental property register",
+      "url": "https://propertyindustryeye.com/new-landlord-compliance-app-launches-ahead-of-rental-property-register",
+      "published": "2026-12-08T00:04:41+00:00",
+      "excerpt": "Landlord Checkmate launches ahead of the new landlord register in England, offering certificate storage, compliance tracking and expiry reminders",
+      "entities": [
+        "Landlord Checkmate"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:14+00:00",
+      "id": "c2ffba0ed945"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "LSL spends £324,000 buying back its own shares",
+      "url": "https://propertyindustryeye.com/lsl-spends-324000-buying-back-its-own-shares",
+      "published": "2026-12-08T00:02:20+00:00",
+      "excerpt": "The property services group has repurchased a further 130,000 shares as its buyback programme continues",
+      "entities": [],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:14+00:00",
+      "id": "b1046af7bddc"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Top agency names latest recruit from rival firm",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/top-agency-names-another-recruit-from-rival-firm",
+      "published": "2026-12-08T00:08:00+00:00",
+      "excerpt": "He's joining the innovative new broker service run by Strutt & Parker",
+      "entities": [
+        "He's",
+        "Strutt",
+        "Parker"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:15+00:00",
+      "id": "31f273a0b247"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Transactions slowed by three month wait for searches",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/transactions-slowed-by-three-month-wait-for-searches",
+      "published": "2026-12-08T00:07:00+00:00",
+      "excerpt": "The best and worst named and shamed",
+      "entities": [
+        "Transactions"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:15+00:00",
+      "id": "56506afec507"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Agency scores with impressive deals for 19 professional footballers",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agency-scores-with-impressive-deals-for-19-professional-footballers",
+      "published": "2026-12-08T00:06:00+00:00",
+      "excerpt": "Now the agency is looking to London to help with relocations",
+      "entities": [
+        "Agency",
+        "London"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:15+00:00",
+      "id": "fd9337b0c35b"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "New agency associate is also renovation expert",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/new-agency-associate-is-also-renovation-expert",
+      "published": "2026-12-08T00:05:00+00:00",
+      "excerpt": "She's renovated a Georgian farmhouse and is working on a barn conversion",
+      "entities": [
+        "She's",
+        "Georgian"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:15+00:00",
+      "id": "6167dd776cb2"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Seasoned agent takes charge of “London’s golden postcodes”",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/seasoned-agent-takes-charge-of-londons-golden-postcodes",
+      "published": "2026-12-08T00:03:00+00:00",
+      "excerpt": "He boasts 30 years of agency experience",
+      "entities": [
+        "Seasoned",
+        "London’s"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:15+00:00",
+      "id": "eb976911b687"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Agents warned – no market upturn despite price rise",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agents-warn-theres-still-no-housing-market-recovery-in-sight",
+      "published": "2026-12-08T00:01:00+00:00",
+      "excerpt": "This is despite one optimistic house price index",
+      "entities": [
+        "Agents"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:15+00:00",
+      "id": "5e699918967a"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "House prices show first monthly rise since June – Lloyds Bank",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/house-prices-show-first-monthly-rise-since-june-lloyds-bank",
+      "published": "2026-12-07T07:07:24+00:00",
+      "excerpt": "It's the first monthly rise for six months",
+      "entities": [
+        "House",
+        "Lloyds Bank. It's"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-08T19:53:15+00:00",
+      "id": "5afc8e0ac3e1"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "West Midlands Fire and Rescue Authority: Best Value Inspection Report",
+      "url": "https://gov.uk/government/publications/west-midlands-fire-and-rescue-authority-best-value-inspection-report",
+      "published": "2026-12-08T16:09:59+00:00",
+      "excerpt": "The Best Value Inspection report of West Midlands Fire and Rescue Authority.",
+      "entities": [
+        "West Midlands Fire and Rescue",
+        "Authority",
+        "Best Value Inspection Report",
+        "The Best Value Inspection"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-08T19:53:21+00:00",
+      "id": "019da9c426a6"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Weekly road fuel prices",
+      "url": "https://gov.uk/government/statistics/weekly-road-fuel-prices",
+      "published": "2026-12-08T09:30:08+00:00",
+      "excerpt": "…Road fuel price statistics providing average UK retail 'pump' prices on a weekly basis.…",
+      "entities": [
+        "Weekly",
+        "Road"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-08T19:53:21+00:00",
+      "id": "b5b3d26ac742"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "What works to support disabled people, people with health conditions and neurodivergent people into employment",
+      "url": "https://gov.uk/government/publications/what-works-to-support-disabled-people-people-with-health-conditions-and-neurodivergent-people-into-employment",
+      "published": "2026-12-08T09:30:07+00:00",
+      "excerpt": "This report provides insights for local government on what works to support people with health conditions and disabled people into work.",
+      "entities": [
+        "What"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-08T19:53:21+00:00",
+      "id": "461ed0ac597f"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Affordable housing supply in England: 2025 to 2026",
+      "url": "https://gov.uk/government/statistics/affordable-housing-supply-in-england-2025-to-2026",
+      "published": "2026-12-08T09:30:06+00:00",
+      "excerpt": "Statistics on gross additional affordable housing supply in England.",
+      "entities": [
+        "Affordable",
+        "Statistics"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-08T19:53:21+00:00",
+      "id": "7fdbbab1fb1b"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Rail Trends 2026",
+      "url": "https://gov.uk/government/statistics/rail-trends-2026",
+      "published": "2026-12-08T09:30:03+00:00",
+      "excerpt": "This annual publication contains a summary of the statistical releases on rail in Great Britain, mainly for the financial year ending 31 March 2026.",
+      "entities": [
+        "Rail Trends",
+        "Great Britain"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-08T19:53:21+00:00",
+      "id": "590a5d2185be"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Student-level equalities analysis for A Level and VTQs - 2026",
+      "url": "https://gov.uk/government/publications/student-level-equalities-analysis-for-a-level-and-vtqs-2026",
+      "published": "2026-12-08T09:30:00+00:00",
+      "excerpt": "A summary of the analysis of how attainment gaps for students with different characteristics and socio-economic status vary over time.",
+      "entities": [
+        "Student-level",
+        "Level and VTQs"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-08T19:53:21+00:00",
+      "id": "eeb2b3a742b2"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Oral health survey of care home residents aged 65 years and older",
+      "url": "https://gov.uk/government/statistics/oral-health-survey-of-care-home-residents-aged-65-years-and-older",
+      "published": "2026-12-08T09:30:00+00:00",
+      "excerpt": "Results of the first oral health survey of adults aged 65 years and older living in care homes in England, 2024 to 2025.",
+      "entities": [
+        "Oral",
+        "Results"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-08T19:53:21+00:00",
+      "id": "674f27230bd7"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Research at DVLA",
+      "url": "https://gov.uk/government/organisations/driver-and-vehicle-licensing-agency/about/research",
+      "published": "2026-12-08T08:11:10+00:00",
+      "excerpt": "Research carried out by the Driver and Vehicle Licensing Agency (DVLA).",
+      "entities": [
+        "Research",
+        "DVLA. Research",
+        "Driver and Vehicle Licensing Agency",
+        "DVLA"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-08T19:53:21+00:00",
+      "id": "bbde5fe194d3"
+    }
+  ]
+}
