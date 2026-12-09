@@ -1,0 +1,760 @@
+{
+  "collected_at": "2026-12-09T22:54:43+00:00",
+  "date_london": "2026-12-09",
+  "counts": {
+    "seen_in_feeds": 87,
+    "new": 41,
+    "sources_live": 7,
+    "sources_total": 9
+  },
+  "source_health": [
+    {
+      "source": "bisnow_uk",
+      "name": "Bisnow UK",
+      "route": "feed",
+      "url": "https://www.bisnow.com/london/rss",
+      "found": 3,
+      "attempts": [
+        "feed https://www.bisnow.com/london/rss -> 3"
+      ]
+    },
+    {
+      "source": "inside_housing",
+      "name": "Inside Housing",
+      "route": "feed",
+      "url": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
+      "found": 10,
+      "attempts": [
+        "feed https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10 -> 10"
+      ]
+    },
+    {
+      "source": "property_week_resi",
+      "name": "Property Week — Residential",
+      "route": "failed",
+      "url": "https://www.propertyweek.com/residential",
+      "found": 0,
+      "attempts": [
+        "feed https://www.propertyweek.com/rss -> 0",
+        "feed https://www.propertyweek.com/residential/rss -> 0",
+        "feed https://www.propertyweek.com/feed -> 0",
+        "scrape https://www.propertyweek.com/residential -> 0"
+      ]
+    },
+    {
+      "source": "place_north_west",
+      "name": "Place North West",
+      "route": "feed",
+      "url": "https://www.placenorthwest.co.uk/feed/",
+      "found": 12,
+      "attempts": [
+        "feed https://www.placenorthwest.co.uk/feed/ -> 12"
+      ]
+    },
+    {
+      "source": "property_industry_eye",
+      "name": "Property Industry Eye",
+      "route": "feed",
+      "url": "https://propertyindustryeye.com/feed/",
+      "found": 20,
+      "attempts": [
+        "feed https://propertyindustryeye.com/feed/ -> 20"
+      ]
+    },
+    {
+      "source": "estate_agent_today",
+      "name": "Estate Agent Today",
+      "route": "feed",
+      "url": "https://www.estateagenttoday.co.uk/newsfeeds",
+      "found": 12,
+      "attempts": [
+        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 12"
+      ]
+    },
+    {
+      "source": "landlordzone",
+      "name": "LandlordZONE",
+      "route": "failed",
+      "url": "https://www.landlordzone.co.uk/news",
+      "found": 0,
+      "attempts": [
+        "feed https://www.landlordzone.co.uk/news/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/blog/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/rss.xml -> 0",
+        "scrape https://www.landlordzone.co.uk/news -> 0"
+      ]
+    },
+    {
+      "source": "hm_land_registry",
+      "name": "HM Land Registry — UK HPI",
+      "route": "feed",
+      "url": "https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest",
+      "found": 20,
+      "attempts": [
+        "feed https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest -> 20"
+      ]
+    },
+    {
+      "source": "ons_housing",
+      "name": "ONS — Housing & Prices",
+      "route": "scrape",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications",
+      "found": 10,
+      "attempts": [
+        "feed https://www.ons.gov.uk/peoplepopulationandcommunity/housing/rss -> 0",
+        "feed https://www.ons.gov.uk/economy/inflationandpriceindices/rss -> 0",
+        "scrape https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications -> 10"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "source_key": "bisnow_uk",
+      "source_name": "Bisnow UK",
+      "title": "Cerberus Makes £400M Push Into Niche UK Resi Sector",
+      "url": "https://bisnow.com/news/london/capital-markets/cerberus-makes-pound400m-push-into-niche-uk-resi-sector",
+      "published": "2026-12-09T18:50:37+00:00",
+      "excerpt": "Cerberus is backing Serenity Parks to build a UK residential park portfolio, including four parks with around 1,500 homes.",
+      "entities": [
+        "Cerberus Makes",
+        "Push Into Niche UK",
+        "Resi Sector. Cerberus",
+        "Serenity Parks"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:43+00:00",
+      "id": "399f70c78fa7"
+    },
+    {
+      "source_key": "bisnow_uk",
+      "source_name": "Bisnow UK",
+      "title": "New Wave Of London Office Conversions Builds",
+      "url": "https://bisnow.com/news/london/construction-development/london-s-office-conversion-push-picks-up-speed-as-developers-switch-use",
+      "published": "2026-12-08T21:56:58+00:00",
+      "excerpt": "Albany House is set to become a 250-bed hotel as developers convert London offices into hotels and student accommodation.",
+      "entities": [
+        "New Wave Of London",
+        "Office Conversions Builds. Albany",
+        "House",
+        "London"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:43+00:00",
+      "id": "cefdc98dbf96"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Slip in planning decision-making in Scotland could impact SME builders, says trade body",
+      "url": "https://insidehousing.co.uk/home/slip-in-planning-decision-making-in-scotland-could-impact-sme-builders-says-trade-body-100057",
+      "published": "2026-12-09T16:30:00+00:00",
+      "excerpt": "A trade body raised concerns after the latest figures showed the average Scottish council took a year to make a decision on applications for housing schemes",
+      "entities": [
+        "Slip",
+        "Scottish"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:44+00:00",
+      "id": "684cc1c419a3"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Southern landlord secures £50m backing from major bank",
+      "url": "https://insidehousing.co.uk/home/southern-landlord-secures-50m-backing-from-major-bank-100063",
+      "published": "2026-12-09T15:30:00+00:00",
+      "excerpt": "The Co-operative Bank has invested £50m into Vivid, a housing association in the South of England",
+      "entities": [
+        "Southern",
+        "The Co-operative Bank",
+        "Vivid",
+        "South of England"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:44+00:00",
+      "id": "8e729670b199"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Rayner insists government is ‘turning the tide’ on delivery as annual starts and completions rise",
+      "url": "https://insidehousing.co.uk/home/rayner-insists-government-is-turning-the-tide-on-delivery-as-annual-starts-and-completions-rise-100055",
+      "published": "2026-12-09T10:45:00+00:00",
+      "excerpt": "The latest annual government figures have shown an increase in starts and new home completions for the 2025-26 financial year",
+      "entities": [
+        "Rayner"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:44+00:00",
+      "id": "1e966f310a01"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Homes England allocates £386m to providers under continuous market engagement in first months of SAHP",
+      "url": "https://insidehousing.co.uk/home/homes-england-allocates-386m-to-providers-under-continuous-market-engagement-in-first-months-of-sahp-100050",
+      "published": "2026-12-09T13:17:37+00:00",
+      "excerpt": "Homes England allocated £386m to housing associations and for-profit providers under continuous market engagement in the first months of its grant programme",
+      "entities": [
+        "Homes England",
+        "SAHP. Homes England"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:44+00:00",
+      "id": "e2fc21716449"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Galliard boss refuses to apologise to residents of evacuated blocks as MPs press for clear verdict on safety",
+      "url": "https://insidehousing.co.uk/home/galliard-boss-refuses-to-apologise-to-residents-of-evacuated-blocks-as-mps-press-for-clear-verdict-on-safety-100048",
+      "published": "2026-12-09T11:13:39+00:00",
+      "excerpt": "Galliard’s chief executive has declined to offer an apology to residents of an unsafe block for how the house builder handled the aftermath of their evacuation",
+      "entities": [
+        "Galliard",
+        "Galliard’s"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:44+00:00",
+      "id": "1fb65cfc420b"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Controversial Ryebank Fields resi gets date with planning destiny",
+      "url": "https://placenorthwest.co.uk/controversial-ryebank-fields-resi-gets-date-with-planning-destiny",
+      "published": "2026-12-09T19:50:14+00:00",
+      "excerpt": "Plans for 120 homes that have divided opinion on the Manchester/Trafford border go to committee next week with a recommendation to approve. The post Controversial Ryebank Fields resi gets date with planning destiny appeared first on Place North West .",
+      "entities": [
+        "Controversial Ryebank Fields",
+        "Plans",
+        "Manchester",
+        "Trafford",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:51+00:00",
+      "id": "d4d6119a2602"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Relentless hopeful of early Christmas present as Stocktons towers head back to committee",
+      "url": "https://placenorthwest.co.uk/relentless-hopeful-of-early-christmas-present-as-stocktons-towers-head-back-to-committee",
+      "published": "2026-12-09T16:24:12+00:00",
+      "excerpt": "Gary Neville’s development company is banking on a reduction in height and the inclusion of affordable homes being enough to sway Manchester City Council’s planning committee to approve plans for the Great Ancoats Street scheme at its last meeting of 2026. The post Relentless hopeful of early Christmas present as Stocktons towers head back to committee appeared first on Place North West .",
+      "entities": [
+        "Relentless",
+        "Christmas",
+        "Stocktons",
+        "Gary Neville’s",
+        "Manchester City Council’s",
+        "Great Ancoats Street",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:51+00:00",
+      "id": "5d7a5c1801ef"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Welsh Govt presses pause on Net World Sports’ 1.4m sq ft masterplan",
+      "url": "https://placenorthwest.co.uk/welsh-govt-presses-pause-on-net-world-sports-1-4m-sq-ft-masterplan",
+      "published": "2026-12-09T11:55:30+00:00",
+      "excerpt": "Ministers are considering a request to call in the sporting good retailer's application, which was first brought to Wrexham County Council for consideration in 2023. The post Welsh Govt presses pause on Net World Sports’ 1.4m sq ft masterplan appeared first on Place North West .",
+      "entities": [
+        "Welsh Govt",
+        "Net World Sports",
+        "Ministers",
+        "Wrexham County Council",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:51+00:00",
+      "id": "0737d202c938"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Nicholson takes on £50m grade two-listed Wigan mill conversion",
+      "url": "https://placenorthwest.co.uk/nicholson-takes-on-grade-two-listed-wigan-mill",
+      "published": "2026-12-09T11:33:51+00:00",
+      "excerpt": "The Liverpool-based developer plans to transform the derelict 19th century Pagefield Mill into apartments and construct residential blocks on part of the surrounding eight-acre site. The post Nicholson takes on £50m grade two-listed Wigan mill conversion appeared first on Place North West .",
+      "entities": [
+        "Nicholson",
+        "Wigan",
+        "The Liverpool-based",
+        "Pagefield Mill",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:51+00:00",
+      "id": "a416ba5f7579"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Tameside ramps up Ashton site disposal plan",
+      "url": "https://placenorthwest.co.uk/tameside-ramps-up-ashton-site-disposal-plan",
+      "published": "2026-12-09T11:30:09+00:00",
+      "excerpt": "A proposal to sell off three council-owned surface car parks to support the delivery of 100 affordable homes heads next week’s executive cabinet agenda, with longer term plans for St Petersfield also to be set in motion. The post Tameside ramps up Ashton site disposal plan appeared first on Place North West .",
+      "entities": [
+        "Tameside",
+        "Ashton",
+        "St Petersfield",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:51+00:00",
+      "id": "08df773dc03e"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Stockport to approve two housing schemes and reject another",
+      "url": "https://placenorthwest.co.uk/stockport-to-approve-two-housing-schemes-and-reject-another",
+      "published": "2026-12-09T10:59:16+00:00",
+      "excerpt": "Miller Homes is unlikely to subscribe to Meat Loaf's famous \"two out of three ain’t bad refrain\" after the housebuilder’s plans for 130 homes in Woodford were given a recommendation for rejection, while proposals for another 332 properties across two schemes from rival developers are set for the green light. The post Stockport to approve two housing schemes and reject another appeared first on…",
+      "entities": [
+        "Stockport",
+        "Miller Homes",
+        "Meat Loaf's",
+        "Woodford",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:51+00:00",
+      "id": "6c68428ad63a"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Applethwaite stymied by Chorley otter concerns",
+      "url": "https://placenorthwest.co.uk/otter-concerns-stymie-applethwaite-in-chorley",
+      "published": "2026-12-09T10:45:09+00:00",
+      "excerpt": "With the housebuilder already appealing on grounds of non-determination, committee members voted as one in line with officer recommendation to reject its bid for 78 homes in Mawdesley. The post Applethwaite stymied by Chorley otter concerns appeared first on Place North West .",
+      "entities": [
+        "Applethwaite",
+        "Chorley",
+        "With",
+        "Mawdesley. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:51+00:00",
+      "id": "933ed9764d42"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "‘Stop contributing to the crisis’: BestAgent founder urged to rethink strategy",
+      "url": "https://propertyindustryeye.com/stop-contributing-to-the-crisis-bestagent-founder-urged-to-rethink-strategy",
+      "published": "2026-12-09T00:26:20+00:00",
+      "excerpt": "BestAgent warned that antagonising estate agents makes little commercial sense",
+      "entities": [
+        "Stop",
+        "BestAgent"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "2c2dddc9ca30"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Yopa edges closer to profitability as annual losses fall",
+      "url": "https://propertyindustryeye.com/yopa-cuts-losses-by-39-but-remains-in-the-red",
+      "published": "2026-12-09T00:24:14+00:00",
+      "excerpt": "Yopa closes in on profitability as gross profit jumps 26%",
+      "entities": [
+        "Yopa"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "9408401e6b8a"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Estate agency group completes double deal as acquisition tally hits 20",
+      "url": "https://propertyindustryeye.com/estate-agency-group-completes-double-deal-as-acquisition-tally-hits-20",
+      "published": "2026-12-09T00:22:27+00:00",
+      "excerpt": "Agency group adds 600 rental properties through two acquisitions, taking its total number of deals to 20 in seven years",
+      "entities": [
+        "Estate",
+        "Agency"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "088bc2090b2c"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Law Society faces calls to rethink conveyancing reforms over outdated processes",
+      "url": "https://propertyindustryeye.com/law-society-urged-to-rethink-conveyancing-reforms-amid-warning-over-outdated-processes",
+      "published": "2026-12-09T00:20:49+00:00",
+      "excerpt": "Law Society warned against digitising outdated conveyancing processes",
+      "entities": [
+        "Law Society"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "3e333420d059"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "MPs urged to challenge government over gaps in commonhold reform",
+      "url": "https://propertyindustryeye.com/mps-urged-to-challenge-government-over-gaps-in-commonhold-reform",
+      "published": "2026-12-09T00:18:37+00:00",
+      "excerpt": "Conveyancers urge MPs to challenge ministers over commonhold reform, warning of uncertainty for homeowners, developers and mortgage lenders.",
+      "entities": [
+        "Conveyancers"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "8c7a0f32dd1b"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Rightmove’s Boxing Day bounce: Record price cuts or a sign of market weakness?",
+      "url": "https://propertyindustryeye.com/rightmoves-boxing-day-bounce-record-price-cuts-or-a-sign-of-market-weakness",
+      "published": "2026-12-09T00:16:10+00:00",
+      "excerpt": "Rightmove predicts potentially record Boxing Day price reductions as vendors face weaker buyer demand and increased competition",
+      "entities": [
+        "Rightmove’s Boxing Day",
+        "Record",
+        "Rightmove",
+        "Boxing Day"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "3c4486aad2ed"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Father-and-son estate agency team expands with double acquisition",
+      "url": "https://propertyindustryeye.com/father-and-son-estate-agency-team-expands-with-double-acquisition",
+      "published": "2026-12-09T00:10:07+00:00",
+      "excerpt": "Father-and-son duo acquires two estate agency businesses",
+      "entities": [
+        "Father-and-son"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "0a72c8310fcb"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "If a swallow doesn’t make a summer… what does a flock of 20 represent?",
+      "url": "https://propertyindustryeye.com/if-a-swallow-doesnt-make-a-summer-what-does-a-flock-of-20-represent",
+      "published": "2026-12-09T00:08:36+00:00",
+      "excerpt": "Trevor Abrahmsohn challenges the doom-laden housing market narrative, citing almost £160m in prime north London property deals over six months",
+      "entities": [
+        "Trevor Abrahmsohn",
+        "London"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "fbb51bcef5b4"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "First-time buyers turn to low-deposit mortgages despite soaring borrowing costs",
+      "url": "https://propertyindustryeye.com/first-time-buyers-turn-to-low-deposit-mortgages-despite-soaring-borrowing-costs",
+      "published": "2026-12-09T00:06:06+00:00",
+      "excerpt": "First-time buyers increasingly reliant on smaller deposits as mortgage costs climb",
+      "entities": [
+        "First-time"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "940d7850d857"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "New AI conference targets independent estate agency owners",
+      "url": "https://propertyindustryeye.com/new-ai-conference-targets-independent-estate-agency-owners",
+      "published": "2026-12-09T00:04:38+00:00",
+      "excerpt": "The Exchange, a new conference focusing on practical AI applications for independent estate agents, will take place in April 2027",
+      "entities": [
+        "New AI",
+        "The Exchange"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "8424ca046e1c"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Agency group announces 20th acquisition in seven years",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agency-group-announces-20th-acquisition-in-seven-years",
+      "published": "2026-12-09T00:06:00+00:00",
+      "excerpt": "This is a double acquisition announced today",
+      "entities": [
+        "Agency"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "d560ba2a69c7"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Father and son team take over after long-standing owner retires",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/father-and-son-team-take-over-after-long-standing-owner-retires",
+      "published": "2026-12-09T00:05:00+00:00",
+      "excerpt": "The pair have expanded their portfolio to three offices",
+      "entities": [
+        "Father"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "3ab8aa1a56b8"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "London price performance lag badly behind rest of UK",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/london-price-performance-lag-badly-behind-rest-of-uk",
+      "published": "2026-12-09T00:04:00+00:00",
+      "excerpt": "This is according to Lloyds Bank",
+      "entities": [
+        "London",
+        "UK. This",
+        "Lloyds Bank"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "9ec0d6c29723"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Record asking price reductions on Boxing Day, predicts Rightmove",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/record-asking-price-reductions-on-boxing-day-predicts-rightmove",
+      "published": "2026-12-09T00:03:00+00:00",
+      "excerpt": "Over a third of homes listed on Rightmove have already reduced prices",
+      "entities": [
+        "Record",
+        "Boxing Day",
+        "Rightmove. Over",
+        "Rightmove"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "d875a76bb1d0"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Mortgage shift as first time buyers seek low-deposit options",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/mortgage-shift-as-first-time-buyers-seek-low-deposit-options",
+      "published": "2026-12-09T00:02:00+00:00",
+      "excerpt": "The data comes from respected service Moneyfactscompare",
+      "entities": [
+        "Mortgage",
+        "Moneyfactscompare"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "8c5e391205ff"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "AI conference for independent estate agents next spring",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/ai-conference-for-independent-estate-agents-next-spring",
+      "published": "2026-12-09T00:00:00+00:00",
+      "excerpt": "The event is in Leicester in April",
+      "entities": [
+        "Leicester"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-09T22:54:52+00:00",
+      "id": "9c81320c6e6a"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Estimate of Data Centre Capacity: Great Britain 2024",
+      "url": "https://gov.uk/government/publications/estimate-of-data-centre-capacity-great-britain-2024",
+      "published": "2026-12-09T11:34:22+00:00",
+      "excerpt": "Estimates of data centre capacity by region, measured in megawatts",
+      "entities": [
+        "Estimate of Data Centre Capacity",
+        "Great Britain",
+        "Estimates"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-09T22:54:59+00:00",
+      "id": "6c345455eb7d"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Economic security: behavioural evidence stocktake",
+      "url": "https://gov.uk/government/publications/economic-security-behavioural-evidence-stocktake",
+      "published": "2026-12-09T10:14:59+00:00",
+      "excerpt": "Research into how UK businesses view economic security risks such as supply chain disruption, cyber-attacks and intellectual property theft.",
+      "entities": [
+        "Economic",
+        "Research"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-09T22:54:59+00:00",
+      "id": "d49e199a1300"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Key findings, Statistical Digest of Rural England",
+      "url": "https://gov.uk/government/statistics/key-findings-statistical-digest-of-rural-england",
+      "published": "2026-12-09T09:30:03+00:00",
+      "excerpt": "Summary of key findings from the Statistical Digest of Rural England.",
+      "entities": [
+        "Statistical Digest of Rural England",
+        "Summary"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-09T22:54:59+00:00",
+      "id": "c5c660dc2f58"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "UK Ship Register Statistics: October 2026",
+      "url": "https://gov.uk/government/statistics/uk-ship-register-statistics-october-2026",
+      "published": "2026-12-09T09:30:03+00:00",
+      "excerpt": "Monthly update to the UK Ship Register statistics on ships joining and leaving the UK Ship Register. The monthly statistics cover January 2015 to October 2026.",
+      "entities": [
+        "UK Ship Register Statistics",
+        "Monthly",
+        "UK Ship Register",
+        "UK Ship Register. The"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-09T22:54:59+00:00",
+      "id": "6e2311a0f42a"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Quarterly traffic estimates (TRA25)",
+      "url": "https://gov.uk/government/statistical-data-sets/tra25-quarterly-estimates",
+      "published": "2026-12-09T09:30:02+00:00",
+      "excerpt": "Provisional data on road traffic by vehicle type and road class, produced by Department for Transport.",
+      "entities": [
+        "Quarterly",
+        "Provisional",
+        "Department",
+        "Transport"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-09T22:54:59+00:00",
+      "id": "6353cd08ed18"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "UK international sea passengers: October 2026",
+      "url": "https://gov.uk/government/statistics/uk-international-sea-passengers-october-2026",
+      "published": "2026-12-09T09:30:02+00:00",
+      "excerpt": "Monthly statistics on UK international and domestic sea passengers.",
+      "entities": [
+        "Monthly"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-09T22:54:59+00:00",
+      "id": "ff6829b6ca4b"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Quarterly bus fares statistics: July to September 2026",
+      "url": "https://gov.uk/government/statistics/quarterly-bus-fares-statistics-july-to-september-2026",
+      "published": "2026-12-09T09:30:02+00:00",
+      "excerpt": "Local bus fares statistics in Great Britain for July to September 2026.",
+      "entities": [
+        "Quarterly",
+        "Local",
+        "Great Britain"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-09T22:54:59+00:00",
+      "id": "a7603cd54348"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Provisional road traffic estimates, Great Britain: October 2025 to September 2026",
+      "url": "https://gov.uk/government/statistics/provisional-road-traffic-estimates-great-britain-october-2025-to-september-2026",
+      "published": "2026-12-09T09:30:01+00:00",
+      "excerpt": "Provisional estimates for road traffic in Great Britain for the year ending September 2026, by vehicle type and road class.",
+      "entities": [
+        "Provisional",
+        "Great Britain"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-09T22:54:59+00:00",
+      "id": "e433625c328e"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Research into awareness of MTD and campaign effectiveness",
+      "url": "https://gov.uk/government/publications/research-into-awareness-of-mtd-and-campaign-effectiveness",
+      "published": "2026-12-09T09:30:00+00:00",
+      "excerpt": "Quantitative research with customers to understand awareness and preparedness for Making Tax Digital whilst evaluating the impact of HMRC's campaign.",
+      "entities": [
+        "Research",
+        "Quantitative",
+        "Making Tax Digital",
+        "HMRC's"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-09T22:54:59+00:00",
+      "id": "2dd4beee5158"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "The UK Tourism Satellite Account (UK-TSA): 2024",
+      "url": "https://gov.uk/government/statistics/the-uk-tourism-satellite-account-uk-tsa-2024",
+      "published": "2026-12-09T09:30:00+00:00",
+      "excerpt": "Annual inbound, outbound and domestic expenditure on tourism, internal tourism consumption and employment for the tourism industries.",
+      "entities": [
+        "The UK Tourism Satellite",
+        "Account",
+        "UK-TSA",
+        "Annual"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-09T22:54:59+00:00",
+      "id": "317324b5f97e"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "MTD for Income Tax Baseline Survey (£30,000 to £50,000)",
+      "url": "https://gov.uk/government/publications/mtd-for-income-tax-baseline-survey-30000-to-50000",
+      "published": "2026-12-09T09:30:00+00:00",
+      "excerpt": "Quantitative research with sole trader and landlords to understand current record keeping practices, perceptions of MTD, and wider benefits.",
+      "entities": [
+        "Income Tax Baseline Survey",
+        "Quantitative"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-09T22:54:59+00:00",
+      "id": "23d835ad00b8"
+    }
+  ]
+}
