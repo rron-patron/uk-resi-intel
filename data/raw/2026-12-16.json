@@ -1,0 +1,1212 @@
+{
+  "collected_at": "2026-12-16T18:31:02+00:00",
+  "date_london": "2026-12-16",
+  "counts": {
+    "seen_in_feeds": 84,
+    "new": 69,
+    "sources_live": 6,
+    "sources_total": 9
+  },
+  "source_health": [
+    {
+      "source": "bisnow_uk",
+      "name": "Bisnow UK",
+      "route": "failed",
+      "url": "https://www.bisnow.com/london",
+      "found": 0,
+      "attempts": [
+        "feed https://www.bisnow.com/london/rss -> 0",
+        "feed https://www.bisnow.com/rss/london -> 0",
+        "feed https://www.bisnow.com/london/news/rss -> 0",
+        "feed https://www.bisnow.com/rss -> 0",
+        "scrape https://www.bisnow.com/london -> 0"
+      ]
+    },
+    {
+      "source": "inside_housing",
+      "name": "Inside Housing",
+      "route": "feed",
+      "url": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
+      "found": 12,
+      "attempts": [
+        "feed https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10 -> 12"
+      ]
+    },
+    {
+      "source": "property_week_resi",
+      "name": "Property Week — Residential",
+      "route": "failed",
+      "url": "https://www.propertyweek.com/residential",
+      "found": 0,
+      "attempts": [
+        "feed https://www.propertyweek.com/rss -> 0",
+        "feed https://www.propertyweek.com/residential/rss -> 0",
+        "feed https://www.propertyweek.com/feed -> 0",
+        "scrape https://www.propertyweek.com/residential -> 0"
+      ]
+    },
+    {
+      "source": "place_north_west",
+      "name": "Place North West",
+      "route": "feed",
+      "url": "https://www.placenorthwest.co.uk/feed/",
+      "found": 10,
+      "attempts": [
+        "feed https://www.placenorthwest.co.uk/feed/ -> 10"
+      ]
+    },
+    {
+      "source": "property_industry_eye",
+      "name": "Property Industry Eye",
+      "route": "feed",
+      "url": "https://propertyindustryeye.com/feed/",
+      "found": 20,
+      "attempts": [
+        "feed https://propertyindustryeye.com/feed/ -> 20"
+      ]
+    },
+    {
+      "source": "estate_agent_today",
+      "name": "Estate Agent Today",
+      "route": "feed",
+      "url": "https://www.estateagenttoday.co.uk/newsfeeds",
+      "found": 13,
+      "attempts": [
+        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 13"
+      ]
+    },
+    {
+      "source": "landlordzone",
+      "name": "LandlordZONE",
+      "route": "failed",
+      "url": "https://www.landlordzone.co.uk/news",
+      "found": 0,
+      "attempts": [
+        "feed https://www.landlordzone.co.uk/news/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/blog/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/rss.xml -> 0",
+        "scrape https://www.landlordzone.co.uk/news -> 0"
+      ]
+    },
+    {
+      "source": "hm_land_registry",
+      "name": "HM Land Registry — UK HPI",
+      "route": "feed",
+      "url": "https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest",
+      "found": 20,
+      "attempts": [
+        "feed https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest -> 20"
+      ]
+    },
+    {
+      "source": "ons_housing",
+      "name": "ONS — Housing & Prices",
+      "route": "scrape",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications",
+      "found": 10,
+      "attempts": [
+        "feed https://www.ons.gov.uk/peoplepopulationandcommunity/housing/rss -> 0",
+        "feed https://www.ons.gov.uk/economy/inflationandpriceindices/rss -> 0",
+        "scrape https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications -> 10"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Wheatley surpasses development target with 339 completions in first half of year",
+      "url": "https://insidehousing.co.uk/home/wheatley-surpasses-development-target-with-339-completions-in-first-half-of-year-100216",
+      "published": "2026-12-16T16:00:00+00:00",
+      "excerpt": "Wheatley Group surpassed its development target for the first half of the year, while its operating surplus rose by £18.5m to £84m",
+      "entities": [
+        "Wheatley",
+        "Wheatley Group"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:11+00:00",
+      "id": "ea9ad961a59a"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Liverpool combined authority allocated £105m through acceleration fund",
+      "url": "https://insidehousing.co.uk/home/liverpool-combined-authority-allocated-105m-through-acceleration-fund-100160",
+      "published": "2026-12-16T15:00:00+00:00",
+      "excerpt": "The Liverpool City Region Combined Authority has been allocated £105m through the government’s Housing Acceleration Fund",
+      "entities": [
+        "Liverpool",
+        "The Liverpool City Region",
+        "Combined Authority",
+        "Housing Acceleration Fund"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:11+00:00",
+      "id": "dbde17f903b2"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Next Northern Ireland Executive must fix wastewater crisis holding back 55,000 homes, CIH says",
+      "url": "https://insidehousing.co.uk/home/next-northern-ireland-executive-must-fix-wastewater-crisis-holding-back-55000-homes-cih-says-100209",
+      "published": "2026-12-16T14:00:00+00:00",
+      "excerpt": "The next executive must fix the wastewater crisis that is holding back tens of thousands of homes, the Chartered Institute of Housing Northern Ireland has said",
+      "entities": [
+        "Next Northern Ireland Executive",
+        "Chartered Institute of Housing Northern"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:11+00:00",
+      "id": "ca06e2138839"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "London landlord reports 15% rise in operating surplus while private sales income drops in ‘challenging’ environment",
+      "url": "https://insidehousing.co.uk/home/london-landlord-reports-15-rise-in-operating-surplus-while-private-sales-income-drops-in-challenging-environment-100189",
+      "published": "2026-12-16T10:15:00+00:00",
+      "excerpt": "Clarion has reported higher turnover and surpluses in the first half of the year, despite lower sales income in a “challenging” market",
+      "entities": [
+        "London",
+        "Clarion"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:11+00:00",
+      "id": "98c05a8193e2"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Social housing completions in Scotland hit lowest level in more than two decades",
+      "url": "https://insidehousing.co.uk/home/social-housing-completions-in-scotland-hit-lowest-level-in-more-than-two-decades-100178",
+      "published": "2026-12-16T08:00:00+00:00",
+      "excerpt": "The number of social homes built in Scotland has plummeted by one-fifth to its lowest level for 22 years",
+      "entities": [
+        "Social"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:11+00:00",
+      "id": "6795df2e0d25"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "When it comes to designing new developments, we can take lessons from pre-colonial Nigeria",
+      "url": "https://insidehousing.co.uk/home/when-it-comes-to-designing-new-developments-we-can-take-lessons-from-pre-colonial-nigeria-100089",
+      "published": "2026-12-16T09:22:00+00:00",
+      "excerpt": "We must challenge the view that homes designed through the lens of community aren’t feasible within the constraints of volume expectations, writes Tara Gbolade, Gbolade Design Studio",
+      "entities": [
+        "When",
+        "Nigeria. We",
+        "Tara Gbolade",
+        "Gbolade Design Studio"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:11+00:00",
+      "id": "e3a32ffa6d8b"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Clarion signs deal with council to build up to 400 affordable homes in Manchester",
+      "url": "https://insidehousing.co.uk/home/clarion-signs-deal-with-council-to-build-up-to-400-affordable-homes-in-manchester-100165",
+      "published": "2026-12-15T15:50:00+00:00",
+      "excerpt": "Clarion housing association has signed a deal with Manchester City Council to build around 400 affordable homes in Gorton",
+      "entities": [
+        "Clarion",
+        "Manchester. Clarion",
+        "Manchester City Council",
+        "Gorton"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:11+00:00",
+      "id": "becf60d83c98"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Welsh government targets stalled housing developments with new group to tackle ‘nutrient-related barriers’",
+      "url": "https://insidehousing.co.uk/home/welsh-government-targets-stalled-housing-developments-with-new-group-to-tackle-nutrient-related-barriers-100164",
+      "published": "2026-12-15T15:18:18+00:00",
+      "excerpt": "The Welsh government is aiming to unlock housing developments stalled by environmental requirements with a new group set up to improve nutrient efficiency",
+      "entities": [
+        "Welsh",
+        "The Welsh"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:11+00:00",
+      "id": "4fdb35dbf2e7"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "How are landlords stepping up to the challenge of Awaab’s Law?",
+      "url": "https://insidehousing.co.uk/home/how-are-landlords-stepping-up-to-the-challenge-of-awaabs-law-100084",
+      "published": "2026-12-15T15:17:44+00:00",
+      "excerpt": "There is evidence to suggest that Awaab’s Law is improving outcomes for residents, writes Nick Budlender, policy leader at the National Housing Federation",
+      "entities": [
+        "Awaab’s Law",
+        "Nick Budlender",
+        "National Housing Federation"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:11+00:00",
+      "id": "a65247c46663"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Annual affordable starts lag behind completions by around 18,500 homes, analysis finds",
+      "url": "https://insidehousing.co.uk/home/annual-affordable-starts-lag-behind-completions-by-around-18500-homes-analysis-finds-100159",
+      "published": "2026-12-16T08:18:08+00:00",
+      "excerpt": "There has been an average annual shortfall of 18,500 affordable housing starts compared with completions since 2023, new analysis has shown",
+      "entities": [
+        "Annual"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:11+00:00",
+      "id": "7d48772bc534"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Protecting the future of supported housing saves lives and money",
+      "url": "https://insidehousing.co.uk/home/protecting-the-future-of-supported-housing-saves-lives-and-money-100079",
+      "published": "2026-12-15T09:07:24+00:00",
+      "excerpt": "As the movement to save the UK’s supported housing services gathers pace, Jonathan Higgs, chair of Advance, discusses why this matters and what needs to change",
+      "entities": [
+        "Protecting",
+        "UK’s",
+        "Jonathan Higgs",
+        "Advance"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:11+00:00",
+      "id": "f25b593f1823"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Homes England says reports of Vistry and Crest Nicholson bailouts are ‘routine contingency planning’",
+      "url": "https://insidehousing.co.uk/home/homes-england-says-reports-of-vistry-and-crest-nicholson-bailouts-are-routine-contingency-planning-100148",
+      "published": "2026-12-15T11:00:59+00:00",
+      "excerpt": "Homes England is exploring bailouts for house builders Vistry and Crest Nicholson, according to reports",
+      "entities": [
+        "Homes England",
+        "Vistry and Crest Nicholson"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:11+00:00",
+      "id": "13385a5ab4c5"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Manchester appoints new in-house counsel",
+      "url": "https://placenorthwest.co.uk/manchester-appoints-new-in-house-counsel",
+      "published": "2026-12-16T15:06:07+00:00",
+      "excerpt": "Heloise MacAndrew will lead the city council's legal department, replacing Fiona Ledden who will retire next year. The post Manchester appoints new in-house counsel appeared first on Place North West .",
+      "entities": [
+        "Manchester",
+        "Heloise MacAndrew",
+        "Fiona Ledden",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:17+00:00",
+      "id": "61d2ee483262"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Stockport rejects ‘bog-standard’ Green Belt proposal",
+      "url": "https://placenorthwest.co.uk/stockport-rejects-bog-standard-green-belt-proposal",
+      "published": "2026-12-16T13:51:47+00:00",
+      "excerpt": "Miller Homes' attempt to secure consent for 130 homes in Woodford was thwarted, with members criticising the developer for its efforts. The post Stockport rejects ‘bog-standard’ Green Belt proposal appeared first on Place North West .",
+      "entities": [
+        "Stockport",
+        "Green Belt",
+        "Miller Homes",
+        "Woodford",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:17+00:00",
+      "id": "16e8b6782e20"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Hatters, Wain Estates escape Stockport planning unscathed",
+      "url": "https://placenorthwest.co.uk/hatters-wain-estates-escape-stockport-planning-unscathed",
+      "published": "2026-12-16T11:38:34+00:00",
+      "excerpt": "Councillors voted to approve Green Belt schemes in Cheadle Hulme and Bramhall in line with officer recommendations, paving the way for 332 homes in the housing-starved borough. The post Hatters, Wain Estates escape Stockport planning unscathed appeared first on Place North West .",
+      "entities": [
+        "Hatters",
+        "Wain Estates",
+        "Stockport",
+        "Councillors",
+        "Green Belt",
+        "Cheadle Hulme and Bramhall",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:17+00:00",
+      "id": "93db8a7fa545"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Landlords face tougher action under govt Plan for Britain",
+      "url": "https://placenorthwest.co.uk/landlords-face-tougher-action-under-govt-plan-for-britain",
+      "published": "2026-12-16T11:12:46+00:00",
+      "excerpt": "Ministers are preparing to make it easier for councils to take control of failing rental properties as part of a wider housing shake-up expected to feature in the Prime Minister’s 10-year plan tomorrow. The post Landlords face tougher action under govt Plan for Britain appeared first on Place North West .",
+      "entities": [
+        "Landlords",
+        "Plan",
+        "Britain. Ministers",
+        "Prime Minister’s",
+        "Britain",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:17+00:00",
+      "id": "664f9e57cb79"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Full business case approved for Padiham flood defences",
+      "url": "https://placenorthwest.co.uk/full-business-case-approved-for-padiham-flood-defences",
+      "published": "2026-12-16T10:25:11+00:00",
+      "excerpt": "Already granted consent by Burnley Council, the £48m programme will see construction resume in March 2027 on a series of interventions around the River Calder. The post Full business case approved for Padiham flood defences appeared first on Place North West .",
+      "entities": [
+        "Full",
+        "Padiham",
+        "Already",
+        "Burnley Council",
+        "River Calder. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:17+00:00",
+      "id": "cfa4610fe792"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Liverpool gives 85,800 sq ft school top marks",
+      "url": "https://placenorthwest.co.uk/liverpool-gives-85800-sq-ft-school-top-marks",
+      "published": "2026-12-15T15:47:16+00:00",
+      "excerpt": "The city council's planning committee unanimously approved the Department for Education's proposals for King's Leadership Academy Wavertree, meaning students will be able to say farewell to their pre-fab surroundings in 2029. The post Liverpool gives 85,800 sq ft school top marks appeared first on Place North West .",
+      "entities": [
+        "Liverpool",
+        "Department",
+        "Education's",
+        "King's Leadership Academy Wavertree",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:17+00:00",
+      "id": "957063774ec0"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Glenbrook lodges plans for more Manchester homes",
+      "url": "https://placenorthwest.co.uk/glenbrook-lodges-plans-for-more-manchester-homes",
+      "published": "2026-12-15T13:00:57+00:00",
+      "excerpt": "The developer has continued its strong end to 2026, submitting plans for 162 apartments off Chester Road, the second of three applications for residential schemes in the city expected before year end. The post Glenbrook lodges plans for more Manchester homes appeared first on Place North West .",
+      "entities": [
+        "Glenbrook",
+        "Manchester",
+        "Chester Road",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:17+00:00",
+      "id": "e7806fe384bf"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Plans for two South Manchester affordable schemes lodged",
+      "url": "https://placenorthwest.co.uk/plans-for-two-south-manchester-affordable-schemes-lodged",
+      "published": "2026-12-15T10:59:51+00:00",
+      "excerpt": "Southway Wythenshawe Homes wants to build 34 one- and two-bed affordable flats on the site of the former St Bernadette’s Church opposite Hough Lane playing fields and another 35 properties on a derelict site off Withington Road in Whalley Range. The post Plans for two South Manchester affordable schemes lodged appeared first on Place North West .",
+      "entities": [
+        "Plans",
+        "South Manchester",
+        "Southway Wythenshawe Homes",
+        "St Bernadette’s Church",
+        "Hough Lane",
+        "Withington Road",
+        "Whalley Range. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:17+00:00",
+      "id": "9f277888f987"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Rochdale takes its growth story to MIPIM",
+      "url": "https://placenorthwest.co.uk/rochdale-takes-its-growth-story-to-mipim",
+      "published": "2026-12-15T10:24:59+00:00",
+      "excerpt": "Rochdale Development Agency and Rochdale Council will use the international stage to showcase the borough's ambition and pitch to investors. Their aim is to find the global capital needed to fund the next phase of growth. The post Rochdale takes its growth story to MIPIM appeared first on Place North West .",
+      "entities": [
+        "Rochdale",
+        "MIPIM. Rochdale Development Agency",
+        "Rochdale Council",
+        "Their",
+        "MIPIM",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:17+00:00",
+      "id": "e551f13845eb"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Revealed: The 98 areas where house prices look set to fall in 2027",
+      "url": "https://propertyindustryeye.com/revealed-the-98-areas-where-house-prices-look-set-to-fall-in-2027",
+      "published": "2026-12-16T04:00:23+00:00",
+      "excerpt": "An early warning for the housing market",
+      "entities": [
+        "Revealed"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "8ecd259a193c"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Dwelly seals 15th acquisition of 2026 as lettings expansion gathers pace",
+      "url": "https://propertyindustryeye.com/dwelly-seals-15th-acquisition-of-2026-as-lettings-expansion-gathers-pace",
+      "published": "2026-12-16T03:30:28+00:00",
+      "excerpt": "Lettings acquisition spree continues as Dwelly seals final deal of 2026",
+      "entities": [
+        "Dwelly",
+        "Lettings"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "4b39eaa03e3f"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Rugby star looks to conquer England as estate agency expansion gathers pace",
+      "url": "https://propertyindustryeye.com/rugby-star-looks-to-conquer-england-as-estate-agency-expansion-gathers-pace",
+      "published": "2026-12-16T03:10:26+00:00",
+      "excerpt": "The agency is targeting £2.5m in net revenues in 2027",
+      "entities": [
+        "Rugby"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "1972eb32e80e"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Gulf stalemate threatens to derail UK housing market recovery in 2027",
+      "url": "https://propertyindustryeye.com/gulf-stalemate-threatens-to-derail-uk-housing-market-recovery-in-2027",
+      "published": "2026-12-16T03:00:51+00:00",
+      "excerpt": "Another challenging year for estate agents?",
+      "entities": [
+        "Gulf",
+        "Another"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "405b889dcd05"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "‘Reporting is dead’: Estate agents warned they are getting AI wrong",
+      "url": "https://propertyindustryeye.com/reporting-is-dead-estate-agents-warned-they-are-getting-ai-wrong",
+      "published": "2026-12-16T02:50:39+00:00",
+      "excerpt": "Estate agency boss Ian Preston questions whether agents are getting value for money from AI",
+      "entities": [
+        "Reporting",
+        "Estate",
+        "Ian Preston"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "820af5a3f8ab"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Zoopla takes aim at agents’ marketing budgets",
+      "url": "https://propertyindustryeye.com/zoopla-takes-aim-at-agents-marketing-budgets",
+      "published": "2026-12-16T02:30:20+00:00",
+      "excerpt": "Property portal throws down gauntlet in battle for agents’ marketing budgets",
+      "entities": [
+        "Zoopla",
+        "Property"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "084c8682fe76"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Property industry told to stop working in silos and fix broken homebuying process",
+      "url": "https://propertyindustryeye.com/property-industry-urged-to-stop-working-in-silos-as-fragmented-systems-frustrate-homebuyers",
+      "published": "2026-12-16T02:00:30+00:00",
+      "excerpt": "A lack of collaboration between agents, brokers, lenders and conveyancers is undermining efforts to improve the homebuying process",
+      "entities": [
+        "Property"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "9296b371ffe6"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Property auction sales jump as more stock goes under the hammer",
+      "url": "https://propertyindustryeye.com/property-auction-sales-jump-as-more-stock-goes-under-the-hammer",
+      "published": "2026-12-16T01:50:57+00:00",
+      "excerpt": "Residential property drives November auction market revival",
+      "entities": [
+        "Property",
+        "Residential"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "037da4ec9308"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "London rental demand slumps as lettings market heads into Christmas slowdown",
+      "url": "https://propertyindustryeye.com/london-rental-demand-slumps-as-lettings-market-heads-into-christmas-slowdown",
+      "published": "2026-12-16T01:30:42+00:00",
+      "excerpt": "- London lettings market cools as tenant demand drops by almost 19%",
+      "entities": [
+        "London",
+        "Christmas"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "6745ac3142ac"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Lettings firm amends website following advertising complaint",
+      "url": "https://propertyindustryeye.com/lettings-firm-amends-website-following-advertising-complaint",
+      "published": "2026-12-16T01:12:37+00:00",
+      "excerpt": "A student accommodation provider has amended its website following a complaint to the Advertising Standards Authority (ASA) over a potentially misleading marketing claim. Sheffield-based Jarvis Student Properties had claimed membership of the Sheffield Responsible Landlord Scheme, despite the scheme having ceased operating several years ago. A complainant challenged whether the reference to the…",
+      "entities": [
+        "Lettings",
+        "Advertising Standards Authority",
+        "Sheffield-based Jarvis Student Properties",
+        "Sheffield Responsible Landlord Scheme",
+        "Continued"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "b4a2a9f61287"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Land Registry issues boundary warning as enquiries surge by more than 40%",
+      "url": "https://propertyindustryeye.com/land-registry-issues-boundary-warning-as-enquiries-surge-by-more-than-40",
+      "published": "2026-12-16T00:50:22+00:00",
+      "excerpt": "HM Land Registry reports a rise of more than 40% in boundary enquiries and identifies seven common myths that could trigger costly disputes",
+      "entities": [
+        "Land Registry",
+        "HM Land Registry"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "24880eea6702"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "BestAgent welcomes Trading Standards scrutiny as dispute with agents deepens",
+      "url": "https://propertyindustryeye.com/bestagent-welcomes-trading-standards-scrutiny-as-dispute-with-estate-agents-deepens",
+      "published": "2026-12-15T10:46:07+00:00",
+      "excerpt": "BestAgent welcomes Trading Standards scrutiny and defends its regulatory status and copyright removal process following Propertymark’s intervention",
+      "entities": [
+        "BestAgent",
+        "Trading Standards",
+        "Propertymark’s"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "20eff8486e88"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Propertymark breaks silence on BestAgent, urges agents to contact Trading Standards",
+      "url": "https://propertyindustryeye.com/propertymark-breaks-silence-on-bestagent-urging-trading-standards-complaints",
+      "published": "2026-12-15T06:50:18+00:00",
+      "excerpt": "Following weeks of industry backlash, Propertymark tells EYE it is engaging with Trading Standards and exploring options to support affected estate agents",
+      "entities": [
+        "Propertymark",
+        "BestAgent",
+        "Trading Standards. Following",
+        "Trading Standards"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "3fe6fd0d42b9"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Landlord database goes live amid legal challenge and widespread confusion",
+      "url": "https://propertyindustryeye.com/landlord-database-goes-live-amid-legal-challenge-and-widespread-confusion",
+      "published": "2026-12-15T04:10:30+00:00",
+      "excerpt": "Landlords face new registration fees, fines of up to £40,000 and potential rent repayment orders as the mandatory database launches",
+      "entities": [
+        "Landlord",
+        "Landlords"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "74a48ef0805a"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Housing market blow as property sales forecast to fall sharply in 2027",
+      "url": "https://propertyindustryeye.com/housing-market-blow-as-property-sales-forecast-to-fall-sharply-in-2027",
+      "published": "2026-12-15T03:50:49+00:00",
+      "excerpt": "Housing market slowdown looms as mortgage lending shifts towards refinancing",
+      "entities": [
+        "Housing"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "0a751e3c2941"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "The landlord database is here. What should agents be doing?",
+      "url": "https://propertyindustryeye.com/the-landlord-database-is-here-what-should-agents-be-doing",
+      "published": "2026-12-15T03:40:55+00:00",
+      "excerpt": "Letting agents urged to act now as the private rented sector database rollout begins, with registration deadlines, data privacy and compliance responsibilities in focus",
+      "entities": [
+        "What",
+        "Letting"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "d2ade61a0c80"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "140-year-old estate agency acquires rival in latest acquisition",
+      "url": "https://propertyindustryeye.com/140-year-old-estate-agency-acquires-rival-in-latest-acquisition",
+      "published": "2026-12-15T03:20:49+00:00",
+      "excerpt": "The deal marks a return to a familiar area of the estate agency",
+      "entities": [],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "203ab1fb404f"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Homebuyers race to beat rising mortgage rates as 6% deals loom",
+      "url": "https://propertyindustryeye.com/homebuyers-race-to-beat-rising-mortgage-rates-as-6-deals-loom",
+      "published": "2026-12-15T03:00:10+00:00",
+      "excerpt": "Buyer urgency rises sharply as Moneyfacts warns mortgage rates could remain close to 6% for much of 2027",
+      "entities": [
+        "Homebuyers",
+        "Buyer",
+        "Moneyfacts"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:18+00:00",
+      "id": "e4da9b8882ee"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "The towns and cities set to see price falls in 2027",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/the-towns-and-cities-set-to-see-price-falls-in-2027",
+      "published": "2026-12-16T00:10:00+00:00",
+      "excerpt": "New figures show house prices could be falling in 98 of the 315 council areas in England and Wales by mid-2027. The South has 68 of them, the Midlands 21 and Wales 6. The North has just three. The data comes from TheAdvisory, a property advice site. In 78 areas, official figures already show prices […]",
+      "entities": [
+        "England and Wales",
+        "The South",
+        "Midlands",
+        "The North",
+        "TheAdvisory"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "168139ef38d6"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Agency to focus on sales and new homes after selling lettings book",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agency-to-focus-on-sales-and-new-homes-after-selling-lettings-book",
+      "published": "2026-12-16T00:05:00+00:00",
+      "excerpt": "A regional agency says it will concentrate on sales and new homes after disposing of its lettings book. Manchester firm NPP Residential has sold its 495-unit strong book to PropTech platform Dwelly. Established in 2011, NPP Residential has grown into a prominent Manchester property agency, with an established presence across residential sales, lettings, property management […]",
+      "entities": [
+        "Agency",
+        "Manchester",
+        "NPP Residential",
+        "PropTech",
+        "Dwelly. Established"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "2e8b77a52821"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Tax-evading jobs can help boost house prices, claims new study",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/tax-evading-jobs-can-help-boost-house-prices-claims-new-study",
+      "published": "2026-12-16T00:04:00+00:00",
+      "excerpt": "House prices rise faster when the so-called shadow economy grows according to a new study. The shadow economy covers work and business activity that is legal but hidden from the authorities, usually to avoid tax, social security contributions or regulation. The study found that across 40 countries over almost three decades, when a country’s shadow […]",
+      "entities": [
+        "Tax-evading",
+        "House"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "a4ab0a018028"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Flat sales to be challenging in 2027 – expert",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/flat-sales-to-be-challenging-in-2027-expert",
+      "published": "2026-12-16T00:03:00+00:00",
+      "excerpt": "Flats already take substantially longer to find a buyer than houses, on average",
+      "entities": [
+        "Flat",
+        "Flats"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "42c94b73531e"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Leasehold reform could cost millions in lost income",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/leasehold-reform-could-cost-millions-in-lost-income",
+      "published": "2026-12-16T00:02:00+00:00",
+      "excerpt": "Councils across England could lose up to £512 million in housing capital receipts from the abolition of Marriage Value over the next 60 years under the Leasehold and Freehold Reform Act 2024. This according to new research from Real Estate:UK. The findings highlight what the authors call a largely overlooked consequence of leasehold reform: the […]",
+      "entities": [
+        "Leasehold",
+        "Councils",
+        "Marriage Value",
+        "Leasehold and Freehold Reform Act",
+        "Real Estate",
+        "UK. The"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "4cde31e402e2"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Agency network ends latest nine-month Rising Stars programme",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agency-network-ends-latest-nine-month-rising-stars-programme",
+      "published": "2026-12-16T00:00:00+00:00",
+      "excerpt": "National Home Move is a network of over 60 Your Move and Reeds Rains branches",
+      "entities": [
+        "Agency",
+        "Rising Stars",
+        "National Home Move",
+        "Your Move and Reeds Rains"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "637335963be2"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "BestAgent responds to threat of Trading Standards probe",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/bestagent-responds-to-threat-of-trading-standards-probe",
+      "published": "2026-12-15T10:32:32+00:00",
+      "excerpt": "The controversial BestAgent website has responded to the threat of possible investigation by Trading Standards. The site has been at the centre of a row over the use of agents’ listings and images without consent. Propertymark has advised agents whose listings have been used this way to contact Trading Standards. Now BestAgent has issued a […]",
+      "entities": [
+        "BestAgent",
+        "Trading Standards",
+        "Trading Standards. The",
+        "Propertymark",
+        "Trading Standards. Now BestAgent"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "dffc4ad4a67e"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Stark housing market and transactions forecast for 2027",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/transactions-to-fall-in-2027-as-arrears-and-repossessions-rise",
+      "published": "2026-12-15T00:08:00+00:00",
+      "excerpt": "There’s a warning today that mortgage arrears and repossessions are forecast to rise in 2027. The increases are likely to be modest but show a reversal in the downward trends of recent years. UK Finance, the trade body for mortgage lenders, says the number of mortgages in arrears fell this year to 82,500, down from […]",
+      "entities": [
+        "Stark",
+        "There’s",
+        "UK Finance"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "37b1d5e990a9"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Government grabs more Stamp Duty despite fewer transactions",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/government-grabs-more-stamp-duty-despite-fewer-transactions",
+      "published": "2026-12-15T00:07:00+00:00",
+      "excerpt": "The Treasury’s stamp duty take for 2025/26 has risen – but the old revenue earners are losing their shine. The Treasury collected £1.2bn more in residential stamp duty in 2025/26, an 11.6% increase, despite 4% fewer property transactions and an 8.2% fall in the total value of homes sold. This is according to an analysis […]",
+      "entities": [
+        "Stamp Duty",
+        "The Treasury’s",
+        "The Treasury"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "38c796f5449c"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Mortgage gloom ahead of likely Bank of England rate rise",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/bank-of-england-to-raise-interest-rate-this-week-say-gloomy-forecasters",
+      "published": "2026-12-15T00:06:00+00:00",
+      "excerpt": "Average mortgage rates to remain close to 6% throughout 2027 as inflation keeps borrowing costs higher for longer, forecasts Moneyfacts. The independent mortgage market monitor says economic forecasts suggest Base Rate could peak between 4.25% and 4.75% in 2027, keeping average new mortgage rates between 5.75% and 6.25% as a result. At the top end […]",
+      "entities": [
+        "Mortgage",
+        "Bank of England",
+        "Average",
+        "Moneyfacts. The",
+        "Base Rate"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "07d5a2b59e68"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "New recruit aims to woo overseas buyers despite “challenging market”",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/new-recruit-aims-to-woo-overseas-buyers-despite-challenging-market",
+      "published": "2026-12-15T00:05:00+00:00",
+      "excerpt": "She joins the agency from a major housebuiulder",
+      "entities": [],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "f35b10cf5d14"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Vendor hesitation means property launches miss Boxing Day",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/vendor-hesitation-means-property-launches-miss-boxing-day",
+      "published": "2026-12-15T00:03:00+00:00",
+      "excerpt": "Most vendors want to wait until well into January or beyond",
+      "entities": [
+        "Vendor",
+        "Boxing Day. Most"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "85ecd869b8d9"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Social media expert and digital entrepreneur to address agents’ conference",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/social-media-expert-and-digital-entrepreneur-to-address-agents-conference",
+      "published": "2026-12-15T00:00:00+00:00",
+      "excerpt": "Propertymark has started naming the keynote speakers",
+      "entities": [
+        "Social",
+        "Propertymark"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "183040f00abc"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Universal Credit Health statistics, April 2019 to September 2026",
+      "url": "https://gov.uk/government/statistics/universal-credit-health-statistics-april-2019-to-september-2026",
+      "published": "2026-12-16T16:50:01+00:00",
+      "excerpt": "These statistics cover the number of people on Universal Credit with a health condition or disability restricting their ability to work.",
+      "entities": [
+        "Universal Credit Health",
+        "These",
+        "Universal Credit"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "5fbe9afe96d6"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Quota use statistics",
+      "url": "https://gov.uk/government/statistical-data-sets/quota-use-statistics",
+      "published": "2026-12-16T16:46:01+00:00",
+      "excerpt": "UK quota management spreadsheets showing uptake of fish catches by each producer organisation against their allocations for the year.",
+      "entities": [
+        "Quota"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "413c1ac05052"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Adult social care client level data, England: quarterly update to March 2026",
+      "url": "https://gov.uk/government/statistics/adult-social-care-client-level-data-england-quarterly-update-to-march-2026",
+      "published": "2026-12-16T16:20:18+00:00",
+      "excerpt": "Official statistics in development on insights from client level data from local authorities, including information on assessments and long-term support.",
+      "entities": [
+        "Adult",
+        "Official"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "404895b50dce"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Export client reported impact survey",
+      "url": "https://gov.uk/government/publications/export-client-reported-impact-survey",
+      "published": "2026-12-16T15:59:34+00:00",
+      "excerpt": "Annual results from the export client reported impact survey.",
+      "entities": [
+        "Export",
+        "Annual"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "82d4f09cc0fe"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "National AI in research survey 2026: results",
+      "url": "https://gov.uk/government/publications/national-ai-in-research-survey-2026-results",
+      "published": "2026-12-16T14:00:05+00:00",
+      "excerpt": "The first national artificial intelligence (AI) in research survey, examines how AI is used in UK research, the barriers to adoption and its impact.",
+      "entities": [
+        "National AI"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "8dc8c0cf7111"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "​​Evaluation of the 5G Testbeds and Trials programme​",
+      "url": "https://gov.uk/government/publications/evaluation-of-the-5g-testbeds-and-trials-programme",
+      "published": "2026-12-16T13:00:39+00:00",
+      "excerpt": "Evaluation of the final impact and value for money of the 5G Testbeds and Trials (5GTT) programme.",
+      "entities": [
+        "Evaluation",
+        "Testbeds and Trials"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "5d73580c4103"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "The BBC’s public service and civic role: public attitudes and perceptions of governance, independence, and trust",
+      "url": "https://gov.uk/government/publications/the-bbcs-public-service-and-civic-role-public-attitudes-and-perceptions-of-governance-independence-and-trust",
+      "published": "2026-12-16T12:57:18+00:00",
+      "excerpt": "Research aiming to provide qualitative and quantitative evidence on how the UK public perceives the BBC’s social objectives, and how people understand and respond to possible policy reform options.",
+      "entities": [
+        "The BBC’s",
+        "Research",
+        "BBC’s"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "c15975c7b6e9"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Exploring public perspectives on BBC funding models: findings from a public dialogue",
+      "url": "https://gov.uk/government/publications/exploring-public-perspectives-on-bbc-funding-models-findings-from-a-public-dialogue",
+      "published": "2026-12-16T12:52:43+00:00",
+      "excerpt": "Qualitative evidence on public attitudes towards hypothetical BBC funding models, via a public dialogue with a diverse group of 37 people.",
+      "entities": [
+        "Exploring",
+        "Qualitative"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "3080a6b3c0b3"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Assessing the financial viability and market implications of commercial funding for the BBC",
+      "url": "https://gov.uk/government/publications/assessing-the-financial-viability-and-market-implications-of-commercial-funding-for-the-bbc",
+      "published": "2026-12-16T12:52:09+00:00",
+      "excerpt": "Research into the viability of BBC advertising or top-up subscription funding models.",
+      "entities": [
+        "Assessing",
+        "BBC. Research"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "76f8597c3335"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Estimating the revenue potential of commercial funding for the BBC",
+      "url": "https://gov.uk/government/publications/estimating-the-revenue-potential-of-commercial-funding-for-the-bbc",
+      "published": "2026-12-16T12:51:13+00:00",
+      "excerpt": "Research into the revenue potential of BBC advertising or top-up subscription funding models.",
+      "entities": [
+        "Estimating",
+        "BBC. Research"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "a9a49f303423"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Understanding and measuring the social value of public service broadcasting: the BBC as a case study",
+      "url": "https://gov.uk/government/publications/understanding-and-measuring-the-social-value-of-public-service-broadcasting-the-bbc-as-a-case-study",
+      "published": "2026-12-16T12:50:37+00:00",
+      "excerpt": "Research by Alma Economics examining the social value delivered by the BBC.",
+      "entities": [
+        "Understanding",
+        "Research",
+        "Alma Economics"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "545a80ff0804"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "The nature and impacts of BBC research, development, and innovation",
+      "url": "https://gov.uk/government/publications/the-nature-and-impacts-of-bbc-research-development-and-innovation",
+      "published": "2026-12-16T12:49:20+00:00",
+      "excerpt": "An investigation by Creative PEC and Newcastle University into the BBC's role in RD&I activities in collaboration with other organisations and its role in the creative innovation ecosystem.",
+      "entities": [
+        "Creative PEC and Newcastle University",
+        "BBC's",
+        "RD&I"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "a1b0e25f026b"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "US-owned businesses in the UK: scale, sectors and regions",
+      "url": "https://gov.uk/government/publications/us-owned-businesses-in-the-uk-scale-sectors-and-regions",
+      "published": "2026-12-16T12:00:00+00:00",
+      "excerpt": "Analysis of US-owned business activity and foreign direct investment (FDI) in the UK",
+      "entities": [
+        "US-owned",
+        "Analysis of US-owned"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "238734d08179"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Statistics at DfE",
+      "url": "https://gov.uk/government/organisations/department-for-education/about/statistics",
+      "published": "2026-12-16T11:00:33+00:00",
+      "excerpt": "The Department for Education (DfE) publishes official statistics on education and children.",
+      "entities": [
+        "Statistics",
+        "DfE. The Department",
+        "Education"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "b6c1f714690e"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Dentistry cost survey: report and findings",
+      "url": "https://gov.uk/government/publications/dentistry-cost-survey-report-and-findings",
+      "published": "2026-12-16T11:00:01+00:00",
+      "excerpt": "Findings from a national survey of dental practices conducted to improve understanding of the costs of providing dental care in England.",
+      "entities": [
+        "Dentistry",
+        "Findings"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "9d7729356239"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Forecasts for the UK economy: December 2026",
+      "url": "https://gov.uk/government/statistics/forecasts-for-the-uk-economy-december-2026",
+      "published": "2026-12-16T10:00:06+00:00",
+      "excerpt": "A comparison of independent forecasts for the UK economy in December 2026.",
+      "entities": [
+        "Forecasts"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "5a9c97efeace"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Latest accredited official statistics on tuberculosis (TB) in cattle in Great Britain - quarterly",
+      "url": "https://gov.uk/government/statistics/incidence-of-tuberculosis-tb-in-cattle-in-great-britain",
+      "published": "2026-12-16T09:30:07+00:00",
+      "excerpt": "Quarterly statistics on tuberculosis (TB) in cattle in Great Britain.",
+      "entities": [
+        "Latest",
+        "Great Britain",
+        "Quarterly"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-16T18:31:19+00:00",
+      "id": "c7237dc73e2e"
+    }
+  ]
+}
