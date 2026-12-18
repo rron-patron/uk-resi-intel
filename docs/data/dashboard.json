@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-12-17T14:44:57+00:00",
-  "generated_at_london": "2026-12-17T14:44+00:00",
-  "date_label": "17 December 2026",
-  "time_label": "14:44 GMT",
-  "executive_summary": "AI analysis did not run for this edition, so the briefing below is unanalysed. Reason: Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci7UegsrMLpLoi1LVNrcC'}\n\n43 items were collected and are listed under Top stories with their original headlines and links. Themes and companies are keyword counts, not analysis.",
+  "generated_at_utc": "2026-12-18T14:30:28+00:00",
+  "generated_at_london": "2026-12-18T14:30+00:00",
+  "date_label": "18 December 2026",
+  "time_label": "14:30 GMT",
+  "executive_summary": "AI analysis did not run for this edition, so the briefing below is unanalysed. Reason: Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci9MMWdfgL4HiGak4usYb'}\n\n47 items were collected and are listed under Top stories with their original headlines and links. Themes and companies are keyword counts, not analysis.",
   "sentiment": {
     "overall": "neutral",
     "score": 0,
@@ -16,34 +16,48 @@
   "themes": [
     {
       "name": "Residential investment",
-      "count": 6,
+      "count": 11,
       "direction": "steady",
       "summary": "",
       "article_ids": []
     },
     {
       "name": "Interest rates & mortgages",
-      "count": 6,
+      "count": 7,
       "direction": "steady",
       "summary": "",
       "article_ids": []
     },
     {
       "name": "Housing supply",
+      "count": 4,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Planning policy",
       "count": 3,
       "direction": "steady",
       "summary": "",
       "article_ids": []
     },
     {
-      "name": "Affordable housing",
+      "name": "Regional development",
       "count": 2,
       "direction": "steady",
       "summary": "",
       "article_ids": []
     },
     {
-      "name": "Regional development",
+      "name": "Build-to-rent",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Affordable housing",
       "count": 1,
       "direction": "steady",
       "summary": "",
@@ -54,119 +68,119 @@
     {
       "name": "Place North West",
       "type": "Other",
-      "mentions": 5,
+      "mentions": 6,
       "context": ""
     },
     {
-      "name": "Data",
+      "name": "National",
       "type": "Other",
       "mentions": 4,
-      "context": ""
-    },
-    {
-      "name": "Quarterly",
-      "type": "Other",
-      "mentions": 4,
-      "context": ""
-    },
-    {
-      "name": "The Bank of England",
-      "type": "Other",
-      "mentions": 3,
-      "context": ""
-    },
-    {
-      "name": "Property",
-      "type": "Other",
-      "mentions": 2,
-      "context": ""
-    },
-    {
-      "name": "Interest",
-      "type": "Other",
-      "mentions": 2,
-      "context": ""
-    },
-    {
-      "name": "Monthly",
-      "type": "Other",
-      "mentions": 2,
-      "context": ""
-    },
-    {
-      "name": "Department",
-      "type": "Other",
-      "mentions": 2,
-      "context": ""
-    },
-    {
-      "name": "Climate Change Levy",
-      "type": "Other",
-      "mentions": 2,
-      "context": ""
-    },
-    {
-      "name": "Scottish",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Edinburgh Council",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Less",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Remediation Enforcement Support Fund",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Freedom of Information",
-      "type": "Other",
-      "mentions": 1,
       "context": ""
     },
     {
       "name": "Burnham’s",
       "type": "Other",
-      "mentions": 1,
+      "mentions": 3,
       "context": ""
     },
     {
-      "name": "BREE",
+      "name": "Details",
+      "type": "Other",
+      "mentions": 3,
+      "context": ""
+    },
+    {
+      "name": "London",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Manchester",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Zoopla",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Annual",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "EWNI",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Landings",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "English",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Welsh",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Northern Irish",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Crown Dependency",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Tishman Speyer Enters UK",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "Bootle",
+      "name": "BTR Market",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "The Runcorn-based",
+      "name": "The London Deal Sheet",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "Johnson’s Cleaners HQ",
+      "name": "Tishman Speyer",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "Plus Dane. The",
+      "name": "Milton Keynes",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Explore",
       "type": "Other",
       "mentions": 1,
       "context": ""
@@ -183,881 +197,985 @@
   "regions": [],
   "stories": [
     {
-      "id": "715ebfce446d",
-      "title": "Burnham’s 10-year plan: extra £20bn ring-fenced for council housebuilding",
+      "id": "a61b7ca1051d",
+      "title": "Orbit exceeds half-year completions target, but surplus dips",
       "source": "Inside Housing",
       "source_key": "inside_housing",
-      "url": "https://insidehousing.co.uk/home/burnhams-10-year-plan-extra-20bn-ring-fenced-for-council-housebuilding-100221",
-      "published": "2026-12-17T14:42:30+00:00",
+      "url": "https://insidehousing.co.uk/home/orbit-exceeds-half-year-completions-target-but-surplus-dips-100235",
+      "published": "2026-12-18T14:30:00+00:00",
       "kind": "news",
-      "excerpt": "The prime minister has announced an extra £20bn for council housebuilding as part of his 10-year plan",
+      "excerpt": "Orbit has surpassed its development target in the first half of its financial year with 589 completions, but saw a slight dip in its surplus",
       "importance": "Medium",
-      "summary": "The prime minister has announced an extra £20bn for council housebuilding as part of his 10-year plan",
-      "why_it_matters": "",
-      "themes": [
-        "Residential investment"
-      ],
-      "companies": [
-        "Burnham’s"
-      ],
-      "locations": []
-    },
-    {
-      "id": "18c2b41180b1",
-      "title": "Syndromic surveillance: weekly summaries for 2026",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/syndromic-surveillance-weekly-summaries-for-2026",
-      "published": "2026-12-17T14:00:02+00:00",
-      "kind": "data",
-      "excerpt": "This weekly summary highlights changes in the number of people visiting GPs, going to emergency departments and calling NHS 111.",
-      "importance": "Medium",
-      "summary": "This weekly summary highlights changes in the number of people visiting GPs, going to emergency departments and calling NHS 111.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Syndromic"
-      ],
-      "locations": []
-    },
-    {
-      "id": "3f311898e8a3",
-      "title": "Weekly all-cause mortality surveillance: 2026 to 2027",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistics/weekly-all-cause-mortality-surveillance-2026-to-2027",
-      "published": "2026-12-17T14:00:02+00:00",
-      "kind": "data",
-      "excerpt": "How the actual number of deaths in England compare with the expected numbers of deaths for each week.",
-      "importance": "Medium",
-      "summary": "How the actual number of deaths in England compare with the expected numbers of deaths for each week.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Weekly"
-      ],
-      "locations": []
-    },
-    {
-      "id": "82f150435491",
-      "title": "Socio-economic impacts of night flying study",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/socio-economic-impacts-of-night-flying-study",
-      "published": "2026-12-17T13:00:09+00:00",
-      "kind": "data",
-      "excerpt": "Estimates the economic and social welfare impacts of night flights and how this would be impacted by changes to UK night flying policy.",
-      "importance": "Medium",
-      "summary": "Estimates the economic and social welfare impacts of night flights and how this would be impacted by changes to UK night flying policy.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Socio-economic",
-        "Estimates"
-      ],
-      "locations": []
-    },
-    {
-      "id": "ad7f0ad0749b",
-      "title": "Scottish council to join social housing charity’s retrofit carbon credits scheme",
-      "source": "Inside Housing",
-      "source_key": "inside_housing",
-      "url": "https://insidehousing.co.uk/home/scottish-council-to-join-social-housing-charitys-retrofit-carbon-credits-scheme-100078",
-      "published": "2026-12-17T13:00:00+00:00",
-      "kind": "news",
-      "excerpt": "Edinburgh Council is set to go ahead with plans to sell carbon credits from its completed home retrofits to fund further decarbonisation work",
-      "importance": "Medium",
-      "summary": "Edinburgh Council is set to go ahead with plans to sell carbon credits from its completed home retrofits to fund further decarbonisation work",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Scottish",
-        "Edinburgh Council"
-      ],
-      "locations": []
-    },
-    {
-      "id": "c4358e720956",
-      "title": "Less than one-third of government Remediation Enforcement Support Fund handed out so far",
-      "source": "Inside Housing",
-      "source_key": "inside_housing",
-      "url": "https://insidehousing.co.uk/home/less-than-one-third-of-government-remediation-enforcement-support-fund-handed-out-so-far-100224",
-      "published": "2026-12-17T12:30:00+00:00",
-      "kind": "news",
-      "excerpt": "Data obtained through a Freedom of Information request shows just one-third of the government’s Remediation Enforcement Support Fund has been handed out so far",
-      "importance": "Medium",
-      "summary": "Data obtained through a Freedom of Information request shows just one-third of the government’s Remediation Enforcement Support Fund has been handed out so far",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Less",
-        "Remediation Enforcement Support Fund",
-        "Data",
-        "Freedom of Information"
-      ],
-      "locations": []
-    },
-    {
-      "id": "422ec52d2aa2",
-      "title": "Property industry reacts to Bank of England’s interest rate decision",
-      "source": "Property Industry Eye",
-      "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/property-industry-reacts-to-bank-of-englands-interest-rate-decision-10",
-      "published": "2026-12-17T11:56:27+00:00",
-      "kind": "news",
-      "excerpt": "The Bank of England announces its latest interest rate decision",
-      "importance": "Medium",
-      "summary": "The Bank of England announces its latest interest rate decision",
-      "why_it_matters": "",
-      "themes": [
-        "Interest rates & mortgages"
-      ],
-      "companies": [
-        "Property",
-        "Bank of England’s",
-        "The Bank of England"
-      ],
-      "locations": []
-    },
-    {
-      "id": "4f09de9553f2",
-      "title": "Rainfall and river flow: weekly reports for England",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/rainfall-and-river-flow-weekly-reports-for-england",
-      "published": "2026-12-17T11:35:17+00:00",
-      "kind": "data",
-      "excerpt": "Weekly reports on rainfall and river flow in England for the last 3 months.",
-      "importance": "Medium",
-      "summary": "Weekly reports on rainfall and river flow in England for the last 3 months.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Rainfall",
-        "England. Weekly"
-      ],
-      "locations": []
-    },
-    {
-      "id": "affbdd2c6df9",
-      "title": "Childhood vaccine coverage: provisional monthly data (England) 2026",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/childhood-vaccine-coverage-provisional-monthly-data-england-2026",
-      "published": "2026-12-17T11:30:00+00:00",
-      "kind": "data",
-      "excerpt": "Monthly data and commentary on coverage achieved by the UK childhood vaccination programme in England in 2026.",
-      "importance": "Medium",
-      "summary": "Monthly data and commentary on coverage achieved by the UK childhood vaccination programme in England in 2026.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Childhood",
-        "Monthly"
-      ],
-      "locations": []
-    },
-    {
-      "id": "ad73b702f728",
-      "title": "Energy Trends: UK total energy",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistics/total-energy-section-1-energy-trends",
-      "published": "2026-12-17T11:22:31+00:00",
-      "kind": "data",
-      "excerpt": "Data on overall energy balances of energy supply and demand in the United Kingdom.",
-      "importance": "Medium",
-      "summary": "Data on overall energy balances of energy supply and demand in the United Kingdom.",
+      "summary": "Orbit has surpassed its development target in the first half of its financial year with 589 completions, but saw a slight dip in its surplus",
       "why_it_matters": "",
       "themes": [
         "Housing supply"
       ],
       "companies": [
-        "Energy Trends",
-        "Data",
-        "United Kingdom"
+        "Orbit"
       ],
       "locations": []
     },
     {
-      "id": "9111a5ffbbfb",
-      "title": "Energy Trends and Prices statistical release: 17 December 2026",
+      "id": "6fd6dff3c3ab",
+      "title": "Quantitative survey of NEET and non-NEET young people aged 16 to 24",
       "source": "HM Land Registry — UK HPI",
       "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistics/energy-trends-and-prices-statistical-release-17-december-2026",
-      "published": "2026-12-17T11:22:20+00:00",
+      "url": "https://gov.uk/government/publications/quantitative-survey-of-neet-and-non-neet-young-people-aged-16-to-24",
+      "published": "2026-12-18T14:23:58+00:00",
       "kind": "data",
-      "excerpt": "The latest provisional monthly energy production, trade, electricity generation, consumption and prices statistics produced by the Department for Energy Security and Net Zero.",
+      "excerpt": "A quantitative survey commissioned by DWP to improve the understanding of the experiences, circumstances and aspirations of young people aged 16 to 24 who are not in education, employment or training (NEET).",
       "importance": "Medium",
-      "summary": "The latest provisional monthly energy production, trade, electricity generation, consumption and prices statistics produced by the Department for Energy Security and Net Zero.",
+      "summary": "A quantitative survey commissioned by DWP to improve the understanding of the experiences, circumstances and aspirations of young people aged 16 to 24 who are not in education, employment or training (NEET).",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "Energy Trends and Prices",
-        "Department",
-        "Energy Security and Net Zero"
+        "Quantitative",
+        "NEET"
       ],
       "locations": []
     },
     {
-      "id": "8e9f53ac0a9f",
-      "title": "BREE kicks off completions at £22m Bootle housing scheme",
-      "source": "Place North West",
-      "source_key": "place_north_west",
-      "url": "https://placenorthwest.co.uk/bree-kicks-of-completions-at-22m-bootle-housing-scheme",
-      "published": "2026-12-17T10:55:47+00:00",
+      "id": "d9ea04511d34",
+      "title": "Burnham’s 10-year plan: the sector reacts",
+      "source": "Inside Housing",
+      "source_key": "inside_housing",
+      "url": "https://insidehousing.co.uk/home/burnhams-10-year-plan-the-sector-reacts-100247",
+      "published": "2026-12-18T14:05:49+00:00",
       "kind": "news",
-      "excerpt": "The Runcorn-based contractor has handed over the first of 104 homes at the former Johnson’s Cleaners HQ to housing association Plus Dane. The post BREE kicks off completions at £22m Bootle housing scheme appeared first on Place North West .",
+      "excerpt": "Yesterday’s 10-year plan included an unexpected £20bn boost to council housing, alongside plans for widespread changes on homelessness, care, planning and devolution. But how did the sector take the proposals? Jess McCabe reports",
       "importance": "Medium",
-      "summary": "The Runcorn-based contractor has handed over the first of 104 homes at the former Johnson’s Cleaners HQ to housing association Plus Dane. The post BREE kicks off completions at £22m Bootle housing scheme appeared first o",
+      "summary": "Yesterday’s 10-year plan included an unexpected £20bn boost to council housing, alongside plans for widespread changes on homelessness, care, planning and devolution. But how did the sector take the proposals? Jess McCab",
       "why_it_matters": "",
       "themes": [
-        "Housing supply",
+        "Planning policy",
         "Residential investment",
-        "Affordable housing"
-      ],
-      "companies": [
-        "BREE",
-        "Bootle",
-        "The Runcorn-based",
-        "Johnson’s Cleaners HQ"
-      ],
-      "locations": []
-    },
-    {
-      "id": "34ae954c82ec",
-      "title": "Sunderland to take regeneration story to MIPIM with Place North",
-      "source": "Place North West",
-      "source_key": "place_north_west",
-      "url": "https://placenorthwest.co.uk/sunderland-to-take-regeneration-story-to-mipim-with-place-north",
-      "published": "2026-12-17T10:36:34+00:00",
-      "kind": "news",
-      "excerpt": "Sunderland City Council has signed up as a partner of the North of England delegation, which will put its multi-billion-pound regeneration in front of international investors in Cannes. The post Sunderland to take regeneration story to MIPIM with Place North appeared first on Place North West .",
-      "importance": "Medium",
-      "summary": "Sunderland City Council has signed up as a partner of the North of England delegation, which will put its multi-billion-pound regeneration in front of international investors in Cannes. The post Sunderland to take regene",
-      "why_it_matters": "",
-      "themes": [
         "Regional development"
       ],
       "companies": [
-        "Sunderland",
-        "MIPIM",
-        "Place North. Sunderland City",
-        "North of England"
+        "Burnham’s",
+        "Yesterday’s",
+        "Jess McCabe"
       ],
       "locations": []
     },
     {
-      "id": "d77657dc4988",
-      "title": "Glenbrook completes Manchester resi submission hat-trick",
-      "source": "Place North West",
-      "source_key": "place_north_west",
-      "url": "https://placenorthwest.co.uk/glenbrook-completes-manchester-resi-submission-hat-trick",
-      "published": "2026-12-17T10:17:45+00:00",
-      "kind": "news",
-      "excerpt": "Plans for 301 homes on Church Street in the Northern Quarter follow applications for 162 homes off Chester Road and 298 in Hulme. The post Glenbrook completes Manchester resi submission hat-trick appeared first on Place North West .",
+      "id": "3a325ff8dd11",
+      "title": "Understanding vaccine needs, availability and challenges across UK livestock and aquaculture sectors",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/publications/understanding-vaccine-needs-availability-and-challenges-across-uk-livestock-and-aquaculture-sectors",
+      "published": "2026-12-18T14:00:07+00:00",
+      "kind": "data",
+      "excerpt": "Findings from workshops with UK livestock and aquaculture sectors, contributing to the evidence base to support the continued development and implementation of the Veterinary Vaccine Availability Action Plan",
       "importance": "Medium",
-      "summary": "Plans for 301 homes on Church Street in the Northern Quarter follow applications for 162 homes off Chester Road and 298 in Hulme. The post Glenbrook completes Manchester resi submission hat-trick appeared first on Place ",
+      "summary": "Findings from workshops with UK livestock and aquaculture sectors, contributing to the evidence base to support the continued development and implementation of the Veterinary Vaccine Availability Action Plan",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "Glenbrook",
-        "Manchester",
-        "Plans",
-        "Church Street"
+        "Understanding",
+        "Findings",
+        "Veterinary Vaccine Availability Action",
+        "Plan"
       ],
       "locations": []
     },
     {
-      "id": "5c92364f5b32",
-      "title": "Developer details Duddon double",
-      "source": "Place North West",
-      "source_key": "place_north_west",
-      "url": "https://placenorthwest.co.uk/developer-details-duddon-double",
-      "published": "2026-12-17T09:57:13+00:00",
-      "kind": "news",
-      "excerpt": "Two schemes totalling 98 homes in the small Cheshire village have been submitted to the local council by MJDC Developments. The post Developer details Duddon double appeared first on Place North West .",
+      "id": "b71ef445e376",
+      "title": "Lymphogranuloma venereum (LGV) infections: trends and epidemiology",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/publications/lgv-infections-in-the-uk-trends-and-epidemiology",
+      "published": "2026-12-18T14:00:00+00:00",
+      "kind": "data",
+      "excerpt": "Analysis of epidemiological reports of LGV infections in England (and the UK as a whole).",
       "importance": "Medium",
-      "summary": "Two schemes totalling 98 homes in the small Cheshire village have been submitted to the local council by MJDC Developments. The post Developer details Duddon double appeared first on Place North West .",
+      "summary": "Analysis of epidemiological reports of LGV infections in England (and the UK as a whole).",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "Developer",
-        "Duddon",
-        "Cheshire",
-        "MJDC Developments. The"
+        "Lymphogranuloma",
+        "Analysis"
       ],
       "locations": []
     },
     {
-      "id": "5c48efbbc260",
-      "title": "Occupations in demand: 2026",
+      "id": "5c27df129c93",
+      "title": "Nickel target value exceedance in 2024: UK reports on measures",
       "source": "HM Land Registry — UK HPI",
       "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/occupations-in-demand-2026",
-      "published": "2026-12-17T09:30:17+00:00",
+      "url": "https://gov.uk/government/publications/nickel-target-value-exceedance-in-2024-uk-reports-on-measures",
+      "published": "2026-12-18T13:46:43+00:00",
       "kind": "data",
-      "excerpt": "Data and commentary on demand for occupations in the UK labour market.",
+      "excerpt": "In 2024, levels of nickel in ambient air exceeded target values set by the Air Quality Standards Regulations. These reports describe the measures taken to address this exceedance.",
       "importance": "Medium",
-      "summary": "Data and commentary on demand for occupations in the UK labour market.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Occupations",
-        "Data"
-      ],
-      "locations": []
-    },
-    {
-      "id": "5b34567bf898",
-      "title": "Domestic energy price indices",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistical-data-sets/monthly-domestic-energy-price-statistics",
-      "published": "2026-12-17T09:30:17+00:00",
-      "kind": "data",
-      "excerpt": "Quarterly and monthly consumer price indices of fuel components in current and real terms.",
-      "importance": "Medium",
-      "summary": "Quarterly and monthly consumer price indices of fuel components in current and real terms.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Domestic",
-        "Quarterly"
-      ],
-      "locations": []
-    },
-    {
-      "id": "82b2698637ab",
-      "title": "Annual domestic energy bills",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistical-data-sets/annual-domestic-energy-price-statistics",
-      "published": "2026-12-17T09:30:17+00:00",
-      "kind": "data",
-      "excerpt": "Annual estimates of gas and electricity bills, along with statistics on household expenditure on fuel.",
-      "importance": "Medium",
-      "summary": "Annual estimates of gas and electricity bills, along with statistics on household expenditure on fuel.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Annual"
-      ],
-      "locations": []
-    },
-    {
-      "id": "3d54a46bcc50",
-      "title": "Prices of fuels purchased by major power producers",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistical-data-sets/prices-of-fuels-purchased-by-major-power-producers",
-      "published": "2026-12-17T09:30:17+00:00",
-      "kind": "data",
-      "excerpt": "Quarterly and annual prices of fuels purchased by power generators.",
-      "importance": "Medium",
-      "summary": "Quarterly and annual prices of fuels purchased by power generators.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Prices",
-        "Quarterly"
-      ],
-      "locations": []
-    },
-    {
-      "id": "81cefda4ffa9",
-      "title": "Industrial energy price indices",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistical-data-sets/industrial-energy-price-indices",
-      "published": "2026-12-17T09:30:17+00:00",
-      "kind": "data",
-      "excerpt": "Quarterly and annual price indices for industrial fuels, in real and current terms, including and excluding the Climate Change Levy (CCL).",
-      "importance": "Medium",
-      "summary": "Quarterly and annual price indices for industrial fuels, in real and current terms, including and excluding the Climate Change Levy (CCL).",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Industrial",
-        "Quarterly",
-        "Climate Change Levy"
-      ],
-      "locations": []
-    },
-    {
-      "id": "6651ab0603b7",
-      "title": "Gas and electricity prices in the non-domestic sector",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistical-data-sets/gas-and-electricity-prices-in-the-non-domestic-sector",
-      "published": "2026-12-17T09:30:17+00:00",
-      "kind": "data",
-      "excerpt": "Quarterly and annual gas and electricity prices for the non-domestic sector, including and excluding the Climate Change Levy (CCL), split into consumption size bands.",
-      "importance": "Medium",
-      "summary": "Quarterly and annual gas and electricity prices for the non-domestic sector, including and excluding the Climate Change Levy (CCL), split into consumption size bands.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Quarterly",
-        "Climate Change Levy"
-      ],
-      "locations": []
-    },
-    {
-      "id": "74e10f7f0f49",
-      "title": "Transport expenditure (TSGB13)",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistical-data-sets/transport-expenditure-tsgb13",
-      "published": "2026-12-17T09:30:17+00:00",
-      "kind": "data",
-      "excerpt": "Data about transport expenditure on households, duty, taxation and inflation, produced by Department for Transport.",
-      "importance": "Medium",
-      "summary": "Data about transport expenditure on households, duty, taxation and inflation, produced by Department for Transport.",
-      "why_it_matters": "",
-      "themes": [
-        "Interest rates & mortgages"
-      ],
-      "companies": [
-        "Transport",
-        "Data",
-        "Department"
-      ],
-      "locations": []
-    },
-    {
-      "id": "684be81e20fb",
-      "title": "Comparisons of international road fuel prices",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistical-data-sets/comparisons-of-international-road-fuel-prices",
-      "published": "2026-12-17T09:30:17+00:00",
-      "kind": "data",
-      "excerpt": "Comparisons of road fuel prices against other EU countries, using data from the European Commission Oil Bulletin.",
-      "importance": "Medium",
-      "summary": "Comparisons of road fuel prices against other EU countries, using data from the European Commission Oil Bulletin.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Comparisons",
-        "European Commission Oil Bulletin"
-      ],
-      "locations": []
-    },
-    {
-      "id": "04efa363d582",
-      "title": "Live tables on housing supply: indicators of new supply",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistical-data-sets/live-tables-on-house-building",
-      "published": "2026-12-17T09:30:16+00:00",
-      "kind": "data",
-      "excerpt": "The latest data tables on housing supply: indicators of new supply.",
-      "importance": "Medium",
-      "summary": "The latest data tables on housing supply: indicators of new supply.",
+      "summary": "In 2024, levels of nickel in ambient air exceeded target values set by the Air Quality Standards Regulations. These reports describe the measures taken to address this exceedance.",
       "why_it_matters": "",
       "themes": [
         "Housing supply"
       ],
       "companies": [
-        "Live"
+        "Nickel",
+        "Air Quality Standards Regulations",
+        "These"
       ],
       "locations": []
     },
     {
-      "id": "6f88b4265bb1",
-      "title": "Monthly and annual prices of road fuels and petroleum products",
+      "id": "1a8faeef78fa",
+      "title": "Dry weather and drought in England 2026: summary reports",
       "source": "HM Land Registry — UK HPI",
       "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistical-data-sets/oil-and-petroleum-products-monthly-statistics",
-      "published": "2026-12-17T09:30:16+00:00",
+      "url": "https://gov.uk/government/publications/dry-weather-and-drought-in-england-2026-summary-reports",
+      "published": "2026-12-18T13:35:25+00:00",
       "kind": "data",
-      "excerpt": "Monthly and annual prices of road fuels and fuels used for home heating, plus an index of crude oil prices.",
+      "excerpt": "Summary reports on dry weather and drought in England in 2026 and how it affects public water supply, agriculture, energy and the environment.",
       "importance": "Medium",
-      "summary": "Monthly and annual prices of road fuels and fuels used for home heating, plus an index of crude oil prices.",
+      "summary": "Summary reports on dry weather and drought in England in 2026 and how it affects public water supply, agriculture, energy and the environment.",
       "why_it_matters": "",
-      "themes": [],
+      "themes": [
+        "Housing supply"
+      ],
       "companies": [
-        "Monthly"
+        "Summary"
       ],
       "locations": []
     },
     {
-      "id": "eb7b6165809f",
-      "title": "Burnham pledges extra £20bn for council housing ‘revolution’",
+      "id": "0ba2d5f2d195",
+      "title": "Oakmere tries again in Lancaster",
       "source": "Place North West",
       "source_key": "place_north_west",
-      "url": "https://placenorthwest.co.uk/burnham-pledges-extra-20bn-for-council-housing-revolution",
-      "published": "2026-12-17T09:10:53+00:00",
+      "url": "https://placenorthwest.co.uk/oakmere-tries-again-in-lancaster",
+      "published": "2026-12-18T13:00:48+00:00",
       "kind": "news",
-      "excerpt": "The investment will come from cutting commitments to carbon capture projects and take the government's fund for discounted homes up to £60bn, with £39bn already announced through the Social and Affordable Homes Programme. The post Burnham pledges extra £20bn for council housing ‘revolution’ appeared first on Place North West .",
+      "excerpt": "After failing to secure approval for 110 homes on 11 acres east of the city at appeal last year, the developer has returned with scaled back plans for a second bite of the cherry. The post Oakmere tries again in Lancaster appeared first on Place North West .",
       "importance": "Medium",
-      "summary": "The investment will come from cutting commitments to carbon capture projects and take the government's fund for discounted homes up to £60bn, with £39bn already announced through the Social and Affordable Homes Programme",
+      "summary": "After failing to secure approval for 110 homes on 11 acres east of the city at appeal last year, the developer has returned with scaled back plans for a second bite of the cherry. The post Oakmere tries again in Lancaste",
       "why_it_matters": "",
       "themes": [
-        "Residential investment",
-        "Affordable housing"
+        "Planning policy"
       ],
       "companies": [
-        "Burnham",
-        "Social and Affordable Homes Programme",
+        "Oakmere",
+        "Lancaster. After",
+        "Lancaster",
         "Place North West"
       ],
       "locations": []
     },
     {
-      "id": "5eb66bd88a2a",
-      "title": "FCA relaxes mortgage rules in bid to widen access to home ownership",
+      "id": "446d759a6200",
+      "title": "DCMS Areas of Research Interest Roundtable on Place",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/publications/dcms-areas-of-research-interest-roundtable-on-place",
+      "published": "2026-12-18T12:42:49+00:00",
+      "kind": "data",
+      "excerpt": "Notes from the DCMS ARI Roundtable on Place, which was held on 13 October 2026.",
+      "importance": "Medium",
+      "summary": "Notes from the DCMS ARI Roundtable on Place, which was held on 13 October 2026.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "DCMS Areas of Research Interest",
+        "Roundtable",
+        "Place. Notes",
+        "DCMS ARI Roundtable"
+      ],
+      "locations": []
+    },
+    {
+      "id": "13c9739ed059",
+      "title": "Annual statistical work programme at DfT",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/statistics/annual-statistical-work-programme-at-dft",
+      "published": "2026-12-18T12:31:36+00:00",
+      "kind": "data",
+      "excerpt": "Overview of the strategy for official statistics at the Department for Transport.",
+      "importance": "Medium",
+      "summary": "Overview of the strategy for official statistics at the Department for Transport.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Annual",
+        "DfT. Overview",
+        "Department",
+        "Transport"
+      ],
+      "locations": []
+    },
+    {
+      "id": "6e2dd451e8fa",
+      "title": "Faster indicators of transport activity",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/statistics/faster-indicators-of-transport-activity",
+      "published": "2026-12-18T12:31:30+00:00",
+      "kind": "data",
+      "excerpt": "DfT publishes faster indicators to monitor topical issues in transport.",
+      "importance": "Medium",
+      "summary": "DfT publishes faster indicators to monitor topical issues in transport.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Faster"
+      ],
+      "locations": []
+    },
+    {
+      "id": "240a853d0021",
+      "title": "The government must avoid snatching defeat from the jaws of victory",
+      "source": "Inside Housing",
+      "source_key": "inside_housing",
+      "url": "https://insidehousing.co.uk/home/the-government-must-avoid-snatching-defeat-from-the-jaws-of-victory-100213",
+      "published": "2026-12-18T11:50:00+00:00",
+      "kind": "news",
+      "excerpt": "There is much to like about the government’s approach to housing, but inconvenient truths should not be ignored, warns Lifestone Homes CEO Matthew Bailes",
+      "importance": "Medium",
+      "summary": "There is much to like about the government’s approach to housing, but inconvenient truths should not be ignored, warns Lifestone Homes CEO Matthew Bailes",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Lifestone Homes CEO Matthew",
+        "Bailes"
+      ],
+      "locations": []
+    },
+    {
+      "id": "65b2e8b16e3c",
+      "title": "Welfare cap report: December 2026",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/publications/welfare-cap-report-december-2026",
+      "published": "2026-12-18T11:18:14+00:00",
+      "kind": "data",
+      "excerpt": "An annual report on the welfare cap.",
+      "importance": "Medium",
+      "summary": "An annual report on the welfare cap.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Welfare"
+      ],
+      "locations": []
+    },
+    {
+      "id": "3fc631b3e3dd",
+      "title": "Riverside secures £225m for retrofit plans",
+      "source": "Inside Housing",
+      "source_key": "inside_housing",
+      "url": "https://insidehousing.co.uk/home/riverside-secures-225m-for-retrofit-plans-100236",
+      "published": "2026-12-18T11:04:47+00:00",
+      "kind": "news",
+      "excerpt": "The Housing Finance Corporation has raised £225m of long-term finance for the Riverside Group under its retrofit programme with the National Wealth Fund",
+      "importance": "Medium",
+      "summary": "The Housing Finance Corporation has raised £225m of long-term finance for the Riverside Group under its retrofit programme with the National Wealth Fund",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Riverside",
+        "The Housing Finance Corporation",
+        "Riverside Group",
+        "National Wealth Fund"
+      ],
+      "locations": []
+    },
+    {
+      "id": "83fac6c58a99",
+      "title": "Gawsworth plans filed with Cheshire East",
+      "source": "Place North West",
+      "source_key": "place_north_west",
+      "url": "https://placenorthwest.co.uk/gawsworth-plans-filed-with-cheshire-east",
+      "published": "2026-12-18T10:41:33+00:00",
+      "kind": "news",
+      "excerpt": "Ede & Ravenscroft Holdings is the applicant, proposing 47 affordable homes in a total of 104 residences pitched for the village between Macclesfield and Congleton. The post Gawsworth plans filed with Cheshire East appeared first on Place North West .",
+      "importance": "Medium",
+      "summary": "Ede & Ravenscroft Holdings is the applicant, proposing 47 affordable homes in a total of 104 residences pitched for the village between Macclesfield and Congleton. The post Gawsworth plans filed with Cheshire East appear",
+      "why_it_matters": "",
+      "themes": [
+        "Affordable housing"
+      ],
+      "companies": [
+        "Gawsworth",
+        "Cheshire East. Ede",
+        "Ravenscroft Holdings",
+        "Macclesfield and Congleton. The"
+      ],
+      "locations": []
+    },
+    {
+      "id": "8944da994e74",
+      "title": "Consent for McGoff’s pub-adjacent Manchester resi finally granted",
+      "source": "Place North West",
+      "source_key": "place_north_west",
+      "url": "https://placenorthwest.co.uk/consent-for-mcgoffs-pub-adjacent-manchester-resi-finally-granted",
+      "published": "2026-12-18T10:15:55+00:00",
+      "kind": "news",
+      "excerpt": "The developer overcame pushback from the Marble Arch pub to secure consent for 153 flats on a site next door to the popular Rochdale Road establishment. The post Consent for McGoff’s pub-adjacent Manchester resi finally granted appeared first on Place North West .",
+      "importance": "Medium",
+      "summary": "The developer overcame pushback from the Marble Arch pub to secure consent for 153 flats on a site next door to the popular Rochdale Road establishment. The post Consent for McGoff’s pub-adjacent Manchester resi finally ",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Consent",
+        "McGoff’s",
+        "Manchester",
+        "Marble Arch"
+      ],
+      "locations": []
+    },
+    {
+      "id": "479b6b6d8be6",
+      "title": "Exploring skills needs in England: a qualitative study",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/publications/exploring-skills-needs-in-england-a-qualitative-study",
+      "published": "2026-12-18T10:10:04+00:00",
+      "kind": "data",
+      "excerpt": "This report explores skills mismatches across sectors and areas in England using qualitative research with employers, providers and local stakeholders.",
+      "importance": "Medium",
+      "summary": "This report explores skills mismatches across sectors and areas in England using qualitative research with employers, providers and local stakeholders.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Exploring"
+      ],
+      "locations": []
+    },
+    {
+      "id": "0a93c47f7dd4",
+      "title": "National non-domestic rates collected by councils in England: 2022 to 2023",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/statistics/national-non-domestic-rates-collected-by-councils-in-england-2022-to-2023",
+      "published": "2026-12-18T09:34:00+00:00",
+      "kind": "data",
+      "excerpt": "Details of the national non-domestic rates collected by local authorities in the financial year 2022 to 2023 using provisional pre-audit data.",
+      "importance": "Medium",
+      "summary": "Details of the national non-domestic rates collected by local authorities in the financial year 2022 to 2023 using provisional pre-audit data.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "National",
+        "Details"
+      ],
+      "locations": []
+    },
+    {
+      "id": "103e008a4dee",
+      "title": "National non-domestic rates collected by councils in England: 2021 to 2022",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/statistics/national-non-domestic-rates-collected-by-councils-in-england-2021-to-2022",
+      "published": "2026-12-18T09:33:55+00:00",
+      "kind": "data",
+      "excerpt": "Details of the national non-domestic rates collected by local authorities in the financial year 2021 to 2022 using provisional pre-audit data.",
+      "importance": "Medium",
+      "summary": "Details of the national non-domestic rates collected by local authorities in the financial year 2021 to 2022 using provisional pre-audit data.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "National",
+        "Details"
+      ],
+      "locations": []
+    },
+    {
+      "id": "8db5fbc0f9c4",
+      "title": "National non-domestic rates collected by councils in England: 2020 to 2021",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/statistics/national-non-domestic-rates-collected-by-councils-in-england-2020-to-2021",
+      "published": "2026-12-18T09:33:50+00:00",
+      "kind": "data",
+      "excerpt": "Details of the national non-domestic rates collected by local authorities in the financial year 2020 to 2021.",
+      "importance": "Medium",
+      "summary": "Details of the national non-domestic rates collected by local authorities in the financial year 2020 to 2021.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "National",
+        "Details"
+      ],
+      "locations": []
+    },
+    {
+      "id": "78f40955d93b",
+      "title": "National Survey of Businesses wave 1: June to August 2026",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/statistics/national-survey-of-businesses-wave-1-june-to-august-2026",
+      "published": "2026-12-18T09:30:11+00:00",
+      "kind": "data",
+      "excerpt": "Official Statistics publication of National Survey of Businesses wave 1 results: fieldwork completed from June to August 2026.",
+      "importance": "Medium",
+      "summary": "Official Statistics publication of National Survey of Businesses wave 1 results: fieldwork completed from June to August 2026.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "National Survey of Businesses",
+        "Official Statistics"
+      ],
+      "locations": []
+    },
+    {
+      "id": "994d12e66733",
+      "title": "October to November 2026 EWNI landings: provisional data",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/statistics/october-to-november-2026-ewni-landings-provisional-data",
+      "published": "2026-12-18T09:30:03+00:00",
+      "kind": "data",
+      "excerpt": "Landings by English, Welsh, Northern Irish (EWNI) and Crown Dependency (CD) vessels into the UK and abroad, and by foreign vessels into England, Wales and Northern Ireland: provisional data",
+      "importance": "Medium",
+      "summary": "Landings by English, Welsh, Northern Irish (EWNI) and Crown Dependency (CD) vessels into the UK and abroad, and by foreign vessels into England, Wales and Northern Ireland: provisional data",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "EWNI",
+        "Landings",
+        "English",
+        "Welsh"
+      ],
+      "locations": []
+    },
+    {
+      "id": "f15b289ba680",
+      "title": "Monthly Sea Fisheries Statistics October and November 2026 EWNI landings",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/statistics/monthly-sea-fisheries-statistics-october-and-november-2026-ewni-landings",
+      "published": "2026-12-18T09:30:03+00:00",
+      "kind": "data",
+      "excerpt": "Landings by English, Welsh, Northern Irish (EWNI) and Crown Dependency (CD) vessels into the UK and abroad, and by foreign vessels into England, Wales and Northern Ireland: provisional data",
+      "importance": "Medium",
+      "summary": "Landings by English, Welsh, Northern Irish (EWNI) and Crown Dependency (CD) vessels into the UK and abroad, and by foreign vessels into England, Wales and Northern Ireland: provisional data",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Monthly Sea Fisheries Statistics",
+        "October and November",
+        "EWNI",
+        "Landings"
+      ],
+      "locations": []
+    },
+    {
+      "id": "6de01fa3461c",
+      "title": "National balance sheet estimates for the UK: 2026",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/statistics/national-balance-sheet-estimates-for-the-uk-2026",
+      "published": "2026-12-18T09:30:01+00:00",
+      "kind": "data",
+      "excerpt": "…Annual estimates of the market value of financial and non-financial assets for the UK, providing a measure of the nation's wealth.…",
+      "importance": "Medium",
+      "summary": "…Annual estimates of the market value of financial and non-financial assets for the UK, providing a measure of the nation's wealth.…",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "National",
+        "Annual"
+      ],
+      "locations": []
+    },
+    {
+      "id": "33708c9e1527",
+      "title": "Auditors raise serious concerns over council’s lending to its housing companies as loan balance reaches £80.5m",
+      "source": "Inside Housing",
+      "source_key": "inside_housing",
+      "url": "https://insidehousing.co.uk/home/auditors-raise-serious-concerns-over-councils-lending-to-its-housing-companies-as-loan-balance-reaches-805m-100227",
+      "published": "2026-12-18T09:11:12+00:00",
+      "kind": "news",
+      "excerpt": "External auditors have raised serious concerns over Wiltshire Council’s “poor governance” regarding its investment in its housing companies",
+      "importance": "Medium",
+      "summary": "External auditors have raised serious concerns over Wiltshire Council’s “poor governance” regarding its investment in its housing companies",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Auditors",
+        "External",
+        "Wiltshire Council’s"
+      ],
+      "locations": []
+    },
+    {
+      "id": "c3f6d7f93b5a",
+      "title": "Property industry leaders reveal their 2027 market predictions",
       "source": "Property Industry Eye",
       "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/fca-relaxes-mortgage-rules-in-bid-to-widen-access-to-home-ownership",
-      "published": "2026-12-17T02:24:45+00:00",
+      "url": "https://propertyindustryeye.com/property-industry-leaders-reveal-their-2027-market-predictions",
+      "published": "2026-12-18T00:20:21+00:00",
       "kind": "news",
-      "excerpt": "The FCA confirms six mortgage rule changes aimed at widening access for first-time buyers, older borrowers and the self-employed",
+      "excerpt": "Property industry leaders reveal their 2027 market predictions",
       "importance": "Medium",
-      "summary": "The FCA confirms six mortgage rule changes aimed at widening access for first-time buyers, older borrowers and the self-employed",
+      "summary": "Property industry leaders reveal their 2027 market predictions",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Property"
+      ],
+      "locations": []
+    },
+    {
+      "id": "edddf818c836",
+      "title": "Opinion: BestAgent – a question of consent, manners and respect",
+      "source": "Property Industry Eye",
+      "source_key": "property_industry_eye",
+      "url": "https://propertyindustryeye.com/opinion-bestagent-a-question-of-consent-manners-and-respect",
+      "published": "2026-12-18T00:18:47+00:00",
+      "kind": "news",
+      "excerpt": "Robert May argues that the BestAgent controversy is not about technology, but about consent, data accuracy and respect for estate agents and their clients",
+      "importance": "Medium",
+      "summary": "Robert May argues that the BestAgent controversy is not about technology, but about consent, data accuracy and respect for estate agents and their clients",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Opinion",
+        "BestAgent",
+        "Robert May"
+      ],
+      "locations": []
+    },
+    {
+      "id": "0a4076cd599d",
+      "title": "Half of UK homes coming off the market fail to sell",
+      "source": "Property Industry Eye",
+      "source_key": "property_industry_eye",
+      "url": "https://propertyindustryeye.com/half-of-uk-homes-coming-off-the-market-fail-to-sell",
+      "published": "2026-12-18T00:17:03+00:00",
+      "kind": "news",
+      "excerpt": "What's currently happening in the UK property market?",
+      "importance": "Medium",
+      "summary": "What's currently happening in the UK property market?",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Half of UK",
+        "What's"
+      ],
+      "locations": []
+    },
+    {
+      "id": "860361636dbd",
+      "title": "UK mortgage lending forecast to hit highest level since 2007",
+      "source": "Property Industry Eye",
+      "source_key": "property_industry_eye",
+      "url": "https://propertyindustryeye.com/uk-mortgage-lending-forecast-to-hit-highest-level-since-2007",
+      "published": "2026-12-18T00:16:05+00:00",
+      "kind": "news",
+      "excerpt": "UK housing transactions are expected to increase next year",
+      "importance": "Medium",
+      "summary": "UK housing transactions are expected to increase next year",
       "why_it_matters": "",
       "themes": [
         "Interest rates & mortgages"
       ],
-      "companies": [
-        "The FCA"
-      ],
+      "companies": [],
       "locations": []
     },
     {
-      "id": "8f5b495a77e3",
-      "title": "Interest rates today: Housing market braces for potential rate hike",
+      "id": "0f49ce3b395f",
+      "title": "Burnham’s £60bn housing plan and landlord seizure powers divide industry",
       "source": "Property Industry Eye",
       "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/interest-rates-today-housing-market-braces-for-potential-rate-hike",
-      "published": "2026-12-17T00:34:11+00:00",
+      "url": "https://propertyindustryeye.com/burnhams-60bn-housing-plan-and-landlord-seizure-powers-divide-industry",
+      "published": "2026-12-18T00:10:31+00:00",
       "kind": "news",
-      "excerpt": "The Bank of England faces a finely balanced decision today as the housing market braces for a potential interest rate rise to 4.25%",
+      "excerpt": "Andy Burnham’s £60bn housing plan divides the property industry amid concerns over landlord seizures, planning delays and development viability",
       "importance": "Medium",
-      "summary": "The Bank of England faces a finely balanced decision today as the housing market braces for a potential interest rate rise to 4.25%",
+      "summary": "Andy Burnham’s £60bn housing plan divides the property industry amid concerns over landlord seizures, planning delays and development viability",
       "why_it_matters": "",
       "themes": [
-        "Interest rates & mortgages"
+        "Planning policy",
+        "Residential investment"
       ],
       "companies": [
-        "Interest",
-        "Housing",
-        "The Bank of England"
+        "Burnham’s",
+        "Andy Burnham’s"
       ],
       "locations": []
     },
     {
-      "id": "b05f1cb76800",
-      "title": "Estate agents face tougher negotiations as housing market activity softens",
+      "id": "343283976fff",
+      "title": "Zoopla ramps up advertising spend by more than 30% in battle for instructions",
       "source": "Property Industry Eye",
       "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/estate-agents-face-tougher-negotiations-as-housing-market-activity-softens",
-      "published": "2026-12-17T00:26:28+00:00",
+      "url": "https://propertyindustryeye.com/zoopla-ramps-up-advertising-spend-by-more-than-30-in-battle-for-instructions",
+      "published": "2026-12-18T00:08:40+00:00",
       "kind": "news",
-      "excerpt": "Sales activity softens and vendors face growing pricing pressure, while eight prospective tenants compete for every available rental property",
+      "excerpt": "Zoopla is increasing its national advertising spend as it targets prospective sellers and buyers ahead of the January housing market",
       "importance": "Medium",
-      "summary": "Sales activity softens and vendors face growing pricing pressure, while eight prospective tenants compete for every available rental property",
+      "summary": "Zoopla is increasing its national advertising spend as it targets prospective sellers and buyers ahead of the January housing market",
       "why_it_matters": "",
-      "themes": [],
+      "themes": [
+        "Housing supply"
+      ],
       "companies": [
-        "Estate",
-        "Sales"
+        "Zoopla"
       ],
       "locations": []
     },
     {
-      "id": "21d3b3ee3c8b",
-      "title": "House price growth slows as agents warn sellers to get real on pricing",
-      "source": "Property Industry Eye",
-      "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/house-price-growth-slows-as-agents-warn-sellers-to-get-real-on-pricing",
-      "published": "2026-12-17T00:22:38+00:00",
+      "id": "a20061c97fd3",
+      "title": "New Year mortgage shock as some repayments rise 50%",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/new-year-mortgage-shock-as-some-repayments-rise-50",
+      "published": "2026-12-18T00:08:00+00:00",
       "kind": "news",
-      "excerpt": "Vendors urged to be realistic",
+      "excerpt": "Hundreds of thousands of homeowners could face a £308 (49%) increase in their monthly mortgage repayments from February 2027. This is despite yesterday’s surprise ‘hold’ decision by the Bank of England. An analysis of Financial Conduct Authority (FCA) data by a mortgage service found that 236,359 fixed mortgage deals are due to expire in January, […]",
       "importance": "Medium",
-      "summary": "Vendors urged to be realistic",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "House",
-        "Vendors"
-      ],
-      "locations": []
-    },
-    {
-      "id": "a2a1c8441783",
-      "title": "Government plans to seize neglected rental properties spark backlash from landlords",
-      "source": "Property Industry Eye",
-      "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/government-plans-to-seize-neglected-rental-properties-spark-backlash-from-landlords",
-      "published": "2026-12-17T00:18:26+00:00",
-      "kind": "news",
-      "excerpt": "Blank cheque to seize private property?",
-      "importance": "Medium",
-      "summary": "Blank cheque to seize private property?",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Blank"
-      ],
-      "locations": []
-    },
-    {
-      "id": "01cd125f9eb8",
-      "title": "Nine in 10 mortgage lenders hike SVRs as fixed rates fall",
-      "source": "Property Industry Eye",
-      "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/nine-in-10-mortgage-lenders-hike-svrs-as-fixed-rates-fall",
-      "published": "2026-12-17T00:14:43+00:00",
-      "kind": "news",
-      "excerpt": "Nine in 10 mortgage lenders have raised revert rates, while fixed mortgage rates fall. Switching deals could save borrowers more than £2,600 a year",
-      "importance": "Medium",
-      "summary": "Nine in 10 mortgage lenders have raised revert rates, while fixed mortgage rates fall. Switching deals could save borrowers more than £2,600 a year",
+      "summary": "Hundreds of thousands of homeowners could face a £308 (49%) increase in their monthly mortgage repayments from February 2027. This is despite yesterday’s surprise ‘hold’ decision by the Bank of England. An analysis of Fi",
       "why_it_matters": "",
       "themes": [
         "Interest rates & mortgages",
         "Residential investment"
       ],
       "companies": [
-        "Nine",
-        "SVRs",
-        "Switching"
+        "New Year",
+        "Hundreds",
+        "Bank of England. An",
+        "Financial Conduct Authority"
       ],
       "locations": []
     },
     {
-      "id": "1d190d41f0bf",
-      "title": "Letting agency doubles managed portfolio with acquisition",
+      "id": "c52243d87009",
+      "title": "AML in 2027: What estate agents need to prepare for",
       "source": "Property Industry Eye",
       "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/letting-agency-doubles-managed-portfolio-with-acquisition",
-      "published": "2026-12-17T00:12:03+00:00",
+      "url": "https://propertyindustryeye.com/aml-in-2027-what-estate-agents-need-to-prepare-for",
+      "published": "2026-12-18T00:06:41+00:00",
       "kind": "news",
-      "excerpt": "Further acquisitions on the agenda",
+      "excerpt": "Estate agents can prepare for AML compliance changes in 2027 with a free webinar examining regulatory developments, enforcement and emerging risks",
       "importance": "Medium",
-      "summary": "Further acquisitions on the agenda",
-      "why_it_matters": "",
-      "themes": [
-        "Residential investment"
-      ],
-      "companies": [
-        "Letting",
-        "Further"
-      ],
-      "locations": []
-    },
-    {
-      "id": "30bd9bcd0363",
-      "title": "Phil Spencer – why I’m optimistic about 2027",
-      "source": "Estate Agent Today",
-      "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/phil-spencer-why-im-optimistic-about-2027",
-      "published": "2026-12-17T00:07:00+00:00",
-      "kind": "news",
-      "excerpt": "It’s been a challenging year for agents and the rest of the property industry, but I’m very much a glass-half-full person, so I’m hoping things will improve in 2027. And top of my New Year’s resolutions is a redoubling of my efforts for shorter transaction times. Everyone across the industry wants this, and it will […]",
-      "importance": "Medium",
-      "summary": "It’s been a challenging year for agents and the rest of the property industry, but I’m very much a glass-half-full person, so I’m hoping things will improve in 2027. And top of my New Year’s resolutions is a redoubling o",
+      "summary": "Estate agents can prepare for AML compliance changes in 2027 with a free webinar examining regulatory developments, enforcement and emerging risks",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "Phil Spencer",
-        "It’s",
-        "New Year’s",
-        "Everyone"
+        "What",
+        "Estate"
       ],
       "locations": []
     },
     {
-      "id": "0071e41bd759",
-      "title": "Goodlord launches new tools to help agents manage landlord registration",
-      "source": "Property Industry Eye",
-      "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/goodlord-launches-new-tools-to-help-agents-manage-landlord-registration",
-      "published": "2026-12-17T00:06:33+00:00",
+      "id": "c4a83b41f42b",
+      "title": "Zoopla boosts budget for seasonal marketing blitz",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/zoopla-increases-budget-for-seasonal-marketing-campaign",
+      "published": "2026-12-18T00:06:00+00:00",
       "kind": "news",
-      "excerpt": "Goodlord introduces new tools to help letting agents and landlords manage registration and compliance under the mandatory rental property database",
+      "excerpt": "Zoopla is today launching a national marketing campaign with marketing spend that’s 30% higher than last year. The portal claims its ‘Just Ask Zoopla’ campaign will reach over 80% of UK adults by New Year’s Day and encourages homeowners to understand what their property is worth, explore their moving options and connect with local agents. […]",
       "importance": "Medium",
-      "summary": "Goodlord introduces new tools to help letting agents and landlords manage registration and compliance under the mandatory rental property database",
+      "summary": "Zoopla is today launching a national marketing campaign with marketing spend that’s 30% higher than last year. The portal claims its ‘Just Ask Zoopla’ campaign will reach over 80% of UK adults by New Year’s Day and encou",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "Goodlord"
+        "Zoopla",
+        "Just Ask Zoopla",
+        "New Year’s Day"
       ],
       "locations": []
     },
     {
-      "id": "41a9091c31db",
-      "title": "Interest rate crunch decision on a knife edge",
+      "id": "c6113a8c1f45",
+      "title": "Agency reveals new leader for key London office",
       "source": "Estate Agent Today",
       "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/interest-rate-crunch-decision-on-a-knife-edge",
-      "published": "2026-12-17T00:06:00+00:00",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agency-reveals-new-leader-for-key-london-office",
+      "published": "2026-12-18T00:06:00+00:00",
       "kind": "news",
-      "excerpt": "The Bank of England faces a knife-edge decision on interest rates today, following better-than-expected inflation figures yesterday. Some analysts say this has tipped the balance further in favour of an interest rate hold. This is despite markets pricing in roughly a 75% chance of a 25-basis-point hike. A statement from analysts Rathbones, citing individual rate […]",
+      "excerpt": "He has 18 years experience in the industry",
       "importance": "Medium",
-      "summary": "The Bank of England faces a knife-edge decision on interest rates today, following better-than-expected inflation figures yesterday. Some analysts say this has tipped the balance further in favour of an interest rate hol",
-      "why_it_matters": "",
-      "themes": [
-        "Interest rates & mortgages"
-      ],
-      "companies": [
-        "Interest",
-        "The Bank of England",
-        "Some",
-        "Rathbones"
-      ],
-      "locations": []
-    },
-    {
-      "id": "936f477ccd47",
-      "title": "Agents named as new recruits to advisory board",
-      "source": "Estate Agent Today",
-      "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agents-named-as-new-recruits-to-advisory-board",
-      "published": "2026-12-17T00:04:00+00:00",
-      "kind": "news",
-      "excerpt": "Fine & Country has named its latest National Advisory Council members, deciding on the brand’s main policies. They serve for two years from January 2027. Managing director Nicky Stevenson says: “The National Advisory Council … gives us the opportunity to draw on the wealth of experience, knowledge and expertise within Fine & Country, ensuring that […]",
-      "importance": "Medium",
-      "summary": "Fine & Country has named its latest National Advisory Council members, deciding on the brand’s main policies. They serve for two years from January 2027. Managing director Nicky Stevenson says: “The National Advisory Cou",
+      "summary": "He has 18 years experience in the industry",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "Agents",
-        "Fine",
-        "Country",
-        "National Advisory Council"
-      ],
-      "locations": []
-    },
-    {
-      "id": "6ffc54bf61d8",
-      "title": "Prime London market shows chronic underperformance again",
-      "source": "Estate Agent Today",
-      "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/prime-london-market-shows-chronic-underperformance-again",
-      "published": "2026-12-17T00:03:00+00:00",
-      "kind": "news",
-      "excerpt": "Property data firm LonRes says the prime London sales market remains subdued and values continue to fall. Average achieved sold prices in November fell by 7.3% on an annual basis in November. Compared to 2017-2019 (pre-pandemic) levels, values were 9.5% lower. There were 23.0% fewer sales transactions in November than a year earlier and 22.4% […]",
-      "importance": "Medium",
-      "summary": "Property data firm LonRes says the prime London sales market remains subdued and values continue to fall. Average achieved sold prices in November fell by 7.3% on an annual basis in November. Compared to 2017-2019 (pre-p",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Prime London",
-        "Property",
-        "LonRes",
+        "Agency",
         "London"
       ],
       "locations": []
     },
     {
-      "id": "92bee8ec5ffc",
-      "title": "Large letting agencies outpace smaller rivals as new lets rise by 6%",
-      "source": "Property Industry Eye",
-      "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/large-letting-agencies-outpace-smaller-rivals-as-new-lets-rise-by-6",
-      "published": "2026-12-17T00:02:22+00:00",
-      "kind": "news",
-      "excerpt": "Lettings market growth masks widening gap between agents",
-      "importance": "Medium",
-      "summary": "Lettings market growth masks widening gap between agents",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Large",
-        "Lettings"
-      ],
-      "locations": []
-    },
-    {
-      "id": "4f8e7ab9cc62",
-      "title": "Price dip in 2027 as recovery must wait, warns major agency",
+      "id": "986efab678c2",
+      "title": "Prepare for 2027 with pre-Christmas agents webinar",
       "source": "Estate Agent Today",
       "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/price-dip-in-2027-as-recovery-must-wait-warns-major-agency",
-      "published": "2026-12-17T00:01:00+00:00",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/prepare-for-2027-with-pre-christmas-webinar-next-week",
+      "published": "2026-12-18T00:05:00+00:00",
       "kind": "news",
-      "excerpt": "Jackson Stops has made its annual forecast for the year ahead",
+      "excerpt": "Managed services provider Coadjute is hosting a free webinar on Tuesday, 22 December to help agents navigate the compliance landscape in 2027. Looking ahead to 2027, there are several important developments on the horizon, including the Financial Action Task Force’s assessment of the UK’s anti-money laundering regime, reform of AML supervision and government proposals to […]",
       "importance": "Medium",
-      "summary": "Jackson Stops has made its annual forecast for the year ahead",
+      "summary": "Managed services provider Coadjute is hosting a free webinar on Tuesday, 22 December to help agents navigate the compliance landscape in 2027. Looking ahead to 2027, there are several important developments on the horizo",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "Price",
-        "Jackson Stops"
+        "Prepare",
+        "Christmas",
+        "Managed",
+        "Coadjute"
       ],
       "locations": []
     },
     {
-      "id": "9aac2e0c9ebc",
-      "title": "Leasehold reforms could cost councils £512m",
+      "id": "8b8493a5e3c1",
+      "title": "Mortgage shock looms for 236,000 households as fixed-rate deals expire",
       "source": "Property Industry Eye",
       "source_key": "property_industry_eye",
-      "url": "https://propertyindustryeye.com/leasehold-reforms-could-cost-councils-512m",
-      "published": "2026-12-17T00:00:25+00:00",
+      "url": "https://propertyindustryeye.com/mortgage-shock-looms-for-236000-households-as-fixed-rate-deals-expire",
+      "published": "2026-12-18T00:04:23+00:00",
       "kind": "news",
-      "excerpt": "Landlords stand to benefit from leasehold reforms at councils’ expense",
+      "excerpt": "More than 236,000 fixed-rate mortgages expire in January, with borrowers facing potential repayment increases of 49%",
       "importance": "Medium",
-      "summary": "Landlords stand to benefit from leasehold reforms at councils’ expense",
+      "summary": "More than 236,000 fixed-rate mortgages expire in January, with borrowers facing potential repayment increases of 49%",
       "why_it_matters": "",
       "themes": [
+        "Interest rates & mortgages",
         "Residential investment"
       ],
       "companies": [
-        "Leasehold",
-        "Landlords"
+        "Mortgage",
+        "More"
       ],
       "locations": []
     },
     {
-      "id": "b5fcca6f5b94",
-      "title": "Another blow to Burnham’s Your First Home scheme",
+      "id": "6b6ba8cf7392",
+      "title": "RICS welcomes Burnham’s plan but Propertymark luke-warm",
       "source": "Estate Agent Today",
       "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/another-blow-to-burnhams-your-first-home-scheme",
-      "published": "2026-12-17T00:00:00+00:00",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/rics-welcomes-burnhams-plan-but-propertymark-luke-warm",
+      "published": "2026-12-18T00:04:00+00:00",
       "kind": "news",
-      "excerpt": "Buyers put down a 2.5% deposit and the government lends 20% as an equity loan,",
+      "excerpt": "The government insists the plan is fully funded",
       "importance": "Medium",
-      "summary": "Buyers put down a 2.5% deposit and the government lends 20% as an equity loan,",
+      "summary": "The government insists the plan is fully funded",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "Another",
-        "Burnham’s Your First Home",
-        "Buyers"
+        "RICS",
+        "Burnham’s",
+        "Propertymark"
       ],
       "locations": []
     },
     {
-      "id": "34ddbd495ee4",
-      "title": "Councils to get powers to purchase poor quality private rental homes",
+      "id": "4f26a265d9e5",
+      "title": "Housing market warning given by leading bank",
       "source": "Estate Agent Today",
       "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/councils-to-get-powers-to-purchase-poor-quality-private-rental-homes",
-      "published": "2026-12-16T11:31:16+00:00",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/housing-market-warning-given-by-leading-bank",
+      "published": "2026-12-18T00:02:00+00:00",
       "kind": "news",
-      "excerpt": "The government is to make it easier for councils to compulsorily purchase private rental homes which have been left empty or unsafe. In tomorrow’s Ten Year Plan, Prime Minister Andy Burnham is to announce that where privately rented homes “continue to fail to meet decent or safe standards” councils will now find it easier to […]",
+      "excerpt": "UK house prices fell by -0.7% over the year to an average of £297,055 according to Lloyds Bank. And it warns they will rise modestly in 2027, by between 0% and 3% – less than the current rate of inflation. Andrew Asaam, Mortgages Director at Lloyds, says: “[2026] began with hopes that lower interest rates […]",
       "importance": "Medium",
-      "summary": "The government is to make it easier for councils to compulsorily purchase private rental homes which have been left empty or unsafe. In tomorrow’s Ten Year Plan, Prime Minister Andy Burnham is to announce that where priv",
+      "summary": "UK house prices fell by -0.7% over the year to an average of £297,055 according to Lloyds Bank. And it warns they will rise modestly in 2027, by between 0% and 3% – less than the current rate of inflation. Andrew Asaam, ",
+      "why_it_matters": "",
+      "themes": [
+        "Interest rates & mortgages",
+        "Residential investment"
+      ],
+      "companies": [
+        "Housing",
+        "Lloyds Bank. And",
+        "Andrew Asaam",
+        "Mortgages Director"
+      ],
+      "locations": []
+    },
+    {
+      "id": "67af5819d781",
+      "title": "PEXA processes £500m in UK property transactions",
+      "source": "Property Industry Eye",
+      "source_key": "property_industry_eye",
+      "url": "https://propertyindustryeye.com/pexa-processes-500m-in-uk-property-transactions",
+      "published": "2026-12-18T00:00:20+00:00",
+      "kind": "news",
+      "excerpt": "PEXA has processed more than £500m in UK property transactions, with some NatWest remortgages completing within two working days of a mortgage offer",
+      "importance": "Medium",
+      "summary": "PEXA has processed more than £500m in UK property transactions, with some NatWest remortgages completing within two working days of a mortgage offer",
+      "why_it_matters": "",
+      "themes": [
+        "Interest rates & mortgages",
+        "Residential investment"
+      ],
+      "companies": [
+        "PEXA",
+        "NatWest"
+      ],
+      "locations": []
+    },
+    {
+      "id": "a4a7a043e307",
+      "title": "‘The focus must be on delivering’ | Reaction to PM’s 10-year plan",
+      "source": "Place North West",
+      "source_key": "place_north_west",
+      "url": "https://placenorthwest.co.uk/the-focus-must-be-on-delivering-reaction-to-pms-10-year-plan",
+      "published": "2026-12-17T20:17:20+00:00",
+      "kind": "news",
+      "excerpt": "Investments in social housing, devolution and deeper plans to rewire the state have been welcomed by industry insiders. But turning the government's political ambitions into action may cause long-term headaches for Andy Burnham. The post ‘The focus must be on delivering’ | Reaction to PM’s 10-year plan appeared first on Place North West .",
+      "importance": "Medium",
+      "summary": "Investments in social housing, devolution and deeper plans to rewire the state have been welcomed by industry insiders. But turning the government's political ambitions into action may cause long-term headaches for Andy ",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment",
+        "Regional development"
+      ],
+      "companies": [
+        "Reaction",
+        "PM’s",
+        "Investments",
+        "Andy Burnham. The"
+      ],
+      "locations": []
+    },
+    {
+      "id": "22348a3cf5fd",
+      "title": "Tishman Speyer Enters UK BTR Market: The London Deal Sheet",
+      "source": "Bisnow UK",
+      "source_key": "bisnow_uk",
+      "url": "https://bisnow.com/news/london/deal-sheet/tishman-speyer-enters-uk-btr-market-this-week-s-london-deal-sheet",
+      "published": "2026-12-17T19:46:57+00:00",
+      "kind": "news",
+      "excerpt": "Tishman Speyer entered the UK build-to-rent market with 355 Milton Keynes apartments. Explore the latest London property deals and developments.",
+      "importance": "Medium",
+      "summary": "Tishman Speyer entered the UK build-to-rent market with 355 Milton Keynes apartments. Explore the latest London property deals and developments.",
+      "why_it_matters": "",
+      "themes": [
+        "Build-to-rent",
+        "Residential investment"
+      ],
+      "companies": [
+        "Tishman Speyer Enters UK",
+        "BTR Market",
+        "The London Deal Sheet",
+        "Tishman Speyer"
+      ],
+      "locations": []
+    },
+    {
+      "id": "259e83808e99",
+      "title": "Real Estate Rises On Rate Relief And £20B Housing Boost",
+      "source": "Bisnow UK",
+      "source_key": "bisnow_uk",
+      "url": "https://bisnow.com/news/london/economy/real-estate-rises-on-rate-relief-and-pound20b-housing-boost",
+      "published": "2026-12-17T18:04:01+00:00",
+      "kind": "news",
+      "excerpt": "UK property stocks rise as the Bank of England holds rates at 4% and the government announces an extra £20B for social housing.",
+      "importance": "Medium",
+      "summary": "UK property stocks rise as the Bank of England holds rates at 4% and the government announces an extra £20B for social housing.",
+      "why_it_matters": "",
+      "themes": [
+        "Interest rates & mortgages",
+        "Residential investment"
+      ],
+      "companies": [
+        "Real Estate Rises On",
+        "Rate Relief And",
+        "Housing Boost. UK",
+        "Bank of England"
+      ],
+      "locations": []
+    },
+    {
+      "id": "e5d4bc670aa7",
+      "title": "Stocktons redevelopment approved after councillor demands met",
+      "source": "Place North West",
+      "source_key": "place_north_west",
+      "url": "https://placenorthwest.co.uk/stocktons-redevelopment-approved-after-councillor-demands-met",
+      "published": "2026-12-17T15:55:33+00:00",
+      "kind": "news",
+      "excerpt": "Concessions secured by Piccadilly ward councillors were key to Relentless obtaining consent for the scheme, which features a 45-storey tower. However, residents living in a building next door say they felt abandoned by their elected members. The post Stocktons redevelopment approved after councillor demands met appeared first on Place North West .",
+      "importance": "Medium",
+      "summary": "Concessions secured by Piccadilly ward councillors were key to Relentless obtaining consent for the scheme, which features a 45-storey tower. However, residents living in a building next door say they felt abandoned by t",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "Councils",
-        "Ten Year Plan",
-        "Prime Minister Andy Burnham"
+        "Stocktons",
+        "Concessions",
+        "Piccadilly",
+        "Relentless"
+      ],
+      "locations": []
+    },
+    {
+      "id": "74ec1f137782",
+      "title": "RSH fees rise for fourth year in a row",
+      "source": "Inside Housing",
+      "source_key": "inside_housing",
+      "url": "https://insidehousing.co.uk/home/rsh-fees-rise-for-fourth-year-in-a-row-100226",
+      "published": "2026-12-17T15:05:08+00:00",
+      "kind": "news",
+      "excerpt": "For the fourth year in a row, the Regulator of Social Housing has increased the annual fees paid to it by landlords.",
+      "importance": "Medium",
+      "summary": "For the fourth year in a row, the Regulator of Social Housing has increased the annual fees paid to it by landlords.",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Regulator of Social Housing"
+      ],
+      "locations": []
+    },
+    {
+      "id": "f23c67bfc1fe",
+      "title": "Ryebank Fields can be built on, Manchester decides",
+      "source": "Place North West",
+      "source_key": "place_north_west",
+      "url": "https://placenorthwest.co.uk/ryebank-fields-can-be-built-on-manchester-decides",
+      "published": "2026-12-17T14:49:22+00:00",
+      "kind": "news",
+      "excerpt": "After years of spirited opposition, campaigners against plans for 120 homes on the 10-acre site on the Trafford/Manchester border were left deflated after the application was approved in a little over half an hour. The post Ryebank Fields can be built on, Manchester decides appeared first on Place North West .",
+      "importance": "Medium",
+      "summary": "After years of spirited opposition, campaigners against plans for 120 homes on the 10-acre site on the Trafford/Manchester border were left deflated after the application was approved in a little over half an hour. The p",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Ryebank Fields",
+        "Manchester",
+        "After",
+        "Trafford"
+      ],
+      "locations": []
+    },
+    {
+      "id": "8d55897ca8f4",
+      "title": "Agents react to unexpected interest rate news",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agents-react-to-unexpected-interest-rate-news",
+      "published": "2026-12-17T12:01:37+00:00",
+      "kind": "news",
+      "excerpt": "The Bank of England has held the interest rate at 4%. It’s an unexpected move, with markets indicating there was a 75% chance of the rates being raised to 4.25%. Analysts had been expecting an increase with a looming spike in inflation on the cards in the new year. Agents have reacted to today’s unexpected […]",
+      "importance": "Medium",
+      "summary": "The Bank of England has held the interest rate at 4%. It’s an unexpected move, with markets indicating there was a 75% chance of the rates being raised to 4.25%. Analysts had been expecting an increase with a looming spi",
+      "why_it_matters": "",
+      "themes": [
+        "Interest rates & mortgages"
+      ],
+      "companies": [
+        "Agents",
+        "The Bank of England",
+        "It’s",
+        "Analysts"
       ],
       "locations": []
     }
   ],
   "stats": {
-    "stories": 43,
+    "stories": 47,
     "critical": 0,
     "high": 0,
-    "medium": 43,
+    "medium": 47,
     "low": 0,
-    "sources_live": 6,
+    "sources_live": 7,
     "sources_total": 9,
     "by_source": [
       {
@@ -1066,19 +1184,23 @@
       },
       {
         "name": "Property Industry Eye",
-        "count": 11
+        "count": 9
       },
       {
         "name": "Estate Agent Today",
         "count": 7
       },
       {
-        "name": "Place North West",
-        "count": 5
+        "name": "Inside Housing",
+        "count": 6
       },
       {
-        "name": "Inside Housing",
-        "count": 3
+        "name": "Place North West",
+        "count": 6
+      },
+      {
+        "name": "Bisnow UK",
+        "count": 2
       }
     ]
   },
@@ -1142,15 +1264,11 @@
     {
       "source": "bisnow_uk",
       "name": "Bisnow UK",
-      "route": "failed",
-      "url": "https://www.bisnow.com/london",
-      "found": 0,
+      "route": "feed",
+      "url": "https://www.bisnow.com/london/rss",
+      "found": 2,
       "attempts": [
-        "feed https://www.bisnow.com/london/rss -> 0",
-        "feed https://www.bisnow.com/rss/london -> 0",
-        "feed https://www.bisnow.com/london/news/rss -> 0",
-        "feed https://www.bisnow.com/rss -> 0",
-        "scrape https://www.bisnow.com/london -> 0"
+        "feed https://www.bisnow.com/london/rss -> 2"
       ]
     },
     {
@@ -1158,9 +1276,9 @@
       "name": "Inside Housing",
       "route": "feed",
       "url": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
-      "found": 13,
+      "found": 11,
       "attempts": [
-        "feed https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10 -> 13"
+        "feed https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10 -> 11"
       ]
     },
     {
@@ -1244,9 +1362,9 @@
   ],
   "meta": {
     "rated": 0,
-    "unrated": 43,
+    "unrated": 47,
     "degraded": true,
-    "degraded_reason": "Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci7UegsrMLpLoi1LVNrcC'}",
+    "degraded_reason": "Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci9MMWdfgL4HiGak4usYb'}",
     "model": null
   }
 }
