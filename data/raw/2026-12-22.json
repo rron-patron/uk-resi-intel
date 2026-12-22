@@ -1,0 +1,791 @@
+{
+  "collected_at": "2026-12-22T15:24:36+00:00",
+  "date_london": "2026-12-22",
+  "counts": {
+    "seen_in_feeds": 80,
+    "new": 43,
+    "sources_live": 6,
+    "sources_total": 9
+  },
+  "source_health": [
+    {
+      "source": "bisnow_uk",
+      "name": "Bisnow UK",
+      "route": "failed",
+      "url": "https://www.bisnow.com/london",
+      "found": 0,
+      "attempts": [
+        "feed https://www.bisnow.com/london/rss -> 0",
+        "feed https://www.bisnow.com/rss/london -> 0",
+        "feed https://www.bisnow.com/london/news/rss -> 0",
+        "feed https://www.bisnow.com/rss -> 0",
+        "scrape https://www.bisnow.com/london -> 0"
+      ]
+    },
+    {
+      "source": "inside_housing",
+      "name": "Inside Housing",
+      "route": "feed",
+      "url": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
+      "found": 7,
+      "attempts": [
+        "feed https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10 -> 7"
+      ]
+    },
+    {
+      "source": "property_week_resi",
+      "name": "Property Week — Residential",
+      "route": "failed",
+      "url": "https://www.propertyweek.com/residential",
+      "found": 0,
+      "attempts": [
+        "feed https://www.propertyweek.com/rss -> 0",
+        "feed https://www.propertyweek.com/residential/rss -> 0",
+        "feed https://www.propertyweek.com/feed -> 0",
+        "scrape https://www.propertyweek.com/residential -> 0"
+      ]
+    },
+    {
+      "source": "place_north_west",
+      "name": "Place North West",
+      "route": "feed",
+      "url": "https://www.placenorthwest.co.uk/feed/",
+      "found": 11,
+      "attempts": [
+        "feed https://www.placenorthwest.co.uk/feed/ -> 11"
+      ]
+    },
+    {
+      "source": "property_industry_eye",
+      "name": "Property Industry Eye",
+      "route": "feed",
+      "url": "https://propertyindustryeye.com/feed/",
+      "found": 20,
+      "attempts": [
+        "feed https://propertyindustryeye.com/feed/ -> 20"
+      ]
+    },
+    {
+      "source": "estate_agent_today",
+      "name": "Estate Agent Today",
+      "route": "feed",
+      "url": "https://www.estateagenttoday.co.uk/newsfeeds",
+      "found": 12,
+      "attempts": [
+        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 12"
+      ]
+    },
+    {
+      "source": "landlordzone",
+      "name": "LandlordZONE",
+      "route": "failed",
+      "url": "https://www.landlordzone.co.uk/news",
+      "found": 0,
+      "attempts": [
+        "feed https://www.landlordzone.co.uk/news/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/blog/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/rss.xml -> 0",
+        "scrape https://www.landlordzone.co.uk/news -> 0"
+      ]
+    },
+    {
+      "source": "hm_land_registry",
+      "name": "HM Land Registry — UK HPI",
+      "route": "feed",
+      "url": "https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest",
+      "found": 20,
+      "attempts": [
+        "feed https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest -> 20"
+      ]
+    },
+    {
+      "source": "ons_housing",
+      "name": "ONS — Housing & Prices",
+      "route": "scrape",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications",
+      "found": 10,
+      "attempts": [
+        "feed https://www.ons.gov.uk/peoplepopulationandcommunity/housing/rss -> 0",
+        "feed https://www.ons.gov.uk/economy/inflationandpriceindices/rss -> 0",
+        "scrape https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications -> 10"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Inside Housing 2026 wrapped: the biggest housing stories of the year",
+      "url": "https://insidehousing.co.uk/home/inside-housing-2026-wrapped-the-biggest-housing-stories-of-the-year-100052",
+      "published": "2026-12-22T10:01:44+00:00",
+      "excerpt": "As 2026 draws to a close, do you remember what happened in housing news this year? Inside Housing takes a look back in time to see the most important stories and how we covered them for you",
+      "entities": [
+        "Inside Housing"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:44+00:00",
+      "id": "d92dfa6ade47"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Burnham’s 10-year plan: extra £20bn ringfenced for council housebuilding",
+      "url": "https://insidehousing.co.uk/home/burnhams-10-year-plan-extra-20bn-ringfenced-for-council-housebuilding-100221",
+      "published": "2026-12-22T10:00:52+00:00",
+      "excerpt": "The prime minister has announced an extra £20bn for council housebuilding as part of his 10-year plan",
+      "entities": [
+        "Burnham’s"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:44+00:00",
+      "id": "83899f3802d6"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Sign-off for Downing’s 29-storey Manchester PBSA",
+      "url": "https://placenorthwest.co.uk/sign-off-for-downings-29-storey-manchester-pbsa",
+      "published": "2026-12-22T14:36:54+00:00",
+      "excerpt": "Plans for the 555-bed student scheme were tabled in 2023 in place of a 322-unit co-living tower, which was granted consent in 2021. The post Sign-off for Downing’s 29-storey Manchester PBSA appeared first on Place North West .",
+      "entities": [
+        "Sign-off",
+        "Downing’s",
+        "Manchester PBSA. Plans",
+        "Manchester PBSA",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "20b894756142"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Great Places completes brownfield Rochdale project",
+      "url": "https://placenorthwest.co.uk/great-places-completes-brownfield-rochdale-project",
+      "published": "2026-12-22T12:39:04+00:00",
+      "excerpt": "The affordable element of Calico Grove in Castleton comprises 126 affordable homes, delivered in partnership with Vistry by the registered provider. The post Great Places completes brownfield Rochdale project appeared first on Place North West .",
+      "entities": [
+        "Great Places",
+        "Rochdale",
+        "Calico Grove",
+        "Castleton",
+        "Vistry",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "7ee768d46c24"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Hollins and partners seek Bury success",
+      "url": "https://placenorthwest.co.uk/hollins-and-partners-seek-bury-success",
+      "published": "2026-12-22T11:25:21+00:00",
+      "excerpt": "The land promoter is part of a team looking to establish outline consent for up to 350 homes off Walmersley Road. The post Hollins and partners seek Bury success appeared first on Place North West .",
+      "entities": [
+        "Hollins",
+        "Bury",
+        "Walmersley Road. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "35eaa0826538"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Stockport submits long-awaited local plan to government",
+      "url": "https://placenorthwest.co.uk/stockport-submits-long-awaited-local-plan-to-government",
+      "published": "2026-12-22T10:42:27+00:00",
+      "excerpt": "After a spatial framework rebellion, reprimands from the housing minister, and plenty of local handwringing, the authority has finally sent its updated local plan off for inspection. The post Stockport submits long-awaited local plan to government appeared first on Place North West .",
+      "entities": [
+        "Stockport",
+        "After",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "296121962895"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Work starts at trio of GM resi schemes",
+      "url": "https://placenorthwest.co.uk/work-starts-at-trio-of-gm-resi-schemes",
+      "published": "2026-12-22T10:38:42+00:00",
+      "excerpt": "Seddon has kicked off a 144-home affordable project in Salford, Views is up and running with 66 residences at the former Burnage Cricket Club, while Keepmoat and Jigsaw are combining on 194 dwellings in Openshaw. The post Work starts at trio of GM resi schemes appeared first on Place North West .",
+      "entities": [
+        "Work",
+        "Seddon",
+        "Salford",
+        "Views",
+        "Burnage Cricket Club",
+        "Keepmoat and Jigsaw",
+        "Openshaw. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "aa27c5603a06"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Rowland wins Bolton appeal on Grey Belt grounds",
+      "url": "https://placenorthwest.co.uk/rowland-wins-bolton-appeal-on-grey-belt-grounds",
+      "published": "2026-12-22T09:20:57+00:00",
+      "excerpt": "Up to 80 homes can now be built at the site off Arthur Lane in Harwood, after a Planning Inspectorate verdict overturned council refusal for the plans in March. The post Rowland wins Bolton appeal on Grey Belt grounds appeared first on Place North West .",
+      "entities": [
+        "Rowland",
+        "Bolton",
+        "Grey Belt",
+        "Arthur Lane",
+        "Harwood",
+        "Planning Inspectorate",
+        "March. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "ae1fd5a1b3ff"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "House price winners and losers of 2026: London tumbles as Scotland leads growth",
+      "url": "https://propertyindustryeye.com/house-price-winners-and-losers-of-2026-london-tumbles-as-scotland-leads-growth",
+      "published": "2026-12-22T03:50:53+00:00",
+      "excerpt": "House prices have risen by 10.2% in the Scottish Borders but fallen by 15.1% in Westminster, highlighting the stark differences between local property markets",
+      "entities": [
+        "House",
+        "London",
+        "Scottish Borders",
+        "Westminster"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "8b442036e57c"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Just one in three new homes fall within Your First Home price caps",
+      "url": "https://propertyindustryeye.com/just-one-in-three-new-homes-fall-within-your-first-home-price-caps",
+      "published": "2026-12-22T03:30:28+00:00",
+      "excerpt": "Registrations for the £4.7bn scheme open today",
+      "entities": [
+        "Just",
+        "Your First Home",
+        "Registrations"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "680bd167ac75"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Estate agents face mounting pressure as sales conversion hits record low",
+      "url": "https://propertyindustryeye.com/estate-agents-face-mounting-pressure-as-sales-conversion-hits-record-low",
+      "published": "2026-12-22T03:24:52+00:00",
+      "excerpt": "More homes, fewer buyers: Estate agents face growing sales challenge",
+      "entities": [
+        "Estate",
+        "More"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "8bfe2f105fda"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Asking prices fall in real terms as north-south property divide widens",
+      "url": "https://propertyindustryeye.com/asking-prices-fall-in-real-terms-as-north-south-property-divide-widens",
+      "published": "2026-12-22T03:20:11+00:00",
+      "excerpt": "Property prices lose ground against inflation",
+      "entities": [
+        "Asking",
+        "Property"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "40149ea224a7"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Is Britain driving away the property investors it needs to solve the housing crisis?",
+      "url": "https://propertyindustryeye.com/is-britain-driving-away-the-property-investors-it-needs-to-solve-the-housing-crisis",
+      "published": "2026-12-22T03:14:35+00:00",
+      "excerpt": "Britain risks losing billions in property investment as concerns mount over government reforms, investor confidence and housing delivery",
+      "entities": [
+        "Is Britain",
+        "Britain"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "bfd24810ceee"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Tracker mortgages make a comeback as borrowers navigate rate volatility",
+      "url": "https://propertyindustryeye.com/tracker-mortgages-make-a-comeback-as-borrowers-navigate-rate-volatility",
+      "published": "2026-12-22T03:10:58+00:00",
+      "excerpt": "Remortgaging activity gathers pace",
+      "entities": [
+        "Tracker",
+        "Remortgaging"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "90f48374b46a"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Husband-and-wife franchisees acquire second estate agency in less than a year",
+      "url": "https://propertyindustryeye.com/established-franchisees-acquire-second-estate-agency-in-less-than-a-year",
+      "published": "2026-12-22T02:50:19+00:00",
+      "excerpt": "Estate agency duo targets further growth after second acquisition",
+      "entities": [
+        "Husband-and-wife",
+        "Estate"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "bccabb987bd4"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Why a busy January could make or break an estate agency’s year",
+      "url": "https://propertyindustryeye.com/why-a-busy-january-could-make-or-break-an-estate-agencys-year",
+      "published": "2026-12-22T02:48:12+00:00",
+      "excerpt": "Busy now, paid later: The financial realities of the January bounce",
+      "entities": [
+        "Busy"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "13279b61d80e"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "‘We have absolutely zero interest in selling’ – estate agency vows to remain independent",
+      "url": "https://propertyindustryeye.com/we-have-absolutely-zero-interest-in-selling-estate-agency-vows-to-remain-independent",
+      "published": "2026-12-22T02:10:06+00:00",
+      "excerpt": "Family-run estate agency approaches its 20th anniversary and prepares for further expansion",
+      "entities": [
+        "Family-run"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "fd45d049a9c7"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Estate agent admits three breaches of sex offenders’ register",
+      "url": "https://propertyindustryeye.com/estate-agent-admits-three-breaches-of-sex-offenders-register",
+      "published": "2026-12-22T02:00:42+00:00",
+      "excerpt": "Estate agent Adam Ullah has pleaded guilty to three breaches of sex offenders’ register notification requirements",
+      "entities": [
+        "Estate",
+        "Adam Ullah"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "231d68485951"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Estate agents want AI to cut admin – not call the shots",
+      "url": "https://propertyindustryeye.com/estate-agents-want-ai-to-cut-admin-n0ot-call-the-shots",
+      "published": "2026-12-22T01:40:26+00:00",
+      "excerpt": "Research reveals estate agents want AI to reduce administration and improve productivity without surrendering control over decision-making",
+      "entities": [
+        "Estate",
+        "Research"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "87a566c78ffd"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "From estate agency to Vicarage Road: Michael Day’s final Christmas appeal",
+      "url": "https://propertyindustryeye.com/from-estate-agency-to-vicarage-road-michael-days-final-christmas-appeal",
+      "published": "2026-12-22T00:50:45+00:00",
+      "excerpt": "Michael Day’s Christmas single reaches almost 19,000 football fans as he urges property professionals to support Diabetes UK and The Propertymark Trust",
+      "entities": [
+        "From",
+        "Vicarage Road",
+        "Michael Day’s",
+        "Christmas",
+        "Michael Day’s Christmas",
+        "Diabetes UK and The Propertymark Trust"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "1bf48682b306"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Government’s new first-time buyer scheme opens for registration",
+      "url": "https://propertyindustryeye.com/governments-new-first-time-buyer-scheme-opens-for-registration-tomorrow",
+      "published": "2026-12-21T22:30:37+00:00",
+      "excerpt": "A number of first-time buyers have expressed interest in the government’s Your First Home scheme ahead of registrations opening tomorrow",
+      "entities": [
+        "Government’s",
+        "Your First Home"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:52+00:00",
+      "id": "7f0b69c0018d"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "We will NEVER sell to a corporate, insists long-standing independent agency",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/we-will-never-sell-to-a-corporate-insists-long-standing-independent-agency",
+      "published": "2026-12-22T00:06:00+00:00",
+      "excerpt": "The firm was set up 20 years ago and is expanding in 2027",
+      "entities": [
+        "NEVER"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "5b9dbfae6818"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Husband-and-wife team announce second agency acquisition of 2026",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/husband-and-wife-team-announce-second-agency-acquisition-of-2026",
+      "published": "2026-12-22T00:05:00+00:00",
+      "excerpt": "The earlier acquisition was back in February",
+      "entities": [
+        "Husband-and-wife"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "9ec957b5daf4"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Boutique agency’s strong year of sales celebrated by founders",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/boutique-agencys-strong-year-of-sales-celebrated-by-founders",
+      "published": "2026-12-22T00:04:00+00:00",
+      "excerpt": "The agency was founded in 2023",
+      "entities": [
+        "Boutique"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "14097e7116a2"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Shock figures show how few homes sell within 30 days of marketing",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/shock-figures-show-how-few-homes-sell-within-30-days-of-marketing",
+      "published": "2026-12-22T00:03:00+00:00",
+      "excerpt": "The data comes from TwentyCi",
+      "entities": [
+        "Shock",
+        "TwentyCi"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "dd5e28cf3ea9"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Your First Home registration platform launched by Angela Rayner",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/your-first-home-registration-platform-launched-by-angela-rayner",
+      "published": "2026-12-22T00:02:00+00:00",
+      "excerpt": "The government has launched a platform for prospective first time buyers to register their interest in the Your First Home initiative. The scheme, which will open for applications in February, will help first-time buyers buy a new-build home with as little as a 2.5% deposit . Registering their interest means they will be the first to […]",
+      "entities": [
+        "Your First Home",
+        "Angela Rayner. The",
+        "Registering"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "4ff747d12ba4"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "How has your local housing market fared this year?",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/how-has-your-local-housing-market-fared-this-year",
+      "published": "2026-12-22T00:01:00+00:00",
+      "excerpt": "Revealed - the winners and losers",
+      "entities": [
+        "Revealed"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "2487c8baaa4d"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Precision bred organism marketing notice (reference: PBM/26/SOLY/003)",
+      "url": "https://gov.uk/government/publications/precision-bred-organism-marketing-notice-reference-pbm26soly003",
+      "published": "2026-12-22T14:57:10+00:00",
+      "excerpt": "Information on a precision breeding marketing notice submitted for three tomato plants and their precision bred status.",
+      "entities": [
+        "Precision",
+        "SOLY",
+        "Information"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "78379cea7535"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "RPC Opinion: Status Framework Reform OA",
+      "url": "https://gov.uk/government/publications/rpc-opinion-status-framework-reform-oa",
+      "published": "2026-12-22T11:42:25+00:00",
+      "excerpt": "Regulatory Policy Committee's opinion of the quality of the evidence and analysis in the options assessment from the Department for Business, Innovation, Science and Trade",
+      "entities": [
+        "RPC Opinion",
+        "Status Framework Reform OA",
+        "Regulatory Policy Committee's",
+        "Department",
+        "Business",
+        "Innovation",
+        "Science and Trade"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "3b3622f70bb0"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "UK Economic Accounts: July to September 2026",
+      "url": "https://gov.uk/government/statistics/uk-economic-accounts-july-to-september-2026",
+      "published": "2026-12-22T09:30:05+00:00",
+      "excerpt": "Provides detailed estimates of national product income and expenditure, UK sector accounts and UK balance of payments.",
+      "entities": [
+        "UK Economic Accounts",
+        "Provides"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "e2f320acecfd"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Quarterly economic commentary: July to September 2026",
+      "url": "https://gov.uk/government/statistics/quarterly-economic-commentary-july-to-september-2026",
+      "published": "2026-12-22T09:30:05+00:00",
+      "excerpt": "Economic commentary for the latest quarterly national accounts, prices and labour market indicators.",
+      "entities": [
+        "Quarterly",
+        "Economic"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "b12becbe715b"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Consumer trends, UK: July to September 2026",
+      "url": "https://gov.uk/government/statistics/consumer-trends-uk-july-to-september-2026",
+      "published": "2026-12-22T09:30:05+00:00",
+      "excerpt": "Household final consumption expenditure (HHFCE) for the UK, as a measure of growth. Includes all spending on goods and services by members of UK households.",
+      "entities": [
+        "Consumer",
+        "Household",
+        "HHFCE",
+        "Includes"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "5f54e765141e"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "A new index to assess macrophyte response to flow in chalk streams",
+      "url": "https://gov.uk/government/publications/a-new-index-to-assess-macrophyte-response-to-flow-in-chalk-streams",
+      "published": "2026-12-22T09:30:05+00:00",
+      "excerpt": "Developed a Macrophyte Flow Index that can be used to assess how aquatic plant (macrophyte) communities of chalk streams respond to changes in flow.…",
+      "entities": [
+        "Developed",
+        "Macrophyte Flow Index"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "9fd962f97cad"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Business Investment in the UK: July to September 2026 revised results",
+      "url": "https://gov.uk/government/statistics/business-investment-in-the-uk-july-to-september-2026-revised-results",
+      "published": "2026-12-22T09:30:05+00:00",
+      "excerpt": "Estimates of short-term indicators of investment in non-financial assets; business investment, and asset and sector breakdowns of total gross fixed capital formation.",
+      "entities": [
+        "Business Investment",
+        "Estimates"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "53eb1189bdc2"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Effects of drought and human pressures on chalk stream biodiversity",
+      "url": "https://gov.uk/government/publications/effects-of-drought-and-human-pressures-on-chalk-stream-biodiversity",
+      "published": "2026-12-22T09:30:05+00:00",
+      "excerpt": "Explores how drought and human pressures interact to alter the biodiversity of England’s globally rare chalk streams.",
+      "entities": [
+        "Effects",
+        "Explores",
+        "England’s"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "a55c1043297a"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "GDP quarterly national accounts, UK: July to September 2026",
+      "url": "https://gov.uk/government/statistics/gdp-quarterly-national-accounts-uk-july-to-september-2026",
+      "published": "2026-12-22T07:00:03+00:00",
+      "excerpt": "Revised quarterly estimate of gross domestic product (GDP) for the UK. Uses additional data to provide a more precise indication of economic growth than the first estimate.",
+      "entities": [
+        "Revised",
+        "UK. Uses"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "353e93d2df13"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "HMRC tax receipts and National Insurance contributions for the UK",
+      "url": "https://gov.uk/government/statistics/hmrc-tax-and-nics-receipts-for-the-uk",
+      "published": "2026-12-22T07:00:03+00:00",
+      "excerpt": "…Summary of HM Revenue and Customs' tax receipts, National Insurance contributions (NICs), and expenditure for the UK.…",
+      "entities": [
+        "HMRC",
+        "National Insurance",
+        "Summary of HM Revenue and Customs",
+        "NICs"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "92191a84d0e3"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "UK Quarterly Sector Accounts: July to September 2026",
+      "url": "https://gov.uk/government/statistics/uk-quarterly-sector-accounts-july-to-september-2026",
+      "published": "2026-12-22T07:00:03+00:00",
+      "excerpt": "A detailed breakdown of the components of sector accounts aggregates.",
+      "entities": [
+        "UK Quarterly Sector Accounts"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "04c55a34fb70"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "UK Economic Accounts time series: July to September 2026",
+      "url": "https://gov.uk/government/statistics/uk-economic-accounts-time-series-july-to-september-2026",
+      "published": "2026-12-22T07:00:03+00:00",
+      "excerpt": "Detailed estimates of national product income and expenditure, UK sector accounts, and UK balance of payments.",
+      "entities": [
+        "UK Economic Accounts",
+        "Detailed"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "5cbb6869016d"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Balance of payments, UK: July to September 2026 time series",
+      "url": "https://gov.uk/government/statistics/balance-of-payments-uk-july-to-september-2026-time-series",
+      "published": "2026-12-22T07:00:03+00:00",
+      "excerpt": "Quarterly summary of balance of payments accounts including the current account, capital transfers, transactions and levels of UK external assets and liabilities.",
+      "entities": [
+        "Balance",
+        "Quarterly"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "e265b022b60d"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Public sector finances, UK: November 2026",
+      "url": "https://gov.uk/government/statistics/public-sector-finances-uk-november-2026",
+      "published": "2026-12-22T07:00:03+00:00",
+      "excerpt": "A presentational framework for the headline measures of Public Sector Finance Statistics (net borrowing net cash requirement and net debt) is explained in this release. This includes the reasons for changes in net borrowing …",
+      "entities": [
+        "Public",
+        "Public Sector Finance Statistics"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "9ebf4feb2246"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "GDP quarterly national accounts, UK: July to September 2026 timeseries",
+      "url": "https://gov.uk/government/statistics/gdp-quarterly-national-accounts-uk-july-to-september-2026-timeseries",
+      "published": "2026-12-22T07:00:03+00:00",
+      "excerpt": "Time series data as part of the quarterly GDP publication.",
+      "entities": [
+        "Time"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "63b659e134b2"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Public sector finances, UK: November 2026 time series",
+      "url": "https://gov.uk/government/statistics/public-sector-finances-uk-november-2026-time-series",
+      "published": "2026-12-22T07:00:03+00:00",
+      "excerpt": "The time series datasets consistent with the Public sector finances, UK: November 2026 bulletin.",
+      "entities": [
+        "Public"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-22T15:24:53+00:00",
+      "id": "a5e670cb9c41"
+    }
+  ]
+}
