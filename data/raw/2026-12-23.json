@@ -1,0 +1,728 @@
+{
+  "collected_at": "2026-12-23T15:20:28+00:00",
+  "date_london": "2026-12-23",
+  "counts": {
+    "seen_in_feeds": 82,
+    "new": 39,
+    "sources_live": 7,
+    "sources_total": 9
+  },
+  "source_health": [
+    {
+      "source": "bisnow_uk",
+      "name": "Bisnow UK",
+      "route": "feed",
+      "url": "https://www.bisnow.com/london/rss",
+      "found": 1,
+      "attempts": [
+        "feed https://www.bisnow.com/london/rss -> 1"
+      ]
+    },
+    {
+      "source": "inside_housing",
+      "name": "Inside Housing",
+      "route": "feed",
+      "url": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
+      "found": 6,
+      "attempts": [
+        "feed https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10 -> 6"
+      ]
+    },
+    {
+      "source": "property_week_resi",
+      "name": "Property Week — Residential",
+      "route": "failed",
+      "url": "https://www.propertyweek.com/residential",
+      "found": 0,
+      "attempts": [
+        "feed https://www.propertyweek.com/rss -> 0",
+        "feed https://www.propertyweek.com/residential/rss -> 0",
+        "feed https://www.propertyweek.com/feed -> 0",
+        "scrape https://www.propertyweek.com/residential -> 0"
+      ]
+    },
+    {
+      "source": "place_north_west",
+      "name": "Place North West",
+      "route": "feed",
+      "url": "https://www.placenorthwest.co.uk/feed/",
+      "found": 13,
+      "attempts": [
+        "feed https://www.placenorthwest.co.uk/feed/ -> 13"
+      ]
+    },
+    {
+      "source": "property_industry_eye",
+      "name": "Property Industry Eye",
+      "route": "feed",
+      "url": "https://propertyindustryeye.com/feed/",
+      "found": 20,
+      "attempts": [
+        "feed https://propertyindustryeye.com/feed/ -> 20"
+      ]
+    },
+    {
+      "source": "estate_agent_today",
+      "name": "Estate Agent Today",
+      "route": "feed",
+      "url": "https://www.estateagenttoday.co.uk/newsfeeds",
+      "found": 12,
+      "attempts": [
+        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 12"
+      ]
+    },
+    {
+      "source": "landlordzone",
+      "name": "LandlordZONE",
+      "route": "failed",
+      "url": "https://www.landlordzone.co.uk/news",
+      "found": 0,
+      "attempts": [
+        "feed https://www.landlordzone.co.uk/news/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/blog/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/rss.xml -> 0",
+        "scrape https://www.landlordzone.co.uk/news -> 0"
+      ]
+    },
+    {
+      "source": "hm_land_registry",
+      "name": "HM Land Registry — UK HPI",
+      "route": "feed",
+      "url": "https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest",
+      "found": 20,
+      "attempts": [
+        "feed https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest -> 20"
+      ]
+    },
+    {
+      "source": "ons_housing",
+      "name": "ONS — Housing & Prices",
+      "route": "scrape",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications",
+      "found": 10,
+      "attempts": [
+        "feed https://www.ons.gov.uk/peoplepopulationandcommunity/housing/rss -> 0",
+        "feed https://www.ons.gov.uk/economy/inflationandpriceindices/rss -> 0",
+        "scrape https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications -> 10"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "source_key": "bisnow_uk",
+      "source_name": "Bisnow UK",
+      "title": "From £125M Icon To Mass Evictions: The Roller Coaster Of The World's First Coliving Development",
+      "url": "https://bisnow.com/news/london/multifamily/from-pound125m-icon-to-evictions-the-rollercoaster-story-of-the-world-s-first-coliving-development",
+      "published": "2026-12-22T23:54:22+00:00",
+      "excerpt": "How debt, safety concerns and a failed sale led Collective Old Oak into receivership, leaving residents facing eviction.",
+      "entities": [
+        "From",
+        "Icon To Mass Evictions",
+        "The Roller Coaster Of",
+        "The World's First Coliving",
+        "Development. How",
+        "Collective Old Oak"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:28+00:00",
+      "id": "d7094c8ae3bb"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Extra £5m for homelessness prevention in Plaid Cymru Budget deal still falls short, sector warns",
+      "url": "https://insidehousing.co.uk/home/extra-5m-for-homelessness-prevention-in-plaid-cymru-budget-deal-still-falls-short-sector-warns-100301",
+      "published": "2026-12-23T10:47:05+00:00",
+      "excerpt": "Plaid Cymru has reached a Budget deal with Labour that will see an extra £5m invested in homelessness prevention, but Welsh sector bodies have said this falls short of addressing pressure on services",
+      "entities": [
+        "Extra",
+        "Plaid Cymru Budget",
+        "Plaid Cymru",
+        "Budget",
+        "Labour",
+        "Welsh"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:29+00:00",
+      "id": "b466a0f2e5cb"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Author of devolution review calls for assessment of mayoral authorities’ capabilities if Homes England abolished",
+      "url": "https://insidehousing.co.uk/home/author-of-devolution-review-calls-for-assessment-of-mayoral-authorities-capabilities-if-homes-england-abolished-100241",
+      "published": "2026-12-23T08:00:00+00:00",
+      "excerpt": "The government must assess mayoral authorities’ capabilities ahead of them taking over the role of Homes England, the author of an independent devolution review said",
+      "entities": [
+        "Author",
+        "Homes England"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:29+00:00",
+      "id": "3db44f06fcc7"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "London council refuses developers’ bid to slash affordable housing on 2,000-home scheme by 82%",
+      "url": "https://insidehousing.co.uk/home/london-council-refuses-developers-bid-to-slash-affordable-housing-on-2000-home-scheme-by-82-100299",
+      "published": "2026-12-22T17:20:00+00:00",
+      "excerpt": "Tower Hamlets Council has rejected a request by developers to cut the affordable housing provision on a 2,000-home scheme by 82%",
+      "entities": [
+        "London",
+        "Tower Hamlets Council"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:29+00:00",
+      "id": "a98f188467d1"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Commission urges housing associations to return to building in Oxford in final report on unlocking area’s growth",
+      "url": "https://insidehousing.co.uk/home/commission-urges-housing-associations-to-return-to-building-in-oxford-in-final-report-on-unlocking-areas-growth-100296",
+      "published": "2026-12-22T15:24:50+00:00",
+      "excerpt": "The Oxford Growth Commission has urged housing associations to return to development in the region in order to counter declining delivery over recent years",
+      "entities": [
+        "Commission",
+        "Oxford",
+        "The Oxford Growth Commission"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:29+00:00",
+      "id": "e117ce111dd1"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Salboy remains ‘resilient’ despite swinging to loss",
+      "url": "https://placenorthwest.co.uk/salboy-remains-resilient-despite-swinging-to-loss",
+      "published": "2026-12-23T14:45:51+00:00",
+      "excerpt": "The Manchester developer saw revenue and earnings fall due to a \"challenging\" UK housing market. The post Salboy remains ‘resilient’ despite swinging to loss appeared first on Place North West .",
+      "entities": [
+        "Salboy",
+        "The Manchester",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "23871a1e07d0"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Kirkby town centre padel plan replaces cinema vision",
+      "url": "https://placenorthwest.co.uk/kirkby-town-centre-padel-plan-replaces-cinema-vision",
+      "published": "2026-12-23T14:01:04+00:00",
+      "excerpt": "Four years after Liz Truss's mini-budget saw Knowsley Council put proposals for a cinema on ice, the authority has tabled an application for an eight-court complex on the same site. The post Kirkby town centre padel plan replaces cinema vision appeared first on Place North West .",
+      "entities": [
+        "Kirkby",
+        "Four",
+        "Liz Truss's",
+        "Knowsley Council",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "6d07068af211"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "New year, new leader for Warrington Council",
+      "url": "https://placenorthwest.co.uk/new-year-new-leader-for-warrington-council",
+      "published": "2026-12-23T11:07:41+00:00",
+      "excerpt": "Cllr Hans Mundry and deputy Cllr Jean Flaherty's successors are to be chosen in January. The post New year, new leader for Warrington Council appeared first on Place North West .",
+      "entities": [
+        "Warrington Council. Cllr Hans",
+        "Mundry",
+        "Cllr Jean Flaherty's",
+        "January. The",
+        "Warrington Council",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "081a4eded4f4"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "‘The year property has to grow up’ – What will 2027 hold for resi?",
+      "url": "https://placenorthwest.co.uk/the-year-property-has-to-grow-up-what-will-2027-hold-for-resi",
+      "published": "2026-12-23T10:57:29+00:00",
+      "excerpt": "What does the year ahead hold for the residential property sector? Another tricky 12 months, certainly, but perhaps also the opportunity to rethink how new homes are delivered. The post ‘The year property has to grow up’ – What will 2027 hold for resi? appeared first on Place North West .",
+      "entities": [
+        "What",
+        "Another",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "9a74b58edafe"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Torus picked to build 200 homes across ‘neglected’ sites in Liverpool",
+      "url": "https://placenorthwest.co.uk/torus-picked-to-build-200-homes-across-neglected-sites-in-liverpool",
+      "published": "2026-12-23T10:35:34+00:00",
+      "excerpt": "Council-owned sites on the city fringe are to be redeveloped into housing. The post Torus picked to build 200 homes across ‘neglected’ sites in Liverpool appeared first on Place North West .",
+      "entities": [
+        "Torus",
+        "Liverpool. Council-owned",
+        "Liverpool",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "998a44bfbbe2"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "JV platform GHECO commits to green hydrogen scheme",
+      "url": "https://placenorthwest.co.uk/jv-platform-gheco-commits-to-green-hydrogen-scheme",
+      "published": "2026-12-23T09:51:02+00:00",
+      "excerpt": "The Trafford Green Hydrogen Project is intended to power Wienerberger’s Denton brickworks, and would follow Barrow as the second production facility taken into construction by partners Schroders Greencoat and Carlton Power. The post JV platform GHECO commits to green hydrogen scheme appeared first on Place North West .",
+      "entities": [
+        "GHECO",
+        "The Trafford Green Hydrogen",
+        "Project",
+        "Wienerberger’s Denton",
+        "Barrow",
+        "Schroders Greencoat and Carlton Power",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "8830d2ac443e"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Carpenter fashions revised plans for Liverpool PBSA",
+      "url": "https://placenorthwest.co.uk/carpenter-fashions-revised-plans-for-liverpool-pbsa",
+      "published": "2026-12-23T08:50:31+00:00",
+      "excerpt": "A larger scheme than the one McLaren won consent for in 2024 on the site of the former Ritz Roller Rink has been proposed by the local developer. The post Carpenter fashions revised plans for Liverpool PBSA appeared first on Place North West .",
+      "entities": [
+        "Carpenter",
+        "Liverpool PBSA",
+        "McLaren",
+        "Ritz Roller Rink",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "e37e91f56bf5"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Connells Group lines up more than 10,000 properties for Boxing Day launch",
+      "url": "https://propertyindustryeye.com/connells-group-lines-up-more-than-10000-properties-for-boxing-day-launch",
+      "published": "2026-12-23T03:50:03+00:00",
+      "excerpt": "The estate agency giant is targeting the January bounce as buyer registrations increasingly peak on the first working day of the year",
+      "entities": [
+        "Connells Group",
+        "Boxing Day"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "96b771574893"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "The turn-off test",
+      "url": "https://propertyindustryeye.com/the-turn-off-test",
+      "published": "2026-12-23T03:40:59+00:00",
+      "excerpt": "As AI reshapes estate agency, Toby Martin explores why human judgement, empathy, curiosity and personal connections remain key to winning instructions",
+      "entities": [
+        "As AI",
+        "Toby Martin"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "2a352c6116e3"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Untapped business: Are estate agents sitting on their biggest opportunity for 2027?",
+      "url": "https://propertyindustryeye.com/untapped-business-are-estate-agents-sitting-on-their-biggest-opportunity-for-2027",
+      "published": "2026-12-23T03:30:20+00:00",
+      "excerpt": "Relationships remain central to estate agency",
+      "entities": [
+        "Untapped",
+        "Relationships"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "fb6fe331ca4c"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Major franchisees join forces to buy rival lettings portfolio",
+      "url": "https://propertyindustryeye.com/major-franchisees-join-forces-to-snap-up-rival-lettings-portfolio",
+      "published": "2026-12-23T03:26:37+00:00",
+      "excerpt": "A working relationship spanning more than 20 years has paved the way for further consolidation in the lettings sector",
+      "entities": [
+        "Major"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "437492f05f46"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "North-south house price gap hits 15-year low as southern markets slide",
+      "url": "https://propertyindustryeye.com/north-south-house-price-gap-hits-15-year-low-as-southern-markets-slide",
+      "published": "2026-12-23T03:24:52+00:00",
+      "excerpt": "Falling property values across southern England and continued growth in more affordable markets have narrowed the house price gap to its lowest level since 2011",
+      "entities": [
+        "North-south",
+        "Falling"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "cf8796fd7f2f"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "‘A house without a foundation’ – estate agents warned over cheap AI-built websites",
+      "url": "https://propertyindustryeye.com/a-house-without-a-foundation-estate-agents-warned-over-cheap-ai-built-websites",
+      "published": "2026-12-23T03:20:43+00:00",
+      "excerpt": "Estate agents are warned that cheap AI-built websites could compromise search visibility, CRM integration and lead generation",
+      "entities": [
+        "AI-built",
+        "Estate"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "c37bc66f167a"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Is buy-to-let dead? Lending set to hit £45bn as landlord ownership shifts",
+      "url": "https://propertyindustryeye.com/is-buy-to-let-dead-lending-set-to-hit-45bn-as-landlord-ownership-shifts",
+      "published": "2026-12-23T03:10:33+00:00",
+      "excerpt": "Landlords expand despite tax pressures and declining rental stock",
+      "entities": [
+        "Lending",
+        "Landlords"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "d4045b315a1d"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Are letting agents overlooking a sizeable market?",
+      "url": "https://propertyindustryeye.com/are-letting-agents-overlooking-a-sizeable-market",
+      "published": "2026-12-23T01:20:30+00:00",
+      "excerpt": "The changing face of buy-to-let - and what it means for agents",
+      "entities": [],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "535a876f284f"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "From apprentice to management: Is it time more agents invested in young talent?",
+      "url": "https://propertyindustryeye.com/from-apprentice-to-management-21-is-it-time-more-agents-invested-in-young-talent",
+      "published": "2026-12-23T01:00:36+00:00",
+      "excerpt": "From the classroom to management",
+      "entities": [
+        "From"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "f37f4689b41c"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Estate agents end the year on a high with £50,000 charity fundraising total",
+      "url": "https://propertyindustryeye.com/estate-agents-end-the-year-on-a-high-with-50000-charity-fundraising-total",
+      "published": "2026-12-23T00:50:27+00:00",
+      "excerpt": "Estate agents raise £50,000 for Alzheimer’s Society through skydives, marathons and various other charity events",
+      "entities": [
+        "Estate",
+        "Alzheimer’s Society"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "704e74164ec4"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Connells to bring 10,000 properties to market on Boxing Day",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/connells-to-bring-10000-properties-to-market-on-boxing-day",
+      "published": "2026-12-23T00:08:00+00:00",
+      "excerpt": "Connells Group is to bring over 10,000 properties to market on Boxing Day – although half are homes returning to the market with revised asking prices. The so-called Boxing Day bounce is now an established part of winter marketing for agents and vendors, and Connells says this is the lead up to the first working […]",
+      "entities": [
+        "Connells",
+        "Boxing Day. Connells Group",
+        "Boxing Day"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "8704c076cf7a"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Southern England price falls gather pace",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/southern-england-price-falls-gather-pace",
+      "published": "2026-12-23T00:06:00+00:00",
+      "excerpt": "This is according to Zoopla's latest statistics",
+      "entities": [
+        "Southern England",
+        "Zoopla's"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "98cfac867df6"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Fast-growing self-employed agency targets more growth in 2027",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/fast-growing-self-employed-agency-targets-more-growth-in-2027",
+      "published": "2026-12-23T00:04:00+00:00",
+      "excerpt": "It's shown exceptional growth in 2026",
+      "entities": [
+        "Fast-growing",
+        "It's"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "825d7d75785b"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Vast majority of buyers agree deals below asking price",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/vast-majority-of-buyers-agree-deals-below-asking-price",
+      "published": "2026-12-23T00:03:00+00:00",
+      "excerpt": "Well before the year end, the large majority of agents have been selling homes at below asking price. In its latest market report, Propertymark – citing data from October – says 82% of member agents reported properties achieving below their original asking price in October. Only 10% reported sales above asking price. The average number […]",
+      "entities": [
+        "Vast",
+        "Well",
+        "Propertymark",
+        "October. Only"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "37919d150f9e"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Free roadshow for agents in bid to speed up transactions",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/free-roadshow-for-agents-in-bid-to-speed-up-transactions",
+      "published": "2026-12-23T00:01:00+00:00",
+      "excerpt": "The first roadshow is on January 19",
+      "entities": [
+        "Free"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "51d2a94062f5"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Oh yes it is! Agency produces its own panto",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/oh-yes-it-is-agency-produces-its-own-panto",
+      "published": "2026-12-23T00:00:00+00:00",
+      "excerpt": "An agency has got into the festive spirit by producing its own pantomime. Cavendish showed the panto at its end-of-year company meeting and awards, known as the ‘Cavs’. The event followed a year of growth for the business with staff numbers increasing by five to 35 and significant investment in marketing, technology and operations. The […]",
+      "entities": [
+        "Agency",
+        "Cavendish",
+        "Cavs’. The"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-23T15:20:36+00:00",
+      "id": "9919a0193437"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Building materials and components statistics: March 2025",
+      "url": "https://gov.uk/government/statistics/building-materials-and-components-statistics-march-2025",
+      "published": "2026-12-23T15:16:57+00:00",
+      "excerpt": "Statistics and analysis on the construction sector for March 2025.",
+      "entities": [
+        "Building",
+        "Statistics"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-23T15:20:37+00:00",
+      "id": "9493c127fd21"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Business population estimates 2025",
+      "url": "https://gov.uk/government/statistics/business-population-estimates-2025",
+      "published": "2026-12-23T11:44:27+00:00",
+      "excerpt": "Annual business population estimates for the UK and regions in 2025.",
+      "entities": [
+        "Business",
+        "Annual"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-23T15:20:37+00:00",
+      "id": "1f6ea7dcfd23"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Wildlife: GB disease surveillance and emerging threats reports",
+      "url": "https://gov.uk/government/publications/wildlife-gb-disease-surveillance-and-emerging-threats-reports",
+      "published": "2026-12-23T10:15:41+00:00",
+      "excerpt": "Annual and historic quarterly reports published by the GB Wildlife Disease Surveillance Partnership on the monitoring of disease in wildlife.",
+      "entities": [
+        "Wildlife",
+        "Annual",
+        "GB Wildlife Disease Surveillance",
+        "Partnership"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-23T15:20:37+00:00",
+      "id": "49df4c7d61ab"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Sales data 2014 - 2025 for UK authorised veterinary anticoccidials, antiprotozoals and antifungals",
+      "url": "https://gov.uk/government/publications/sales-data-2014-2025-for-uk-authorised-veterinary-anticoccidials-antiprotozoals-and-antifungals",
+      "published": "2026-12-23T09:44:05+00:00",
+      "excerpt": "Sales data from Marketing Authorisation Holders for UK authorised veterinary medicines and UK authorised specified feed additives containing anticoccidials (coccidiostats), antiprotozoals and antifungals.",
+      "entities": [
+        "Sales",
+        "Marketing Authorisation Holders"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-23T15:20:37+00:00",
+      "id": "2b393fa0ec93"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Foreign direct investment contributions to trade, UK: 2023",
+      "url": "https://gov.uk/government/statistics/foreign-direct-investment-contributions-to-trade-uk-2023",
+      "published": "2026-12-23T09:30:01+00:00",
+      "excerpt": "Insights on the contributions of companies with foreign direct investment (FDI) links to UK trade.",
+      "entities": [
+        "Foreign",
+        "Insights"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-23T15:20:37+00:00",
+      "id": "2e9af1458a95"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "National norovirus and rotavirus surveillance reports: 2026 to 2027 season",
+      "url": "https://gov.uk/government/statistics/national-norovirus-and-rotavirus-surveillance-reports-2026-to-2027-season",
+      "published": "2026-12-23T09:30:01+00:00",
+      "excerpt": "Reports of norovirus and rotavirus laboratory surveillance and enteric virus outbreaks in hospital settings in England during the 2026 to 2027 season.",
+      "entities": [
+        "National",
+        "Reports"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-23T15:20:37+00:00",
+      "id": "9b162d66df46"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Vaccination of poultry against highly pathogenic avian influenza (HPAI): taskforce update 2026",
+      "url": "https://gov.uk/government/publications/vaccination-of-poultry-against-highly-pathogenic-avian-influenza-hpai-taskforce-update-2026",
+      "published": "2026-12-23T00:01:00+00:00",
+      "excerpt": "An update on the work of the joint industry and cross-government taskforce, following its 2025 report on vaccination of poultry against highly pathogenic avian influenza (HPAI).",
+      "entities": [
+        "Vaccination",
+        "HPAI"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-23T15:20:37+00:00",
+      "id": "e3a3d3fcd6a7"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Notifiable diseases: causative agents reports for 2026",
+      "url": "https://gov.uk/government/publications/notifiable-diseases-causative-agents-reports-for-2026",
+      "published": "2026-12-22T17:03:31+00:00",
+      "excerpt": "Weekly data from UK laboratories on the number of cases of notifiable bacteria and viruses (see important note in Details section, below).",
+      "entities": [
+        "Notifiable",
+        "Weekly",
+        "Details"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-23T15:20:37+00:00",
+      "id": "0541a6e46ab5"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Animal Sentience Committee: report on animal welfare considerations – legislative compliance and enforcement",
+      "url": "https://gov.uk/government/publications/animal-sentience-committee-report-on-animal-welfare-considerations-legislative-compliance-and-enforcement",
+      "published": "2026-12-22T17:03:26+00:00",
+      "excerpt": "Animal Sentience Committee’s views on whether the government has appropriately considered the welfare of animals as sentient beings in relation to animal welfare surveillance and enforcement.",
+      "entities": [
+        "Animal Sentience Committee",
+        "Animal Sentience Committee’s"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-23T15:20:37+00:00",
+      "id": "0a8d20d8b95d"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Measures from the adult social care outcomes framework, England: 2025 to 2026",
+      "url": "https://gov.uk/government/statistics/measures-from-the-adult-social-care-outcomes-framework-england-2025-to-2026",
+      "published": "2026-12-22T16:13:41+00:00",
+      "excerpt": "Findings from ASCOF, which measures how well care services achieve outcomes including quality of life and whether long-term support needs are being met.",
+      "entities": [
+        "Measures",
+        "Findings",
+        "ASCOF"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-23T15:20:37+00:00",
+      "id": "0ecabd19634a"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Measures from the adult social care outcomes framework, England: 2024 to 2025",
+      "url": "https://gov.uk/government/statistics/measures-from-the-adult-social-care-outcomes-framework-england-2024-to-2025",
+      "published": "2026-12-22T16:13:35+00:00",
+      "excerpt": "Findings from ASCOF, which measures how well care services achieve outcomes including quality of life and whether long-term support needs are being met.",
+      "entities": [
+        "Measures",
+        "Findings",
+        "ASCOF"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-23T15:20:37+00:00",
+      "id": "e9f2eb2e34e4"
+    }
+  ]
+}
