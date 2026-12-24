@@ -1,0 +1,463 @@
+{
+  "collected_at": "2026-12-24T15:14:10+00:00",
+  "date_london": "2026-12-24",
+  "counts": {
+    "seen_in_feeds": 83,
+    "new": 22,
+    "sources_live": 7,
+    "sources_total": 9
+  },
+  "source_health": [
+    {
+      "source": "bisnow_uk",
+      "name": "Bisnow UK",
+      "route": "feed",
+      "url": "https://www.bisnow.com/london/rss",
+      "found": 1,
+      "attempts": [
+        "feed https://www.bisnow.com/london/rss -> 1"
+      ]
+    },
+    {
+      "source": "inside_housing",
+      "name": "Inside Housing",
+      "route": "feed",
+      "url": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
+      "found": 9,
+      "attempts": [
+        "feed https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10 -> 9"
+      ]
+    },
+    {
+      "source": "property_week_resi",
+      "name": "Property Week — Residential",
+      "route": "failed",
+      "url": "https://www.propertyweek.com/residential",
+      "found": 0,
+      "attempts": [
+        "feed https://www.propertyweek.com/rss -> 0",
+        "feed https://www.propertyweek.com/residential/rss -> 0",
+        "feed https://www.propertyweek.com/feed -> 0",
+        "scrape https://www.propertyweek.com/residential -> 0"
+      ]
+    },
+    {
+      "source": "place_north_west",
+      "name": "Place North West",
+      "route": "feed",
+      "url": "https://www.placenorthwest.co.uk/feed/",
+      "found": 11,
+      "attempts": [
+        "feed https://www.placenorthwest.co.uk/feed/ -> 11"
+      ]
+    },
+    {
+      "source": "property_industry_eye",
+      "name": "Property Industry Eye",
+      "route": "feed",
+      "url": "https://propertyindustryeye.com/feed/",
+      "found": 20,
+      "attempts": [
+        "feed https://propertyindustryeye.com/feed/ -> 20"
+      ]
+    },
+    {
+      "source": "estate_agent_today",
+      "name": "Estate Agent Today",
+      "route": "feed",
+      "url": "https://www.estateagenttoday.co.uk/newsfeeds",
+      "found": 12,
+      "attempts": [
+        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 12"
+      ]
+    },
+    {
+      "source": "landlordzone",
+      "name": "LandlordZONE",
+      "route": "failed",
+      "url": "https://www.landlordzone.co.uk/news",
+      "found": 0,
+      "attempts": [
+        "feed https://www.landlordzone.co.uk/news/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/blog/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/rss.xml -> 0",
+        "scrape https://www.landlordzone.co.uk/news -> 0"
+      ]
+    },
+    {
+      "source": "hm_land_registry",
+      "name": "HM Land Registry — UK HPI",
+      "route": "feed",
+      "url": "https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest",
+      "found": 20,
+      "attempts": [
+        "feed https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest -> 20"
+      ]
+    },
+    {
+      "source": "ons_housing",
+      "name": "ONS — Housing & Prices",
+      "route": "scrape",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications",
+      "found": 10,
+      "attempts": [
+        "feed https://www.ons.gov.uk/peoplepopulationandcommunity/housing/rss -> 0",
+        "feed https://www.ons.gov.uk/economy/inflationandpriceindices/rss -> 0",
+        "scrape https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications -> 10"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "SNG backs out of regeneration plans for 2,000 homes in Basingstoke",
+      "url": "https://insidehousing.co.uk/home/sng-backs-out-of-regeneration-plans-for-2000-homes-in-basingstoke-100312",
+      "published": "2026-12-23T17:15:00+00:00",
+      "excerpt": "Sovereign Network Group has withdrawn from its large-scale plans to regenerate a 2,000-home neighbourhood in Basingstoke",
+      "entities": [
+        "Basingstoke. Sovereign Network Group",
+        "Basingstoke"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:11+00:00",
+      "id": "6b669d4d467f"
+    },
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "Scottish housing association secures £12.5m loan from bank",
+      "url": "https://insidehousing.co.uk/home/scottish-housing-association-secures-125m-loan-from-bank-100281",
+      "published": "2026-12-23T15:35:00+00:00",
+      "excerpt": "Berwickshire Housing Association has secured a £12.5m loan as part of a financing package worth £20m from Triodos Bank",
+      "entities": [
+        "Scottish",
+        "Berwickshire Housing Association",
+        "Triodos Bank"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:11+00:00",
+      "id": "0b6f2b13cc77"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "MCR Property caps 2026 spending with Manchester office buy",
+      "url": "https://placenorthwest.co.uk/mcr-property-caps-2026-spending-with-manchester-office-buy",
+      "published": "2026-12-24T12:30:27+00:00",
+      "excerpt": "The firm has added the 50,000 sq ft Bauhaus on Quay Street to a portfolio that has swelled in 2026 with raft of deals across commercial and student housing. The post MCR Property caps 2026 spending with Manchester office buy appeared first on Place North West .",
+      "entities": [
+        "MCR Property",
+        "Manchester",
+        "Bauhaus",
+        "Quay Street",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:18+00:00",
+      "id": "1c5441108511"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "Wain Estates pursues Parbold planning permission",
+      "url": "https://placenorthwest.co.uk/wain-estates-pursues-parbold-planning-permission",
+      "published": "2026-12-24T09:30:23+00:00",
+      "excerpt": "The land promoter wants to establish outline consent for up to 235 homes on Green Belt land west of Chorley Road. The post Wain Estates pursues Parbold planning permission appeared first on Place North West .",
+      "entities": [
+        "Wain Estates",
+        "Parbold",
+        "Green Belt",
+        "Chorley Road. The",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:18+00:00",
+      "id": "f108e964ee02"
+    },
+    {
+      "source_key": "place_north_west",
+      "source_name": "Place North West",
+      "title": "FI Property cuts 86,000 sq ft from Bredbury Gateway masterplan",
+      "url": "https://placenorthwest.co.uk/fi-property-cuts-86000-sq-ft-from-bredbury-gateway-masterplan",
+      "published": "2026-12-24T08:00:43+00:00",
+      "excerpt": "The Chorley-based industrial developer has reduced the scale of the 55-acre Stockport employment scheme in response to the local authority's local plan. The post FI Property cuts 86,000 sq ft from Bredbury Gateway masterplan appeared first on Place North West .",
+      "entities": [
+        "FI Property",
+        "Bredbury Gateway",
+        "The Chorley-based",
+        "Stockport",
+        "Place North West"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:18+00:00",
+      "id": "2881edeaeea9"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Merry Christmas from EYE – see you in 2027!",
+      "url": "https://propertyindustryeye.com/merry-christmas-from-eye-see-you-in-2027",
+      "published": "2026-12-24T01:54:23+00:00",
+      "excerpt": "From all of us at Property Industry Eye, Merry Christmas and best wishes for a prosperous 2027!",
+      "entities": [
+        "Merry Christmas",
+        "From",
+        "Property Industry Eye"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "a102151155dd"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "The best estate agency marketing is written by homeowners",
+      "url": "https://propertyindustryeye.com/the-best-estate-agency-marketing-is-written-by-homeowners",
+      "published": "2026-12-24T00:44:18+00:00",
+      "excerpt": "Estate agents can make their marketing more effective by using AI to understand what homeowners really want, rather than assuming what matters to them",
+      "entities": [
+        "Estate"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "98b507315740"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Running on empty? Estate agents urged to switch off this Christmas",
+      "url": "https://propertyindustryeye.com/running-on-empty-estate-agents-urged-to-switch-off-this-christmas",
+      "published": "2026-12-24T00:40:30+00:00",
+      "excerpt": "Burnout fears prompt Christmas warning for estate agents",
+      "entities": [
+        "Running",
+        "Estate",
+        "Christmas. Burnout",
+        "Christmas"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "f22a0f022ca2"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Expanding estate agency completes another acquisition",
+      "url": "https://propertyindustryeye.com/expanding-estate-agency-completes-another-acquisition",
+      "published": "2026-12-24T00:36:05+00:00",
+      "excerpt": "Estate agency strengthens regional presence",
+      "entities": [
+        "Expanding",
+        "Estate"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "4b38adb04be3"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Tenants sit tight as competition for rental homes intensifies",
+      "url": "https://propertyindustryeye.com/tenants-sit-tight-as-competition-for-rental-homes-intensifies",
+      "published": "2026-12-24T00:30:45+00:00",
+      "excerpt": "Fewer tenants are moving following the introduction of the Renters’ Rights Act, intensifying competition for available rental homes",
+      "entities": [
+        "Tenants",
+        "Fewer",
+        "Renters’ Rights Act"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "ea29b3f27727"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Estate agents urged to get their house in order ahead of next interest rate decision",
+      "url": "https://propertyindustryeye.com/estate-agents-urged-to-get-their-house-in-order-ahead-of-next-interest-rate-decision",
+      "published": "2026-12-24T00:26:25+00:00",
+      "excerpt": "Estate agency owners are being encouraged to tackle three key threats to their profitability",
+      "entities": [
+        "Estate"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "fcceb924cf7b"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Landlords expect letting agents to shoulder licensing burden at no extra cost",
+      "url": "https://propertyindustryeye.com/landlords-expect-letting-agents-to-shoulder-licensing-burden-at-no-extra-cost",
+      "published": "2026-12-24T00:18:00+00:00",
+      "excerpt": "Four in 10 landlords have never heard of selective licensing, while 66% expect letting agents to administer applications without charging extra",
+      "entities": [
+        "Landlords",
+        "Four"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "6a5ca0869f6b"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Almost two-thirds of landlords lack understanding of Renters’ Rights Act changes",
+      "url": "https://propertyindustryeye.com/almost-two-thirds-of-landlords-lack-understanding-of-renters-rights-act-changes",
+      "published": "2026-12-24T00:12:15+00:00",
+      "excerpt": "Self-managing landlords less informed",
+      "entities": [
+        "Almost",
+        "Renters’ Rights Act",
+        "Self-managing"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "a40be0a148ff"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "HMLR’s free search puts agent risk in focus",
+      "url": "https://propertyindustryeye.com/171990-2",
+      "published": "2026-12-24T00:08:17+00:00",
+      "excerpt": "Where does estate agency responsibility begin and end?",
+      "entities": [
+        "HMLR’s",
+        "Where"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "86a142a6c845"
+    },
+    {
+      "source_key": "property_industry_eye",
+      "source_name": "Property Industry Eye",
+      "title": "Rightmove’s most viewed homes of 2026",
+      "url": "https://propertyindustryeye.com/rightmoves-most-viewed-homes-of-2026",
+      "published": "2026-12-24T00:04:19+00:00",
+      "excerpt": "From a Greek island renovation made famous on television to a remote Highland retreat, Rightmove reveals five of the most viewed homes of 2026",
+      "entities": [
+        "Rightmove’s",
+        "From",
+        "Greek",
+        "Highland",
+        "Rightmove"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "4c628c95d347"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Purplebricks set to get new investor as part of £70m TV deal",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/purplebricks-set-to-get-new-investor-as-part-of-70m-deal",
+      "published": "2026-12-24T00:20:00+00:00",
+      "excerpt": "It’s being reported that Channel 4 is in talks with an investment firm to buy the TV channel’s portfolio of start up stakes. The portfolio includes investments in Purplebricks and the property/finance tech platform OneDome. Channel 4’s current involvement with the firms takes the form of so-called media-for-equity agreements, which saw it taking stakes in […]",
+      "entities": [
+        "Purplebricks",
+        "It’s",
+        "Channel",
+        "OneDome. Channel"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "e7bb377a4155"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Buyers flock to auctions as traditional sales market flounders",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/buyers-flock-to-auctions-as-traditional-sales-market-flounders",
+      "published": "2026-12-24T00:06:00+00:00",
+      "excerpt": "It's been a record year for the UK's largest auction house",
+      "entities": [
+        "Buyers",
+        "It's",
+        "UK's"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "d3a6804ebdd6"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Agency predicts buyers’ must-haves for 2027",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/buying-agency-predicts-buyers-must-have-for-2027",
+      "published": "2026-12-24T00:05:00+00:00",
+      "excerpt": "The agency has been working with buyers for well over 40 years",
+      "entities": [
+        "Agency"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "d747e79aba54"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Property SigNATure: Joyful and triumphant",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/property-signature-joyful-and-triumphant",
+      "published": "2026-12-24T00:04:00+00:00",
+      "excerpt": "Three estate agency success stories highlight the resilience, ambition and entrepreneurial spirit of the UK property industry in 2026.",
+      "entities": [
+        "Property SigNATure",
+        "Joyful",
+        "Three"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "0bcfd9c9a070"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Industry groups sign up to selling reform campaign",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/industry-groups-sign-up-to-selling-reform-campaign",
+      "published": "2026-12-24T00:02:00+00:00",
+      "excerpt": "House buying and selling reform is on the government's agenda for 2027",
+      "entities": [
+        "Industry",
+        "House"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "873dcc0d4b7d"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "What’s in a Yuletide name?",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/festive-housing-market-analysis-asks-whats-in-a-yuletide-name",
+      "published": "2026-12-24T00:01:00+00:00",
+      "excerpt": "From Bethlehem to Christmas Common...",
+      "entities": [
+        "What’s",
+        "Yuletide",
+        "From Bethlehem",
+        "Christmas Common"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-24T15:14:19+00:00",
+      "id": "ee8bc81bd59d"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Outbreaks under monitoring in 2026",
+      "url": "https://gov.uk/government/publications/outbreaks-under-monitoring-in-2026",
+      "published": "2026-12-24T09:30:00+00:00",
+      "excerpt": "Latest information on global disease events under monitoring.",
+      "entities": [
+        "Outbreaks",
+        "Latest"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-24T15:14:20+00:00",
+      "id": "362f931228a7"
+    }
+  ]
+}
