@@ -1,0 +1,819 @@
+{
+  "schema": 1,
+  "generated_at_utc": "2026-12-28T18:19:30+00:00",
+  "generated_at_london": "2026-12-28T18:19+00:00",
+  "date_label": "28 December 2026",
+  "time_label": "18:19 GMT",
+  "executive_summary": "AI analysis did not run for this edition, so the briefing below is unanalysed. Reason: Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiUaugE6a7kqXGdwzEYbY'}\n\n26 items were collected and are listed under Top stories with their original headlines and links. Themes and companies are keyword counts, not analysis.",
+  "sentiment": {
+    "overall": "neutral",
+    "score": 0,
+    "rationale": "No sentiment reading — analysis unavailable.",
+    "positive_signals": [],
+    "neutral_signals": [],
+    "negative_signals": []
+  },
+  "themes": [],
+  "companies": [
+    {
+      "name": "UK House Price Index",
+      "type": "Other",
+      "mentions": 6,
+      "context": ""
+    },
+    {
+      "name": "Housing",
+      "type": "Other",
+      "mentions": 3,
+      "context": ""
+    },
+    {
+      "name": "Mette McLarney",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Bluepencil Designs",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Births",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Business",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Childcare",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Citizenship",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Crime",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Driving",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Education",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Environment",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Passports",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Visas",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Working",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Guidance",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Detailed",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Research",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Reports",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Policy",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    }
+  ],
+  "projects": [],
+  "policy": [],
+  "investor_view": {
+    "opportunities": [],
+    "risks": [],
+    "capital_flows": [],
+    "watch_next": []
+  },
+  "regions": [],
+  "stories": [
+    {
+      "id": "502dc3a56e12",
+      "title": "150 homes on paper, 64 in reality: the problem with housing allocations",
+      "source": "Inside Housing",
+      "source_key": "inside_housing",
+      "url": "https://insidehousing.co.uk/home/150-homes-on-paper-64-in-reality-the-problem-with-housing-allocations-100088",
+      "published": "2026-12-28T07:00:00+00:00",
+      "kind": "news",
+      "excerpt": "Housing allocations are often made before anyone has properly established what a site can accommodate, says Mette McLarney, director at Bluepencil Designs",
+      "importance": "Medium",
+      "summary": "Housing allocations are often made before anyone has properly established what a site can accommodate, says Mette McLarney, director at Bluepencil Designs",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Housing",
+        "Mette McLarney",
+        "Bluepencil Designs"
+      ],
+      "locations": []
+    },
+    {
+      "id": "e27124e5685f",
+      "title": "Births, death, marriages and care",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/browse/births-deaths-marriages",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Births"
+      ],
+      "locations": []
+    },
+    {
+      "id": "31ecb2c360a6",
+      "title": "Business and self-employed",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/browse/business",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Business"
+      ],
+      "locations": []
+    },
+    {
+      "id": "b15971736eb6",
+      "title": "Childcare and parenting",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/browse/childcare-parenting",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Childcare"
+      ],
+      "locations": []
+    },
+    {
+      "id": "50bd87be1555",
+      "title": "Citizenship and living in the UK",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/browse/citizenship",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Citizenship"
+      ],
+      "locations": []
+    },
+    {
+      "id": "120ae2bcc22c",
+      "title": "Crime, justice and the law",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/browse/justice",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Crime"
+      ],
+      "locations": []
+    },
+    {
+      "id": "b49afc3b88cc",
+      "title": "Driving and transport",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/browse/driving",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Driving"
+      ],
+      "locations": []
+    },
+    {
+      "id": "a358c3c687de",
+      "title": "Education and learning",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/browse/education",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Education"
+      ],
+      "locations": []
+    },
+    {
+      "id": "a8ac040ad4a0",
+      "title": "Environment and countryside",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/browse/environment-countryside",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Environment"
+      ],
+      "locations": []
+    },
+    {
+      "id": "2cb11916af8d",
+      "title": "Housing and local services",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/browse/housing-local-services",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Housing"
+      ],
+      "locations": []
+    },
+    {
+      "id": "75eb853fb6fb",
+      "title": "Passports, travel and living abroad",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/browse/abroad",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Passports"
+      ],
+      "locations": []
+    },
+    {
+      "id": "2566f53286e8",
+      "title": "Visas and immigration",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/browse/visas-immigration",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Visas"
+      ],
+      "locations": []
+    },
+    {
+      "id": "8ef0ae518670",
+      "title": "Working, jobs and pensions",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/browse/working",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Working"
+      ],
+      "locations": []
+    },
+    {
+      "id": "57f5212e4a82",
+      "title": "Guidance and regulation",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/search/guidance-and-regulation",
+      "published": null,
+      "kind": "data",
+      "excerpt": "Detailed guidance, regulations and rules",
+      "importance": "Medium",
+      "summary": "Detailed guidance, regulations and rules",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Guidance",
+        "Detailed"
+      ],
+      "locations": []
+    },
+    {
+      "id": "a002788eab19",
+      "title": "Research and statistics",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/search/research-and-statistics",
+      "published": null,
+      "kind": "data",
+      "excerpt": "Reports, analysis and official statistics",
+      "importance": "Medium",
+      "summary": "Reports, analysis and official statistics",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Research",
+        "Reports"
+      ],
+      "locations": []
+    },
+    {
+      "id": "426ffb43af6e",
+      "title": "Policy papers and consultations",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/search/policy-papers-and-consultations",
+      "published": null,
+      "kind": "data",
+      "excerpt": "Consultations and strategy",
+      "importance": "Medium",
+      "summary": "Consultations and strategy",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Policy",
+        "Consultations"
+      ],
+      "locations": []
+    },
+    {
+      "id": "1c091aca8d4d",
+      "title": "Housing, local and community",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/housing-local-and-community",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Housing"
+      ],
+      "locations": []
+    },
+    {
+      "id": "7b1ed113666a",
+      "title": "Land Registration Data",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/housing-local-and-community/land-registration-data",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Land Registration Data"
+      ],
+      "locations": []
+    },
+    {
+      "id": "bb07d2a4a663",
+      "title": "Northern Ireland sales volumes",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/collections/uk-house-price-index-reports",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Northern Ireland"
+      ],
+      "locations": []
+    },
+    {
+      "id": "643dbda087b0",
+      "title": "calculating the UK HPI",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/publications/about-the-uk-house-price-index/about-the-uk-house-price-index",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK HPI"
+      ],
+      "locations": []
+    },
+    {
+      "id": "10c2d10d73cb",
+      "title": "UK House Price Index reports 2025",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/collections/uk-house-price-index-reports-2025",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK House Price Index"
+      ],
+      "locations": []
+    },
+    {
+      "id": "cd4d02c49f63",
+      "title": "UK House Price Index reports 2024",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/collections/uk-house-price-index-reports-2024",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK House Price Index"
+      ],
+      "locations": []
+    },
+    {
+      "id": "e7bfe2baecf9",
+      "title": "UK House Price Index reports 2023",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/collections/uk-house-price-index-reports-2023",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK House Price Index"
+      ],
+      "locations": []
+    },
+    {
+      "id": "ef71e0d686d6",
+      "title": "UK House Price Index reports 2022",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/collections/uk-house-price-index-reports-2022",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK House Price Index"
+      ],
+      "locations": []
+    },
+    {
+      "id": "e2d18f656cc9",
+      "title": "UK House Price Index reports 2021",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/collections/uk-house-price-index-reports-2021",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK House Price Index"
+      ],
+      "locations": []
+    },
+    {
+      "id": "2a799cbf29eb",
+      "title": "UK House Price Index reports 2020",
+      "source": "HM Land Registry — UK HPI",
+      "source_key": "hm_land_registry",
+      "url": "https://gov.uk/government/collections/uk-house-price-index-reports-2020",
+      "published": null,
+      "kind": "data",
+      "excerpt": "",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK House Price Index"
+      ],
+      "locations": []
+    }
+  ],
+  "stats": {
+    "stories": 26,
+    "critical": 0,
+    "high": 0,
+    "medium": 26,
+    "low": 0,
+    "sources_live": 3,
+    "sources_total": 9,
+    "by_source": [
+      {
+        "name": "HM Land Registry — UK HPI",
+        "count": 25
+      },
+      {
+        "name": "Inside Housing",
+        "count": 1
+      }
+    ]
+  },
+  "sources": [
+    {
+      "key": "bisnow_uk",
+      "name": "Bisnow UK",
+      "homepage": "https://www.bisnow.com/london",
+      "kind": "news"
+    },
+    {
+      "key": "inside_housing",
+      "name": "Inside Housing",
+      "homepage": "https://www.insidehousing.co.uk",
+      "kind": "news"
+    },
+    {
+      "key": "property_week_resi",
+      "name": "Property Week — Residential",
+      "homepage": "https://www.propertyweek.com",
+      "kind": "news"
+    },
+    {
+      "key": "place_north_west",
+      "name": "Place North West",
+      "homepage": "https://www.placenorthwest.co.uk",
+      "kind": "news"
+    },
+    {
+      "key": "property_industry_eye",
+      "name": "Property Industry Eye",
+      "homepage": "https://propertyindustryeye.com",
+      "kind": "news"
+    },
+    {
+      "key": "estate_agent_today",
+      "name": "Estate Agent Today",
+      "homepage": "https://www.estateagenttoday.co.uk",
+      "kind": "news"
+    },
+    {
+      "key": "landlordzone",
+      "name": "LandlordZONE",
+      "homepage": "https://www.landlordzone.co.uk",
+      "kind": "news"
+    },
+    {
+      "key": "hm_land_registry",
+      "name": "HM Land Registry — UK HPI",
+      "homepage": "https://www.gov.uk/government/organisations/land-registry",
+      "kind": "data"
+    },
+    {
+      "key": "ons_housing",
+      "name": "ONS — Housing & Prices",
+      "homepage": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing",
+      "kind": "data"
+    }
+  ],
+  "source_health": [
+    {
+      "source": "bisnow_uk",
+      "name": "Bisnow UK",
+      "route": "failed",
+      "url": "https://www.bisnow.com/london",
+      "found": 0,
+      "attempts": [
+        "feed https://www.bisnow.com/london/rss -> 0",
+        "feed https://www.bisnow.com/rss/london -> 0",
+        "feed https://www.bisnow.com/london/news/rss -> 0",
+        "feed https://www.bisnow.com/rss -> 0",
+        "scrape https://www.bisnow.com/london -> 0"
+      ]
+    },
+    {
+      "source": "inside_housing",
+      "name": "Inside Housing",
+      "route": "feed",
+      "url": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
+      "found": 1,
+      "attempts": [
+        "feed https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10 -> 1"
+      ]
+    },
+    {
+      "source": "property_week_resi",
+      "name": "Property Week — Residential",
+      "route": "failed",
+      "url": "https://www.propertyweek.com/residential",
+      "found": 0,
+      "attempts": [
+        "feed https://www.propertyweek.com/rss -> 0",
+        "feed https://www.propertyweek.com/residential/rss -> 0",
+        "feed https://www.propertyweek.com/feed -> 0",
+        "scrape https://www.propertyweek.com/residential -> 0"
+      ]
+    },
+    {
+      "source": "place_north_west",
+      "name": "Place North West",
+      "route": "failed",
+      "url": "https://www.placenorthwest.co.uk/news/",
+      "found": 0,
+      "attempts": [
+        "feed https://www.placenorthwest.co.uk/feed/ -> 0",
+        "feed https://www.placenorthwest.co.uk/category/residential/feed/ -> 0",
+        "scrape https://www.placenorthwest.co.uk/news/ -> 0"
+      ]
+    },
+    {
+      "source": "property_industry_eye",
+      "name": "Property Industry Eye",
+      "route": "failed",
+      "url": "https://propertyindustryeye.com/",
+      "found": 0,
+      "attempts": [
+        "feed https://propertyindustryeye.com/feed/ -> 0",
+        "feed https://www.propertyindustryeye.com/feed/ -> 0",
+        "scrape https://propertyindustryeye.com/ -> 0"
+      ]
+    },
+    {
+      "source": "estate_agent_today",
+      "name": "Estate Agent Today",
+      "route": "failed",
+      "url": "https://www.estateagenttoday.co.uk/breaking-news/",
+      "found": 0,
+      "attempts": [
+        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 0",
+        "feed https://www.estateagenttoday.co.uk/rss -> 0",
+        "feed https://www.estateagenttoday.co.uk/feed/ -> 0",
+        "scrape https://www.estateagenttoday.co.uk/breaking-news/ -> 0"
+      ]
+    },
+    {
+      "source": "landlordzone",
+      "name": "LandlordZONE",
+      "route": "failed",
+      "url": "https://www.landlordzone.co.uk/news",
+      "found": 0,
+      "attempts": [
+        "feed https://www.landlordzone.co.uk/news/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/blog/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/rss.xml -> 0",
+        "scrape https://www.landlordzone.co.uk/news -> 0"
+      ]
+    },
+    {
+      "source": "hm_land_registry",
+      "name": "HM Land Registry — UK HPI",
+      "route": "scrape",
+      "url": "https://www.gov.uk/government/collections/uk-house-price-index-reports",
+      "found": 29,
+      "attempts": [
+        "feed https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest -> 0",
+        "feed https://www.gov.uk/search/research-and-statistics.atom?organisations%5B%5D=land-registry&order=updated-newest -> 0",
+        "feed https://www.gov.uk/government/organisations/land-registry.atom -> 0",
+        "scrape https://www.gov.uk/government/collections/uk-house-price-index-reports -> 29"
+      ]
+    },
+    {
+      "source": "ons_housing",
+      "name": "ONS — Housing & Prices",
+      "route": "scrape",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications",
+      "found": 10,
+      "attempts": [
+        "feed https://www.ons.gov.uk/peoplepopulationandcommunity/housing/rss -> 0",
+        "feed https://www.ons.gov.uk/economy/inflationandpriceindices/rss -> 0",
+        "scrape https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications -> 10"
+      ]
+    }
+  ],
+  "meta": {
+    "rated": 0,
+    "unrated": 26,
+    "degraded": true,
+    "degraded_reason": "Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiUaugE6a7kqXGdwzEYbY'}",
+    "model": null
+  }
+}
