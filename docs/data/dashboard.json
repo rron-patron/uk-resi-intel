@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-12-28T18:19:30+00:00",
-  "generated_at_london": "2026-12-28T18:19+00:00",
-  "date_label": "28 December 2026",
-  "time_label": "18:19 GMT",
-  "executive_summary": "AI analysis did not run for this edition, so the briefing below is unanalysed. Reason: Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiUaugE6a7kqXGdwzEYbY'}\n\n26 items were collected and are listed under Top stories with their original headlines and links. Themes and companies are keyword counts, not analysis.",
+  "generated_at_utc": "2026-12-29T16:05:13+00:00",
+  "generated_at_london": "2026-12-29T16:05+00:00",
+  "date_label": "29 December 2026",
+  "time_label": "16:05 GMT",
+  "executive_summary": "AI analysis did not run for this edition, so the briefing below is unanalysed. Reason: Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiWJUdjya6VBkGQ2j9ik8'}\n\n31 items were collected and are listed under Top stories with their original headlines and links. Themes and companies are keyword counts, not analysis.",
   "sentiment": {
     "overall": "neutral",
     "score": 0,
@@ -13,7 +13,36 @@
     "neutral_signals": [],
     "negative_signals": []
   },
-  "themes": [],
+  "themes": [
+    {
+      "name": "Residential investment",
+      "count": 2,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Interest rates & mortgages",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Housing supply",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Affordable housing",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    }
+  ],
   "companies": [
     {
       "name": "UK House Price Index",
@@ -28,109 +57,109 @@
       "context": ""
     },
     {
+      "name": "Huge",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "New Year",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Those",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Midlands. This",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Zoopla. In",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "East of England",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Agency",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "PropTech",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Hull-based Oscars",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "It’s",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "London",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "The Hamptons",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Mortgage",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Water",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Nine",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Affordable Homes",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Home Builders Federation",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
       "name": "Mette McLarney",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Bluepencil Designs",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Births",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Business",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Childcare",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Citizenship",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Crime",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Driving",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Education",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Environment",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Passports",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Visas",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Working",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Guidance",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Detailed",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Research",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Reports",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Policy",
       "type": "Other",
       "mentions": 1,
       "context": ""
@@ -147,495 +176,126 @@
   "regions": [],
   "stories": [
     {
-      "id": "502dc3a56e12",
-      "title": "150 homes on paper, 64 in reality: the problem with housing allocations",
-      "source": "Inside Housing",
-      "source_key": "inside_housing",
-      "url": "https://insidehousing.co.uk/home/150-homes-on-paper-64-in-reality-the-problem-with-housing-allocations-100088",
-      "published": "2026-12-28T07:00:00+00:00",
+      "id": "fe4e0ea805e6",
+      "title": "Huge choice for buyers as New Year market begins",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/huge-choice-for-buyers-as-new-year-market-begins",
+      "published": "2026-12-29T00:07:00+00:00",
       "kind": "news",
-      "excerpt": "Housing allocations are often made before anyone has properly established what a site can accommodate, says Mette McLarney, director at Bluepencil Designs",
+      "excerpt": "Those looking to buy a home in 2027 have 10 per cent more properties to choose from than a year ago, with the increase in homes for sale greatest across southern England and the Midlands. This is according to Zoopla. In the East of England, buyers have 16 per cent more homes to choose from. […]",
       "importance": "Medium",
-      "summary": "Housing allocations are often made before anyone has properly established what a site can accommodate, says Mette McLarney, director at Bluepencil Designs",
+      "summary": "Those looking to buy a home in 2027 have 10 per cent more properties to choose from than a year ago, with the increase in homes for sale greatest across southern England and the Midlands. This is according to Zoopla. In ",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "Housing",
-        "Mette McLarney",
-        "Bluepencil Designs"
+        "Huge",
+        "New Year",
+        "Those",
+        "Midlands. This"
       ],
       "locations": []
     },
     {
-      "id": "e27124e5685f",
-      "title": "Births, death, marriages and care",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/browse/births-deaths-marriages",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
+      "id": "c634ba1dd31a",
+      "title": "Agency looks to grow in 2027 after acquisition and investment",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agency-looks-to-growing-2027-after-acquire-investment",
+      "published": "2026-12-29T00:06:00+00:00",
+      "kind": "news",
+      "excerpt": "A regional agency says it anticipates rapid growth in the year ahead following an acquisition and new PropTech investment. Hull-based Oscars says it’s launched a new user-friendly website and grown it residential sales team from five to eight. It’s also announced a substantial investment in software and digital marketing. This follows its acquisition earlier this […]",
       "importance": "Medium",
-      "summary": "",
+      "summary": "A regional agency says it anticipates rapid growth in the year ahead following an acquisition and new PropTech investment. Hull-based Oscars says it’s launched a new user-friendly website and grown it residential sales t",
       "why_it_matters": "",
-      "themes": [],
+      "themes": [
+        "Residential investment"
+      ],
       "companies": [
-        "Births"
+        "Agency",
+        "PropTech",
+        "Hull-based Oscars",
+        "It’s"
       ],
       "locations": []
     },
     {
-      "id": "31ecb2c360a6",
-      "title": "Business and self-employed",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/browse/business",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
+      "id": "9f02c3581e91",
+      "title": "London house price premium falls after years of poor performance",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/london-house-price-premium-falls-after-years-of-poor-performance",
+      "published": "2026-12-29T00:05:00+00:00",
+      "kind": "news",
+      "excerpt": "The Hamptons agency has crunched the figures",
       "importance": "Medium",
-      "summary": "",
+      "summary": "The Hamptons agency has crunched the figures",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "Business"
+        "London",
+        "The Hamptons"
       ],
       "locations": []
     },
     {
-      "id": "b15971736eb6",
-      "title": "Childcare and parenting",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/browse/childcare-parenting",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
+      "id": "021e9c7add41",
+      "title": "Mortgage lenders get new ways to help more buyers in 2027",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/mortgage-lenders-get-new-ways-to-help-more-buyers-in-2027",
+      "published": "2026-12-29T00:04:00+00:00",
+      "kind": "news",
+      "excerpt": "The financial regulator is making changes",
       "importance": "Medium",
-      "summary": "",
+      "summary": "The financial regulator is making changes",
       "why_it_matters": "",
-      "themes": [],
+      "themes": [
+        "Interest rates & mortgages"
+      ],
       "companies": [
-        "Childcare"
+        "Mortgage"
       ],
       "locations": []
     },
     {
-      "id": "50bd87be1555",
-      "title": "Citizenship and living in the UK",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/browse/citizenship",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
+      "id": "e7b7c5435e99",
+      "title": "Water companies ‘to blame’ for failure to meet new homes targets",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/water-companies-to-blame-for-failure-to-meet-new-homes-targets",
+      "published": "2026-12-29T00:01:00+00:00",
+      "kind": "news",
+      "excerpt": "Nine in ten home builders report that water companies are holding up housing delivery despite collecting £800m a year in developer contributions An estimated 67,000 new homes are currently being held up by inadequate water and wastewater infrastructure, including more than 15,000 Affordable Homes, according to new research by the Home Builders Federation (HBF). It […]",
       "importance": "Medium",
-      "summary": "",
+      "summary": "Nine in ten home builders report that water companies are holding up housing delivery despite collecting £800m a year in developer contributions An estimated 67,000 new homes are currently being held up by inadequate wat",
       "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Citizenship"
+      "themes": [
+        "Housing supply",
+        "Residential investment",
+        "Affordable housing"
       ],
-      "locations": []
-    },
-    {
-      "id": "120ae2bcc22c",
-      "title": "Crime, justice and the law",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/browse/justice",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
       "companies": [
-        "Crime"
-      ],
-      "locations": []
-    },
-    {
-      "id": "b49afc3b88cc",
-      "title": "Driving and transport",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/browse/driving",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Driving"
-      ],
-      "locations": []
-    },
-    {
-      "id": "a358c3c687de",
-      "title": "Education and learning",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/browse/education",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Education"
-      ],
-      "locations": []
-    },
-    {
-      "id": "a8ac040ad4a0",
-      "title": "Environment and countryside",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/browse/environment-countryside",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Environment"
-      ],
-      "locations": []
-    },
-    {
-      "id": "2cb11916af8d",
-      "title": "Housing and local services",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/browse/housing-local-services",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Housing"
-      ],
-      "locations": []
-    },
-    {
-      "id": "75eb853fb6fb",
-      "title": "Passports, travel and living abroad",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/browse/abroad",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Passports"
-      ],
-      "locations": []
-    },
-    {
-      "id": "2566f53286e8",
-      "title": "Visas and immigration",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/browse/visas-immigration",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Visas"
-      ],
-      "locations": []
-    },
-    {
-      "id": "8ef0ae518670",
-      "title": "Working, jobs and pensions",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/browse/working",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Working"
-      ],
-      "locations": []
-    },
-    {
-      "id": "57f5212e4a82",
-      "title": "Guidance and regulation",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/search/guidance-and-regulation",
-      "published": null,
-      "kind": "data",
-      "excerpt": "Detailed guidance, regulations and rules",
-      "importance": "Medium",
-      "summary": "Detailed guidance, regulations and rules",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Guidance",
-        "Detailed"
-      ],
-      "locations": []
-    },
-    {
-      "id": "a002788eab19",
-      "title": "Research and statistics",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/search/research-and-statistics",
-      "published": null,
-      "kind": "data",
-      "excerpt": "Reports, analysis and official statistics",
-      "importance": "Medium",
-      "summary": "Reports, analysis and official statistics",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Research",
-        "Reports"
-      ],
-      "locations": []
-    },
-    {
-      "id": "426ffb43af6e",
-      "title": "Policy papers and consultations",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/search/policy-papers-and-consultations",
-      "published": null,
-      "kind": "data",
-      "excerpt": "Consultations and strategy",
-      "importance": "Medium",
-      "summary": "Consultations and strategy",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Policy",
-        "Consultations"
-      ],
-      "locations": []
-    },
-    {
-      "id": "1c091aca8d4d",
-      "title": "Housing, local and community",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/housing-local-and-community",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Housing"
-      ],
-      "locations": []
-    },
-    {
-      "id": "7b1ed113666a",
-      "title": "Land Registration Data",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/housing-local-and-community/land-registration-data",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Land Registration Data"
-      ],
-      "locations": []
-    },
-    {
-      "id": "bb07d2a4a663",
-      "title": "Northern Ireland sales volumes",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/collections/uk-house-price-index-reports",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Northern Ireland"
-      ],
-      "locations": []
-    },
-    {
-      "id": "643dbda087b0",
-      "title": "calculating the UK HPI",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/publications/about-the-uk-house-price-index/about-the-uk-house-price-index",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "UK HPI"
-      ],
-      "locations": []
-    },
-    {
-      "id": "10c2d10d73cb",
-      "title": "UK House Price Index reports 2025",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/collections/uk-house-price-index-reports-2025",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "UK House Price Index"
-      ],
-      "locations": []
-    },
-    {
-      "id": "cd4d02c49f63",
-      "title": "UK House Price Index reports 2024",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/collections/uk-house-price-index-reports-2024",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "UK House Price Index"
-      ],
-      "locations": []
-    },
-    {
-      "id": "e7bfe2baecf9",
-      "title": "UK House Price Index reports 2023",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/collections/uk-house-price-index-reports-2023",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "UK House Price Index"
-      ],
-      "locations": []
-    },
-    {
-      "id": "ef71e0d686d6",
-      "title": "UK House Price Index reports 2022",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/collections/uk-house-price-index-reports-2022",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "UK House Price Index"
-      ],
-      "locations": []
-    },
-    {
-      "id": "e2d18f656cc9",
-      "title": "UK House Price Index reports 2021",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/collections/uk-house-price-index-reports-2021",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "UK House Price Index"
-      ],
-      "locations": []
-    },
-    {
-      "id": "2a799cbf29eb",
-      "title": "UK House Price Index reports 2020",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/collections/uk-house-price-index-reports-2020",
-      "published": null,
-      "kind": "data",
-      "excerpt": "",
-      "importance": "Medium",
-      "summary": "",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "UK House Price Index"
+        "Water",
+        "Nine",
+        "Affordable Homes",
+        "Home Builders Federation"
       ],
       "locations": []
     }
   ],
   "stats": {
-    "stories": 26,
+    "stories": 5,
     "critical": 0,
     "high": 0,
-    "medium": 26,
+    "medium": 5,
     "low": 0,
-    "sources_live": 3,
+    "sources_live": 4,
     "sources_total": 9,
     "by_source": [
       {
-        "name": "HM Land Registry — UK HPI",
-        "count": 25
-      },
-      {
-        "name": "Inside Housing",
-        "count": 1
+        "name": "Estate Agent Today",
+        "count": 5
       }
     ]
   },
@@ -760,14 +420,11 @@
     {
       "source": "estate_agent_today",
       "name": "Estate Agent Today",
-      "route": "failed",
-      "url": "https://www.estateagenttoday.co.uk/breaking-news/",
-      "found": 0,
+      "route": "feed",
+      "url": "https://www.estateagenttoday.co.uk/newsfeeds",
+      "found": 5,
       "attempts": [
-        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 0",
-        "feed https://www.estateagenttoday.co.uk/rss -> 0",
-        "feed https://www.estateagenttoday.co.uk/feed/ -> 0",
-        "scrape https://www.estateagenttoday.co.uk/breaking-news/ -> 0"
+        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 5"
       ]
     },
     {
@@ -811,9 +468,9 @@
   ],
   "meta": {
     "rated": 0,
-    "unrated": 26,
+    "unrated": 31,
     "degraded": true,
-    "degraded_reason": "Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiUaugE6a7kqXGdwzEYbY'}",
+    "degraded_reason": "Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiWJUdjya6VBkGQ2j9ik8'}",
     "model": null
   }
 }

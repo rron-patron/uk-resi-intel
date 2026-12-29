@@ -1,0 +1,547 @@
+{
+  "generated_at": "2026-12-29T16:05:13+00:00",
+  "date_label": "Tuesday 29 December 2026",
+  "executive_summary": "AI analysis did not run for this edition, so the briefing below is unanalysed. Reason: Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiWJUdjya6VBkGQ2j9ik8'}\n\n31 items were collected and are listed under Top stories with their original headlines and links. Themes and companies are keyword counts, not analysis.",
+  "sentiment": {
+    "overall": "neutral",
+    "score": 0,
+    "rationale": "No sentiment reading — analysis unavailable.",
+    "positive_signals": [],
+    "neutral_signals": [],
+    "negative_signals": []
+  },
+  "themes": [
+    {
+      "name": "Residential investment",
+      "count": 2,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Interest rates & mortgages",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Housing supply",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Affordable housing",
+      "count": 1,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    }
+  ],
+  "companies": [
+    {
+      "name": "UK House Price Index",
+      "type": "Other",
+      "mentions": 6,
+      "context": ""
+    },
+    {
+      "name": "Housing",
+      "type": "Other",
+      "mentions": 3,
+      "context": ""
+    },
+    {
+      "name": "Huge",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "New Year",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Those",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Midlands. This",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Zoopla. In",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "East of England",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Agency",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "PropTech",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Hull-based Oscars",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "It’s",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "London",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "The Hamptons",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Mortgage",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Water",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Nine",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Affordable Homes",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Home Builders Federation",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Mette McLarney",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    }
+  ],
+  "projects": [],
+  "policy": [],
+  "investor_view": {
+    "opportunities": [],
+    "risks": [],
+    "capital_flows": [],
+    "watch_next": []
+  },
+  "regions": [],
+  "articles": {
+    "fe4e0ea805e6": {
+      "id": "fe4e0ea805e6",
+      "importance": "Medium",
+      "summary": "Those looking to buy a home in 2027 have 10 per cent more properties to choose from than a year ago, with the increase in homes for sale greatest across southern England and the Midlands. This is according to Zoopla. In ",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Huge",
+        "New Year",
+        "Those",
+        "Midlands. This"
+      ],
+      "locations": []
+    },
+    "c634ba1dd31a": {
+      "id": "c634ba1dd31a",
+      "importance": "Medium",
+      "summary": "A regional agency says it anticipates rapid growth in the year ahead following an acquisition and new PropTech investment. Hull-based Oscars says it’s launched a new user-friendly website and grown it residential sales t",
+      "why_it_matters": "",
+      "themes": [
+        "Residential investment"
+      ],
+      "companies": [
+        "Agency",
+        "PropTech",
+        "Hull-based Oscars",
+        "It’s"
+      ],
+      "locations": []
+    },
+    "9f02c3581e91": {
+      "id": "9f02c3581e91",
+      "importance": "Medium",
+      "summary": "The Hamptons agency has crunched the figures",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "London",
+        "The Hamptons"
+      ],
+      "locations": []
+    },
+    "021e9c7add41": {
+      "id": "021e9c7add41",
+      "importance": "Medium",
+      "summary": "The financial regulator is making changes",
+      "why_it_matters": "",
+      "themes": [
+        "Interest rates & mortgages"
+      ],
+      "companies": [
+        "Mortgage"
+      ],
+      "locations": []
+    },
+    "e7b7c5435e99": {
+      "id": "e7b7c5435e99",
+      "importance": "Medium",
+      "summary": "Nine in ten home builders report that water companies are holding up housing delivery despite collecting £800m a year in developer contributions An estimated 67,000 new homes are currently being held up by inadequate wat",
+      "why_it_matters": "",
+      "themes": [
+        "Housing supply",
+        "Residential investment",
+        "Affordable housing"
+      ],
+      "companies": [
+        "Water",
+        "Nine",
+        "Affordable Homes",
+        "Home Builders Federation"
+      ],
+      "locations": []
+    },
+    "502dc3a56e12": {
+      "id": "502dc3a56e12",
+      "importance": "Medium",
+      "summary": "Housing allocations are often made before anyone has properly established what a site can accommodate, says Mette McLarney, director at Bluepencil Designs",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Housing",
+        "Mette McLarney",
+        "Bluepencil Designs"
+      ],
+      "locations": []
+    },
+    "e27124e5685f": {
+      "id": "e27124e5685f",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Births"
+      ],
+      "locations": []
+    },
+    "31ecb2c360a6": {
+      "id": "31ecb2c360a6",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Business"
+      ],
+      "locations": []
+    },
+    "b15971736eb6": {
+      "id": "b15971736eb6",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Childcare"
+      ],
+      "locations": []
+    },
+    "50bd87be1555": {
+      "id": "50bd87be1555",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Citizenship"
+      ],
+      "locations": []
+    },
+    "120ae2bcc22c": {
+      "id": "120ae2bcc22c",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Crime"
+      ],
+      "locations": []
+    },
+    "b49afc3b88cc": {
+      "id": "b49afc3b88cc",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Driving"
+      ],
+      "locations": []
+    },
+    "a358c3c687de": {
+      "id": "a358c3c687de",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Education"
+      ],
+      "locations": []
+    },
+    "a8ac040ad4a0": {
+      "id": "a8ac040ad4a0",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Environment"
+      ],
+      "locations": []
+    },
+    "2cb11916af8d": {
+      "id": "2cb11916af8d",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Housing"
+      ],
+      "locations": []
+    },
+    "75eb853fb6fb": {
+      "id": "75eb853fb6fb",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Passports"
+      ],
+      "locations": []
+    },
+    "2566f53286e8": {
+      "id": "2566f53286e8",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Visas"
+      ],
+      "locations": []
+    },
+    "8ef0ae518670": {
+      "id": "8ef0ae518670",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Working"
+      ],
+      "locations": []
+    },
+    "57f5212e4a82": {
+      "id": "57f5212e4a82",
+      "importance": "Medium",
+      "summary": "Detailed guidance, regulations and rules",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Guidance",
+        "Detailed"
+      ],
+      "locations": []
+    },
+    "a002788eab19": {
+      "id": "a002788eab19",
+      "importance": "Medium",
+      "summary": "Reports, analysis and official statistics",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Research",
+        "Reports"
+      ],
+      "locations": []
+    },
+    "426ffb43af6e": {
+      "id": "426ffb43af6e",
+      "importance": "Medium",
+      "summary": "Consultations and strategy",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Policy",
+        "Consultations"
+      ],
+      "locations": []
+    },
+    "1c091aca8d4d": {
+      "id": "1c091aca8d4d",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Housing"
+      ],
+      "locations": []
+    },
+    "7b1ed113666a": {
+      "id": "7b1ed113666a",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Land Registration Data"
+      ],
+      "locations": []
+    },
+    "bb07d2a4a663": {
+      "id": "bb07d2a4a663",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Northern Ireland"
+      ],
+      "locations": []
+    },
+    "643dbda087b0": {
+      "id": "643dbda087b0",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK HPI"
+      ],
+      "locations": []
+    },
+    "10c2d10d73cb": {
+      "id": "10c2d10d73cb",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK House Price Index"
+      ],
+      "locations": []
+    },
+    "cd4d02c49f63": {
+      "id": "cd4d02c49f63",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK House Price Index"
+      ],
+      "locations": []
+    },
+    "e7bfe2baecf9": {
+      "id": "e7bfe2baecf9",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK House Price Index"
+      ],
+      "locations": []
+    },
+    "ef71e0d686d6": {
+      "id": "ef71e0d686d6",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK House Price Index"
+      ],
+      "locations": []
+    },
+    "e2d18f656cc9": {
+      "id": "e2d18f656cc9",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK House Price Index"
+      ],
+      "locations": []
+    },
+    "2a799cbf29eb": {
+      "id": "2a799cbf29eb",
+      "importance": "Medium",
+      "summary": "",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "UK House Price Index"
+      ],
+      "locations": []
+    }
+  },
+  "meta": {
+    "rated": 0,
+    "unrated": 31,
+    "degraded": true,
+    "degraded_reason": "Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiWJUdjya6VBkGQ2j9ik8'}",
+    "model": null
+  }
+}
