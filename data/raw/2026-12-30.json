@@ -1,0 +1,300 @@
+{
+  "collected_at": "2026-12-30T15:38:58+00:00",
+  "date_london": "2026-12-30",
+  "counts": {
+    "seen_in_feeds": 26,
+    "new": 11,
+    "sources_live": 4,
+    "sources_total": 9
+  },
+  "source_health": [
+    {
+      "source": "bisnow_uk",
+      "name": "Bisnow UK",
+      "route": "failed",
+      "url": "https://www.bisnow.com/london",
+      "found": 0,
+      "attempts": [
+        "feed https://www.bisnow.com/london/rss -> 0",
+        "feed https://www.bisnow.com/rss/london -> 0",
+        "feed https://www.bisnow.com/london/news/rss -> 0",
+        "feed https://www.bisnow.com/rss -> 0",
+        "scrape https://www.bisnow.com/london -> 0"
+      ]
+    },
+    {
+      "source": "inside_housing",
+      "name": "Inside Housing",
+      "route": "feed",
+      "url": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
+      "found": 1,
+      "attempts": [
+        "feed https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10 -> 1"
+      ]
+    },
+    {
+      "source": "property_week_resi",
+      "name": "Property Week — Residential",
+      "route": "failed",
+      "url": "https://www.propertyweek.com/residential",
+      "found": 0,
+      "attempts": [
+        "feed https://www.propertyweek.com/rss -> 0",
+        "feed https://www.propertyweek.com/residential/rss -> 0",
+        "feed https://www.propertyweek.com/feed -> 0",
+        "scrape https://www.propertyweek.com/residential -> 0"
+      ]
+    },
+    {
+      "source": "place_north_west",
+      "name": "Place North West",
+      "route": "failed",
+      "url": "https://www.placenorthwest.co.uk/news/",
+      "found": 0,
+      "attempts": [
+        "feed https://www.placenorthwest.co.uk/feed/ -> 0",
+        "feed https://www.placenorthwest.co.uk/category/residential/feed/ -> 0",
+        "scrape https://www.placenorthwest.co.uk/news/ -> 0"
+      ]
+    },
+    {
+      "source": "property_industry_eye",
+      "name": "Property Industry Eye",
+      "route": "failed",
+      "url": "https://propertyindustryeye.com/",
+      "found": 0,
+      "attempts": [
+        "feed https://propertyindustryeye.com/feed/ -> 0",
+        "feed https://www.propertyindustryeye.com/feed/ -> 0",
+        "scrape https://propertyindustryeye.com/ -> 0"
+      ]
+    },
+    {
+      "source": "estate_agent_today",
+      "name": "Estate Agent Today",
+      "route": "feed",
+      "url": "https://www.estateagenttoday.co.uk/newsfeeds",
+      "found": 9,
+      "attempts": [
+        "feed https://www.estateagenttoday.co.uk/newsfeeds -> 9"
+      ]
+    },
+    {
+      "source": "landlordzone",
+      "name": "LandlordZONE",
+      "route": "failed",
+      "url": "https://www.landlordzone.co.uk/news",
+      "found": 0,
+      "attempts": [
+        "feed https://www.landlordzone.co.uk/news/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/blog/rss.xml -> 0",
+        "feed https://www.landlordzone.co.uk/rss.xml -> 0",
+        "scrape https://www.landlordzone.co.uk/news -> 0"
+      ]
+    },
+    {
+      "source": "hm_land_registry",
+      "name": "HM Land Registry — UK HPI",
+      "route": "feed",
+      "url": "https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest",
+      "found": 6,
+      "attempts": [
+        "feed https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest -> 6"
+      ]
+    },
+    {
+      "source": "ons_housing",
+      "name": "ONS — Housing & Prices",
+      "route": "scrape",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications",
+      "found": 10,
+      "attempts": [
+        "feed https://www.ons.gov.uk/peoplepopulationandcommunity/housing/rss -> 0",
+        "feed https://www.ons.gov.uk/economy/inflationandpriceindices/rss -> 0",
+        "scrape https://www.ons.gov.uk/peoplepopulationandcommunity/housing/publications -> 10"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "source_key": "inside_housing",
+      "source_name": "Inside Housing",
+      "title": "The best housing research of 2026",
+      "url": "https://insidehousing.co.uk/home/the-best-housing-research-of-2026-100036",
+      "published": "2026-12-30T07:00:00+00:00",
+      "excerpt": "During 2026, the Thinkhouse Editorial Panel assessed almost 100 reports on the amount, quality and impact of the UK’s social and affordable housing stock. Chair Richard Hyde ranks the top five",
+      "entities": [
+        "During",
+        "Thinkhouse Editorial Panel",
+        "UK’s",
+        "Chair Richard Hyde"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-30T15:39:06+00:00",
+      "id": "f79ab7009804"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Rightmove’s most viewed home in 2026 isn’t even in the UK",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/rightmoves-most-viewed-home-in-2026-isnt-even-in-the-uk",
+      "published": "2026-12-30T00:20:00+00:00",
+      "excerpt": "Rightmove has revealed five of what it claims to be its most viewed homes of the year. Colleen Babcock, the portal’s property expert, says: “Whether people are actively searching for their next home or simply scrolling for inspiration, our most-viewed homes of 2026 show just how varied popular homes can be. This year’s list includes a […]",
+      "entities": [
+        "Rightmove’s",
+        "UK. Rightmove",
+        "Colleen Babcock",
+        "Whether"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-30T15:39:23+00:00",
+      "id": "f0174d0f77a8"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Mansion Tax threat to pensioners’ savings – claim",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/mansion-tax-threat-to-pensioners-savings-claim",
+      "published": "2026-12-30T00:06:00+00:00",
+      "excerpt": "The Times newspaper has calculated that four out of 10 properties likely to be eligible for Labour’s Mansion Tax are owned by pensioners And it claims that asset-rich but cash-poor pensioners would therefore have to dip into their savings to pay the annual surcharge, which will range from £2,500 to £7,500 per property. The Times […]",
+      "entities": [
+        "Mansion Tax",
+        "The Times",
+        "Labour’s Mansion Tax"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-30T15:39:23+00:00",
+      "id": "67088f8ae540"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "Agents call for AI to do the chores but not make big decisions",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agents-call-for-ai-to-do-the-chores-but-not-make-big-decisions",
+      "published": "2026-12-30T00:04:00+00:00",
+      "excerpt": "Reapit is working on its own AI enhancements",
+      "entities": [
+        "Agents",
+        "Reapit"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-30T15:39:23+00:00",
+      "id": "35ab89cc21e6"
+    },
+    {
+      "source_key": "estate_agent_today",
+      "source_name": "Estate Agent Today",
+      "title": "House movers to London reverse long-term trend",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/house-movers-to-london-reverse-long-term-trend",
+      "published": "2026-12-30T00:02:00+00:00",
+      "excerpt": "The analysis is by the estate agency Hamptons",
+      "entities": [
+        "House",
+        "London",
+        "Hamptons"
+      ],
+      "kind": "news",
+      "collected_at": "2026-12-30T15:39:23+00:00",
+      "id": "c744038c53ec"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Price Paid Data",
+      "url": "https://gov.uk/government/statistical-data-sets/price-paid-data-downloads",
+      "published": "2026-12-30T11:00:01+00:00",
+      "excerpt": "Download the Price Paid Data (PPD) in text or CSV format and access our linked data.",
+      "entities": [
+        "Price Paid Data. Download",
+        "Price Paid Data"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-30T15:39:24+00:00",
+      "id": "ca22e2971535"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Price Paid Data yearly file",
+      "url": "https://gov.uk/government/statistical-data-sets/price-paid-data-yearly-file",
+      "published": "2026-12-30T11:00:01+00:00",
+      "excerpt": "Download the Price Paid Data yearly file in text or CSV format and access our linked data.",
+      "entities": [
+        "Price Paid Data",
+        "Download"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-30T15:39:24+00:00",
+      "id": "8ac9d5e81c77"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Transaction unique identifier and UPRN Look Up Table dataset",
+      "url": "https://gov.uk/government/statistical-data-sets/transaction-unique-identifier-and-uprn-look-up-table-dataset",
+      "published": "2026-12-30T11:00:01+00:00",
+      "excerpt": "Download the Unique Property Reference Numbers (UPRN) Look Up Table dataset in text or CSV format.",
+      "entities": [
+        "Transaction",
+        "UPRN Look Up Table",
+        "Download",
+        "Unique Property Reference Numbers",
+        "UPRN",
+        "Look Up Table"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-30T15:39:24+00:00",
+      "id": "da80f2c48aa7"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Transaction unique identifier and INSPIRE ID Look Up Table dataset",
+      "url": "https://gov.uk/government/statistical-data-sets/transaction-unique-identifier-and-inspire-id-look-up-table-dataset",
+      "published": "2026-12-30T11:00:01+00:00",
+      "excerpt": "Download the INSPIRE ID Look Up Table dataset in text or CSV format.",
+      "entities": [
+        "Transaction",
+        "INSPIRE ID Look Up",
+        "Table",
+        "Download"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-30T15:39:24+00:00",
+      "id": "31674a2dba57"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Price paid data: November 2026",
+      "url": "https://gov.uk/government/statistical-data-sets/price-paid-data-november-2026",
+      "published": "2026-12-30T11:00:01+00:00",
+      "excerpt": "…The current month's Price Paid Data includes new monthly transactions, earlier updates and SPPD/APPD, with CSV and TXT downloads.…",
+      "entities": [
+        "Price",
+        "Price Paid Data",
+        "SPPD",
+        "APPD",
+        "CSV and TXT"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-30T15:39:24+00:00",
+      "id": "11e8ff5a46f3"
+    },
+    {
+      "source_key": "hm_land_registry",
+      "source_name": "HM Land Registry — UK HPI",
+      "title": "Price Paid Data single file",
+      "url": "https://gov.uk/government/statistical-data-sets/price-paid-data-single-file",
+      "published": "2026-12-30T09:30:01+00:00",
+      "excerpt": "Download the Price Paid Data single file in text or CSV format and access our linked data.",
+      "entities": [
+        "Price Paid Data",
+        "Download"
+      ],
+      "kind": "data",
+      "collected_at": "2026-12-30T15:39:24+00:00",
+      "id": "4feac437c176"
+    }
+  ]
+}
