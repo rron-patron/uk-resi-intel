@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-12-30T15:39:30+00:00",
-  "generated_at_london": "2026-12-30T15:39+00:00",
-  "date_label": "30 December 2026",
-  "time_label": "15:39 GMT",
-  "executive_summary": "AI analysis did not run for this edition, so the briefing below is unanalysed. Reason: Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiYAKpVxHjie7KAF3hSeQ'}\n\n11 items were collected and are listed under Top stories with their original headlines and links. Themes and companies are keyword counts, not analysis.",
+  "generated_at_utc": "2026-12-31T15:53:24+00:00",
+  "generated_at_london": "2026-12-31T15:53+00:00",
+  "date_label": "31 December 2026",
+  "time_label": "15:53 GMT",
+  "executive_summary": "AI analysis did not run for this edition, so the briefing below is unanalysed. Reason: Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cia5CEiBskHxVcu1gDNrg'}\n\n21 items were collected and are listed under Top stories with their original headlines and links. Themes and companies are keyword counts, not analysis.",
   "sentiment": {
     "overall": "neutral",
     "score": 0,
@@ -15,14 +15,28 @@
   },
   "themes": [
     {
-      "name": "Affordable housing",
-      "count": 1,
+      "name": "Residential investment",
+      "count": 3,
       "direction": "steady",
       "summary": "",
       "article_ids": []
     },
     {
-      "name": "Residential investment",
+      "name": "Interest rates & mortgages",
+      "count": 2,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Affordable housing",
+      "count": 2,
+      "direction": "steady",
+      "summary": "",
+      "article_ids": []
+    },
+    {
+      "name": "Housing supply",
       "count": 1,
       "direction": "steady",
       "summary": "",
@@ -43,109 +57,109 @@
       "context": ""
     },
     {
+      "name": "UK’s",
+      "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
       "name": "Transaction",
       "type": "Other",
       "mentions": 2,
       "context": ""
     },
     {
-      "name": "During",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Thinkhouse Editorial Panel",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "UK’s",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Chair Richard Hyde",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Rightmove’s",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "UK. Rightmove",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Colleen Babcock",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Whether",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Mansion Tax",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "The Times",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Labour’s Mansion Tax",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Agents",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
-      "name": "Reapit",
-      "type": "Other",
-      "mentions": 1,
-      "context": ""
-    },
-    {
       "name": "House",
       "type": "Other",
-      "mentions": 1,
+      "mentions": 2,
       "context": ""
     },
     {
       "name": "London",
       "type": "Other",
+      "mentions": 2,
+      "context": ""
+    },
+    {
+      "name": "Flats",
+      "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
-      "name": "Hamptons",
+      "name": "Nationwide",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Cuba",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Revealed",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Burnham’s",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Propertymark. Pre-registration",
       "type": "Other",
       "mentions": 1,
       "context": ""
     },
     {
       "name": "Price Paid Data. Download",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "UPRN Look Up Table",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Unique Property Reference Numbers",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "UPRN",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Look Up Table",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "INSPIRE ID Look Up",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Table",
+      "type": "Other",
+      "mentions": 1,
+      "context": ""
+    },
+    {
+      "name": "Price",
       "type": "Other",
       "mentions": 1,
       "context": ""
@@ -162,251 +176,115 @@
   "regions": [],
   "stories": [
     {
-      "id": "ca22e2971535",
-      "title": "Price Paid Data",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistical-data-sets/price-paid-data-downloads",
-      "published": "2026-12-30T11:00:01+00:00",
-      "kind": "data",
-      "excerpt": "Download the Price Paid Data (PPD) in text or CSV format and access our linked data.",
-      "importance": "Medium",
-      "summary": "Download the Price Paid Data (PPD) in text or CSV format and access our linked data.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Price Paid Data. Download",
-        "Price Paid Data"
-      ],
-      "locations": []
-    },
-    {
-      "id": "8ac9d5e81c77",
-      "title": "Price Paid Data yearly file",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistical-data-sets/price-paid-data-yearly-file",
-      "published": "2026-12-30T11:00:01+00:00",
-      "kind": "data",
-      "excerpt": "Download the Price Paid Data yearly file in text or CSV format and access our linked data.",
-      "importance": "Medium",
-      "summary": "Download the Price Paid Data yearly file in text or CSV format and access our linked data.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Price Paid Data",
-        "Download"
-      ],
-      "locations": []
-    },
-    {
-      "id": "da80f2c48aa7",
-      "title": "Transaction unique identifier and UPRN Look Up Table dataset",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistical-data-sets/transaction-unique-identifier-and-uprn-look-up-table-dataset",
-      "published": "2026-12-30T11:00:01+00:00",
-      "kind": "data",
-      "excerpt": "Download the Unique Property Reference Numbers (UPRN) Look Up Table dataset in text or CSV format.",
-      "importance": "Medium",
-      "summary": "Download the Unique Property Reference Numbers (UPRN) Look Up Table dataset in text or CSV format.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Transaction",
-        "UPRN Look Up Table",
-        "Download",
-        "Unique Property Reference Numbers"
-      ],
-      "locations": []
-    },
-    {
-      "id": "31674a2dba57",
-      "title": "Transaction unique identifier and INSPIRE ID Look Up Table dataset",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistical-data-sets/transaction-unique-identifier-and-inspire-id-look-up-table-dataset",
-      "published": "2026-12-30T11:00:01+00:00",
-      "kind": "data",
-      "excerpt": "Download the INSPIRE ID Look Up Table dataset in text or CSV format.",
-      "importance": "Medium",
-      "summary": "Download the INSPIRE ID Look Up Table dataset in text or CSV format.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Transaction",
-        "INSPIRE ID Look Up",
-        "Table",
-        "Download"
-      ],
-      "locations": []
-    },
-    {
-      "id": "11e8ff5a46f3",
-      "title": "Price paid data: November 2026",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistical-data-sets/price-paid-data-november-2026",
-      "published": "2026-12-30T11:00:01+00:00",
-      "kind": "data",
-      "excerpt": "…The current month's Price Paid Data includes new monthly transactions, earlier updates and SPPD/APPD, with CSV and TXT downloads.…",
-      "importance": "Medium",
-      "summary": "…The current month's Price Paid Data includes new monthly transactions, earlier updates and SPPD/APPD, with CSV and TXT downloads.…",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Price",
-        "Price Paid Data",
-        "SPPD",
-        "APPD"
-      ],
-      "locations": []
-    },
-    {
-      "id": "4feac437c176",
-      "title": "Price Paid Data single file",
-      "source": "HM Land Registry — UK HPI",
-      "source_key": "hm_land_registry",
-      "url": "https://gov.uk/government/statistical-data-sets/price-paid-data-single-file",
-      "published": "2026-12-30T09:30:01+00:00",
-      "kind": "data",
-      "excerpt": "Download the Price Paid Data single file in text or CSV format and access our linked data.",
-      "importance": "Medium",
-      "summary": "Download the Price Paid Data single file in text or CSV format and access our linked data.",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Price Paid Data",
-        "Download"
-      ],
-      "locations": []
-    },
-    {
-      "id": "f79ab7009804",
-      "title": "The best housing research of 2026",
-      "source": "Inside Housing",
-      "source_key": "inside_housing",
-      "url": "https://insidehousing.co.uk/home/the-best-housing-research-of-2026-100036",
-      "published": "2026-12-30T07:00:00+00:00",
+      "id": "02479ec5351e",
+      "title": "Flats branded the UK’s worst-performing property type",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/flats-branded-the-uks-worst-performing-property-type",
+      "published": "2026-12-31T00:03:00+00:00",
       "kind": "news",
-      "excerpt": "During 2026, the Thinkhouse Editorial Panel assessed almost 100 reports on the amount, quality and impact of the UK’s social and affordable housing stock. Chair Richard Hyde ranks the top five",
+      "excerpt": "The analysis comes from the Nationwide",
       "importance": "Medium",
-      "summary": "During 2026, the Thinkhouse Editorial Panel assessed almost 100 reports on the amount, quality and impact of the UK’s social and affordable housing stock. Chair Richard Hyde ranks the top five",
+      "summary": "The analysis comes from the Nationwide",
       "why_it_matters": "",
-      "themes": [
-        "Affordable housing"
-      ],
+      "themes": [],
       "companies": [
-        "During",
-        "Thinkhouse Editorial Panel",
+        "Flats",
         "UK’s",
-        "Chair Richard Hyde"
+        "Nationwide"
       ],
       "locations": []
     },
     {
-      "id": "f0174d0f77a8",
-      "title": "Rightmove’s most viewed home in 2026 isn’t even in the UK",
+      "id": "9b62a4a9c8a5",
+      "title": "Cuba crisis adds to UK housing market woes, says leading agent",
       "source": "Estate Agent Today",
       "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/rightmoves-most-viewed-home-in-2026-isnt-even-in-the-uk",
-      "published": "2026-12-30T00:20:00+00:00",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/cuba-crisis-adds-to-uk-housing-market-woes-says-leading-agent",
+      "published": "2026-12-31T00:02:00+00:00",
       "kind": "news",
-      "excerpt": "Rightmove has revealed five of what it claims to be its most viewed homes of the year. Colleen Babcock, the portal’s property expert, says: “Whether people are actively searching for their next home or simply scrolling for inspiration, our most-viewed homes of 2026 show just how varied popular homes can be. This year’s list includes a […]",
+      "excerpt": "Cuba is the latest flashpoint doing to international tension",
       "importance": "Medium",
-      "summary": "Rightmove has revealed five of what it claims to be its most viewed homes of the year. Colleen Babcock, the portal’s property expert, says: “Whether people are actively searching for their next home or simply scrolling f",
+      "summary": "Cuba is the latest flashpoint doing to international tension",
       "why_it_matters": "",
       "themes": [],
       "companies": [
-        "Rightmove’s",
-        "UK. Rightmove",
-        "Colleen Babcock",
-        "Whether"
+        "Cuba"
       ],
       "locations": []
     },
     {
-      "id": "67088f8ae540",
-      "title": "Mansion Tax threat to pensioners’ savings – claim",
+      "id": "16539db95e53",
+      "title": "Revealed – where house prices are UP by 5.4% in 2026",
       "source": "Estate Agent Today",
       "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/mansion-tax-threat-to-pensioners-savings-claim",
-      "published": "2026-12-30T00:06:00+00:00",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/revealed-where-house-prices-grew-5-4-in-2026",
+      "published": "2026-12-31T00:01:00+00:00",
       "kind": "news",
-      "excerpt": "The Times newspaper has calculated that four out of 10 properties likely to be eligible for Labour’s Mansion Tax are owned by pensioners And it claims that asset-rich but cash-poor pensioners would therefore have to dip into their savings to pay the annual surcharge, which will range from £2,500 to £7,500 per property. The Times […]",
+      "excerpt": "Not everywhere is in the housing market doldrums",
       "importance": "Medium",
-      "summary": "The Times newspaper has calculated that four out of 10 properties likely to be eligible for Labour’s Mansion Tax are owned by pensioners And it claims that asset-rich but cash-poor pensioners would therefore have to dip ",
+      "summary": "Not everywhere is in the housing market doldrums",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Revealed"
+      ],
+      "locations": []
+    },
+    {
+      "id": "1deac9ae063b",
+      "title": "Burnham’s new housing initiative could benefit agents long-term – Propertymark",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/burnhams-new-housing-initiative-could-benefit-agents-long-term-propertymark",
+      "published": "2026-12-31T00:00:00+00:00",
+      "kind": "news",
+      "excerpt": "Pre-registration opened a week ago",
+      "importance": "Medium",
+      "summary": "Pre-registration opened a week ago",
+      "why_it_matters": "",
+      "themes": [],
+      "companies": [
+        "Burnham’s",
+        "Propertymark. Pre-registration"
+      ],
+      "locations": []
+    },
+    {
+      "id": "765f3762a6d1",
+      "title": "Disappointing end to 2026 for housing market",
+      "source": "Estate Agent Today",
+      "source_key": "estate_agent_today",
+      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/new-figures-ring-alarm-bells-for-housing-market",
+      "published": "2026-12-30T07:38:26+00:00",
+      "kind": "news",
+      "excerpt": "House prices have ended 2026 a tiny 0.1% down compared to a year ago, according to figures out this morning. However, prices fell by 0.4% month on month and there’s a warning that there will be no rapid recovery. House prices will rise next year at a level well below the expected rate of inflation. […]",
+      "importance": "Medium",
+      "summary": "House prices have ended 2026 a tiny 0.1% down compared to a year ago, according to figures out this morning. However, prices fell by 0.4% month on month and there’s a warning that there will be no rapid recovery. House p",
       "why_it_matters": "",
       "themes": [
-        "Residential investment"
+        "Interest rates & mortgages"
       ],
       "companies": [
-        "Mansion Tax",
-        "The Times",
-        "Labour’s Mansion Tax"
-      ],
-      "locations": []
-    },
-    {
-      "id": "35ab89cc21e6",
-      "title": "Agents call for AI to do the chores but not make big decisions",
-      "source": "Estate Agent Today",
-      "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/agents-call-for-ai-to-do-the-chores-but-not-make-big-decisions",
-      "published": "2026-12-30T00:04:00+00:00",
-      "kind": "news",
-      "excerpt": "Reapit is working on its own AI enhancements",
-      "importance": "Medium",
-      "summary": "Reapit is working on its own AI enhancements",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
-        "Agents",
-        "Reapit"
-      ],
-      "locations": []
-    },
-    {
-      "id": "c744038c53ec",
-      "title": "House movers to London reverse long-term trend",
-      "source": "Estate Agent Today",
-      "source_key": "estate_agent_today",
-      "url": "https://estateagenttoday.co.uk/breaking-news/2026/12/house-movers-to-london-reverse-long-term-trend",
-      "published": "2026-12-30T00:02:00+00:00",
-      "kind": "news",
-      "excerpt": "The analysis is by the estate agency Hamptons",
-      "importance": "Medium",
-      "summary": "The analysis is by the estate agency Hamptons",
-      "why_it_matters": "",
-      "themes": [],
-      "companies": [
+        "Disappointing",
         "House",
-        "London",
-        "Hamptons"
+        "However"
       ],
       "locations": []
     }
   ],
   "stats": {
-    "stories": 11,
+    "stories": 5,
     "critical": 0,
     "high": 0,
-    "medium": 11,
+    "medium": 5,
     "low": 0,
     "sources_live": 4,
     "sources_total": 9,
     "by_source": [
       {
-        "name": "HM Land Registry — UK HPI",
-        "count": 6
-      },
-      {
         "name": "Estate Agent Today",
-        "count": 4
-      },
-      {
-        "name": "Inside Housing",
-        "count": 1
+        "count": 5
       }
     ]
   },
@@ -556,9 +434,9 @@
       "name": "HM Land Registry — UK HPI",
       "route": "feed",
       "url": "https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest",
-      "found": 6,
+      "found": 8,
       "attempts": [
-        "feed https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest -> 6"
+        "feed https://www.gov.uk/search/research-and-statistics.atom?keywords=UK+House+Price+Index&order=updated-newest -> 8"
       ]
     },
     {
@@ -576,9 +454,9 @@
   ],
   "meta": {
     "rated": 0,
-    "unrated": 11,
+    "unrated": 21,
     "degraded": true,
-    "degraded_reason": "Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiYAKpVxHjie7KAF3hSeQ'}",
+    "degraded_reason": "Anthropic API call failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cia5CEiBskHxVcu1gDNrg'}",
     "model": null
   }
 }
